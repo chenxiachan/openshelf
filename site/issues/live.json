@@ -100,7 +100,7 @@
    "rs": {
     "pool": 172,
     "blogs": 60,
-    "research": 31,
+    "research": 32,
     "explainer": 22,
     "on_hn": 12,
     "re_on_hn": 7,
@@ -144,7 +144,7 @@
     "ai-ml": 6,
     "security-privacy": 5,
     "systems-hardware": 3,
-    "bio-health": 7,
+    "bio-health": 8,
     "other": 3,
     "math-theory": 1
    }
@@ -152,9 +152,9 @@
   "topic_totals": {
    "hn": 830,
    "fork": 94,
-   "rs": 53
+   "rs": 54
   },
-  "research_all": 718,
+  "research_all": 719,
   "explainer_all": 259,
   "backfill": {
    "pages": 20630,
@@ -26348,7 +26348,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50650217",
-   "points": 27,
+   "points": 28,
    "comments": 9,
    "date": "2026-11-26",
    "submissions": 1,
@@ -27332,8 +27332,8 @@
    "github_io": true,
    "cit": false,
    "hn_id": "50676390",
-   "points": 840,
-   "comments": 286,
+   "points": 856,
+   "comments": 301,
    "date": "2026-11-28",
    "submissions": 1,
    "source": "hn",
@@ -27360,8 +27360,8 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50676752",
-   "points": 228,
-   "comments": 66,
+   "points": 235,
+   "comments": 69,
    "date": "2026-11-28",
    "submissions": 1,
    "source": "hn",
@@ -27511,6 +27511,36 @@
    "origin": "daily",
    "added": "2026-11-28",
    "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "rs:701zt-3k908",
+   "url": "https://jgpausas.blogs.uv.es/2026/11/28/postfire-color-shift-in-a-mediterranean-lizard/",
+   "domain": "jgpausas.blogs.uv.es",
+   "title": "Postfire color shift in a Mediterranean lizard",
+   "category": "research_report",
+   "topic": "bio-health",
+   "confidence": "high",
+   "political": "none",
+   "interactive": false,
+   "repo": false,
+   "arxiv": false,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": null,
+   "points": 0,
+   "comments": 0,
+   "date": "2026-11-28",
+   "submissions": 0,
+   "source": "rs",
+   "summary_zh": "研究揭示地中海蜥蜴在火灾后体色变浅以调节体温。",
+   "summary_en": "Study shows Mediterranean lizards lighten color after fire for thermoregulation.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-11-28",
+   "model": "qwen/qwen3.7-flash",
+   "doi": "10.59350/9y890-y8316",
+   "blog": "j.g. pausas' blog"
   }
  ],
  "issue": {
