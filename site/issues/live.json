@@ -24058,7 +24058,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50597612",
-   "points": 1043,
+   "points": 1044,
    "comments": 1013,
    "date": "2026-11-22",
    "submissions": 1,
@@ -26376,7 +26376,9 @@
    "source": "hn",
    "summary_zh": "Harvey对多个美国开源模型进行后训练，在代理法律推理基准上取得显著性能提升。",
    "summary_en": "Harvey post-trains US open-weight models, achieving substantial gains in agentic legal reasoning benchmarks.",
-   "linkers": [],
+   "linkers": [
+    "vedder.io"
+   ],
    "origin": "daily",
    "added": "2026-11-26",
    "model": "qwen/qwen3.7-flash"
@@ -27805,7 +27807,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50689384",
-   "points": 3,
+   "points": 4,
    "comments": 0,
    "date": "2026-11-29",
    "submissions": 1,
