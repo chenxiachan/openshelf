@@ -55,7 +55,7 @@
    "rebuttal": 6
   },
   "chains": 23,
-  "responses": 61,
+  "responses": 62,
   "median_orig_points": 202,
   "median_resp_points": 2,
   "resp_hi": [
@@ -676,6 +676,22 @@
      "source": "hn",
      "summary_zh": "作者基于MIT的weight-space编程研究，构建了能直接编辑LLM权重的植入物系统。",
      "summary_en": "The source builds on the target's weight-space programming concept by implementing and testing AI agents that write implants into LLM weights.",
+     "origin": "daily"
+    },
+    {
+     "id": "50697211",
+     "title": "Can a Model Edit Its Own Weights? A Preliminary Study",
+     "url": "https://morethanamachine.com/posts/can-a-model-edit-its-own-weights/",
+     "domain": "morethanamachine.com",
+     "date": "2026-11-30",
+     "days_after": 0,
+     "points": 1,
+     "hn_id": "50697211",
+     "relation": "replication",
+     "confidence": "high",
+     "source": "hn",
+     "summary_zh": "该文章复现了目标论文中的权重编辑实验并报告了结果。",
+     "summary_en": "The source replicates the target's weight editing experiments and reports results.",
      "origin": "daily"
     }
    ]
@@ -1826,7 +1842,8 @@
     "pixdeo.com",
     "antonrd.github.io",
     "papail.io",
-    "nishparadox.com"
+    "nishparadox.com",
+    "morethanamachine.com"
    ]
   },
   {
@@ -27300,7 +27317,7 @@
    "github_io": true,
    "cit": true,
    "hn_id": "50675526",
-   "points": 4,
+   "points": 13,
    "comments": 0,
    "date": "2026-11-28",
    "submissions": 1,
@@ -27384,8 +27401,8 @@
    "github_io": true,
    "cit": false,
    "hn_id": "50676390",
-   "points": 984,
-   "comments": 391,
+   "points": 990,
+   "comments": 393,
    "date": "2026-11-28",
    "submissions": 1,
    "source": "hn",
@@ -27414,7 +27431,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50676752",
-   "points": 319,
+   "points": 321,
    "comments": 98,
    "date": "2026-11-28",
    "submissions": 1,
@@ -27808,7 +27825,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50689384",
-   "points": 5,
+   "points": 6,
    "comments": 0,
    "date": "2026-11-29",
    "submissions": 1,
@@ -27920,7 +27937,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50691042",
-   "points": 7,
+   "points": 10,
    "comments": 0,
    "date": "2026-11-29",
    "submissions": 1,
@@ -28032,7 +28049,7 @@
    "github_io": false,
    "cit": true,
    "hn_id": "50695023",
-   "points": 3,
+   "points": 4,
    "comments": 1,
    "date": "2026-11-30",
    "submissions": 1,
