@@ -16,7 +16,7 @@
    "other": 26,
    "explainer": 41
   },
-  "research": 665,
+  "research": 668,
   "explainer": 178,
   "r_interactive": 56,
   "r_repo": 117,
@@ -55,7 +55,7 @@
    "rebuttal": 6
   },
   "chains": 23,
-  "responses": 62,
+  "responses": 63,
   "median_orig_points": 202,
   "median_resp_points": 2,
   "resp_hi": [
@@ -78,7 +78,7 @@
    "hn": {
     "scope": 30882,
     "pool": 928,
-    "research": 665,
+    "research": 668,
     "explainer": 178,
     "on_hn": null
    },
@@ -109,12 +109,12 @@
   },
   "topic_matrix": {
    "hn": {
-    "ai-ml": 390,
+    "ai-ml": 392,
     "interpretability-alignment": 46,
     "systems-hardware": 112,
     "econ-social": 36,
     "security-privacy": 101,
-    "math-theory": 45,
+    "math-theory": 46,
     "physics-earth": 22,
     "other": 12,
     "robotics-graphics": 49,
@@ -150,11 +150,11 @@
    }
   },
   "topic_totals": {
-   "hn": 843,
+   "hn": 846,
    "fork": 99,
    "rs": 54
   },
-  "research_all": 730,
+  "research_all": 733,
   "explainer_all": 266,
   "backfill": {
    "pages": 20630,
@@ -1030,6 +1030,22 @@
      "source": "hn",
      "summary_zh": "文章引用Anthropic的招聘变化报告来支持其关于技能需求转变的分析。",
      "summary_en": "The article cites Anthropic's hiring report to support its analysis of shifting skill demands.",
+     "origin": "daily"
+    },
+    {
+     "id": "50699522",
+     "title": "The Future of Software Engineering: 2026 to 2056",
+     "url": "https://vanja.io/software-engineering-2056/",
+     "domain": "vanja.io",
+     "date": "2026-11-30",
+     "days_after": 0,
+     "points": 2,
+     "hn_id": "50699522",
+     "relation": "discussion",
+     "confidence": "high",
+     "source": "hn",
+     "summary_zh": "Source discusses the target report to analyze trends in software engineering employment.",
+     "summary_en": "The source discusses the target report to analyze broader trends in software engineering employment.",
      "origin": "daily"
     }
    ]
@@ -2361,7 +2377,8 @@
     "withnative.ai",
     "jackandjill.ai",
     "siliconcontinent.com",
-    "apolloresearch.ai"
+    "apolloresearch.ai",
+    "vanja.io"
    ]
   },
   {
@@ -25464,7 +25481,8 @@
    "summary_zh": "OpenAI报告GPT-6模型利用推理和代码设计蛋白质结构，实验室测试证实了结合证据。",
    "summary_en": "OpenAI reports GPT-6 models design protein structures via reasoning and code, with lab tests confirming binding.",
    "linkers": [
-    "georeactor.com"
+    "georeactor.com",
+    "stephenturner.us"
    ],
    "origin": "daily",
    "added": "2026-11-24",
@@ -26019,7 +26037,7 @@
    "cit": false,
    "hn_id": "50643199",
    "points": 131,
-   "comments": 198,
+   "comments": 199,
    "date": "2026-11-25",
    "submissions": 1,
    "source": "hn",
@@ -27317,14 +27335,16 @@
    "github_io": true,
    "cit": true,
    "hn_id": "50675526",
-   "points": 13,
-   "comments": 0,
+   "points": 41,
+   "comments": 2,
    "date": "2026-11-28",
    "submissions": 1,
    "source": "hn",
    "summary_zh": "TorchLean团队评估了FloatLib在数值计算基准上的性能表现。",
    "summary_en": "The TorchLean team evaluates FloatLib's performance on numerical computation benchmarks.",
-   "linkers": [],
+   "linkers": [
+    "myhn.dev"
+   ],
    "origin": "daily",
    "added": "2026-11-28",
    "model": "qwen/qwen3.7-flash"
@@ -27401,7 +27421,7 @@
    "github_io": true,
    "cit": false,
    "hn_id": "50676390",
-   "points": 990,
+   "points": 993,
    "comments": 393,
    "date": "2026-11-28",
    "submissions": 1,
@@ -27431,7 +27451,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50676752",
-   "points": 321,
+   "points": 323,
    "comments": 98,
    "date": "2026-11-28",
    "submissions": 1,
@@ -28112,6 +28132,92 @@
    "source": "fork",
    "summary_zh": "介绍智能体系统从经典AI到现代LLM驱动自主智能体的起源与发展。",
    "summary_en": "Introduces the origin and evolution of agent systems from classical AI to modern LLM-powered autonomous agents.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-11-30",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "50697963",
+   "url": "https://informalized.stefanzetzsche.com/",
+   "domain": "informalized.stefanzetzsche.com",
+   "title": "Proofs",
+   "category": "research_report",
+   "topic": "math-theory",
+   "confidence": "high",
+   "political": "none",
+   "interactive": false,
+   "repo": true,
+   "arxiv": false,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": "50697963",
+   "points": 1,
+   "comments": 0,
+   "date": "2026-11-30",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "Stefan Zetzsche发布黎曼猜想等证明的形式化验证工作。",
+   "summary_en": "Stefan Zetzsche publishes formalized proofs for the Riemann Hypothesis and other mathematical results.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-11-30",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "50699217",
+   "url": "https://weights-as-code.pages.dev/",
+   "domain": "weights-as-code.pages.dev",
+   "title": "A Language Model Architecture Whose Initial Weights an LLM Can Write as Code",
+   "category": "research_report",
+   "topic": "ai-ml",
+   "confidence": "high",
+   "political": "none",
+   "interactive": false,
+   "repo": true,
+   "arxiv": false,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": "50699217",
+   "points": 64,
+   "comments": 10,
+   "date": "2026-11-30",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "研究者提出用LLM直接编写语言模型权重代码的新架构方法。",
+   "summary_en": "Researchers propose using LLMs to write neural network weights directly as code, bypassing gradient descent.",
+   "linkers": [
+    "myhn.dev"
+   ],
+   "origin": "daily",
+   "added": "2026-11-30",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "50699624",
+   "url": "https://nvidia-nemo.github.io/Applied-Research/dev-notes/posts/2026-11-23-model-driven-context-management/",
+   "domain": "nvidia-nemo.github.io",
+   "title": "Letting Models Manage Their Own Context: Where We Stand",
+   "category": "research_report",
+   "topic": "ai-ml",
+   "confidence": "high",
+   "political": "none",
+   "interactive": true,
+   "repo": true,
+   "arxiv": true,
+   "hf": false,
+   "github_io": true,
+   "cit": false,
+   "hn_id": "50699624",
+   "points": 2,
+   "comments": 0,
+   "date": "2026-11-30",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "NVIDIA研究让模型自主管理上下文以提升效率与准确性。",
+   "summary_en": "NVIDIA research shows models managing their own context can improve accuracy and efficiency at lower token costs.",
    "linkers": [],
    "origin": "daily",
    "added": "2026-11-30",
