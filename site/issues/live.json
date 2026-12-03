@@ -20896,7 +20896,9 @@
    "source": "hn",
    "summary_zh": "文章详解现代LLM中位置编码机制，包括RoPE及最新架构的选择。",
    "summary_en": "The article explains positional embedding mechanisms in modern LLMs, including RoPE and recent architectural choices.",
-   "linkers": [],
+   "linkers": [
+    "ianbarber.blog"
+   ],
    "origin": "daily",
    "added": "2026-11-15",
    "model": "qwen/qwen3.7-flash"
