@@ -1,6 +1,6 @@
 {
- "hn_since": 1796246553,
- "rs_since": "2026-12-01",
+ "hn_since": 1796264983,
+ "rs_since": "2026-12-02",
  "feed_cache": {
   "https://constantinamarkou.github.io/feed.xml": {
    "etag": "\"6acffcae-19de\"",
@@ -35,8 +35,8 @@
    "modified": "Wed, 25 Nov 2026 04:52:41 GMT"
   }
  },
- "runs": 202,
+ "runs": 203,
  "feeds_last": "2026-11-28",
- "last_run": "2026-12-02",
- "forks_scan": "2026-12-02"
+ "last_run": "2026-12-03",
+ "forks_scan": "2026-12-03"
 }
