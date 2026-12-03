@@ -16,7 +16,7 @@
    "other": 26,
    "explainer": 41
   },
-  "research": 719,
+  "research": 720,
   "explainer": 202,
   "r_interactive": 56,
   "r_repo": 117,
@@ -78,7 +78,7 @@
    "hn": {
     "scope": 30882,
     "pool": 928,
-    "research": 719,
+    "research": 720,
     "explainer": 202,
     "on_hn": null
    },
@@ -109,7 +109,7 @@
   },
   "topic_matrix": {
    "hn": {
-    "ai-ml": 432,
+    "ai-ml": 433,
     "interpretability-alignment": 47,
     "systems-hardware": 123,
     "econ-social": 39,
@@ -150,11 +150,11 @@
    }
   },
   "topic_totals": {
-   "hn": 921,
+   "hn": 922,
    "fork": 104,
    "rs": 56
   },
-  "research_all": 790,
+  "research_all": 791,
   "explainer_all": 291,
   "backfill": {
    "pages": 20630,
@@ -30481,7 +30481,7 @@
    "github_io": true,
    "cit": true,
    "hn_id": "50740535",
-   "points": 273,
+   "points": 274,
    "comments": 79,
    "date": "2026-12-03",
    "submissions": 1,
@@ -30649,8 +30649,8 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50745210",
-   "points": 180,
-   "comments": 100,
+   "points": 184,
+   "comments": 103,
    "date": "2026-12-03",
    "submissions": 1,
    "source": "hn",
@@ -30761,8 +30761,8 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50747426",
-   "points": 19,
-   "comments": 4,
+   "points": 24,
+   "comments": 8,
    "date": "2026-12-03",
    "submissions": 1,
    "source": "hn",
@@ -30886,6 +30886,34 @@
    "model": "qwen/qwen3.7-flash",
    "doi": "10.59350/006s5-wtx13",
    "blog": "Corin Wagen"
+  },
+  {
+   "id": "50752509",
+   "url": "https://www.anthropic.com/research/2026-midterms",
+   "domain": "anthropic.com",
+   "title": "Looking back on the 2026 midterms",
+   "category": "research_report",
+   "topic": "ai-ml",
+   "confidence": "high",
+   "political": "strong",
+   "interactive": false,
+   "repo": false,
+   "arxiv": false,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": "50752509",
+   "points": 2,
+   "comments": 0,
+   "date": "2026-12-03",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "Anthropic分析2026年美国中期选举期间Claude用户对话数据及政治使用情况。",
+   "summary_en": "Anthropic analyzes user conversation data on Claude during the 2026 US midterm elections.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-03",
+   "model": "qwen/qwen3.7-flash"
   }
  ],
  "issue": {
