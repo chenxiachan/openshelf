@@ -16,8 +16,8 @@
    "other": 26,
    "explainer": 41
   },
-  "research": 718,
-  "explainer": 201,
+  "research": 719,
+  "explainer": 202,
   "r_interactive": 56,
   "r_repo": 117,
   "r_arxiv": 145,
@@ -54,8 +54,8 @@
    "discussion": 7,
    "rebuttal": 6
   },
-  "chains": 29,
-  "responses": 70,
+  "chains": 30,
+  "responses": 71,
   "median_orig_points": 202,
   "median_resp_points": 2,
   "resp_hi": [
@@ -78,8 +78,8 @@
    "hn": {
     "scope": 30882,
     "pool": 928,
-    "research": 718,
-    "explainer": 201,
+    "research": 719,
+    "explainer": 202,
     "on_hn": null
    },
    "fork": {
@@ -100,7 +100,7 @@
    "rs": {
     "pool": 172,
     "blogs": 60,
-    "research": 33,
+    "research": 34,
     "explainer": 22,
     "on_hn": 12,
     "re_on_hn": 7,
@@ -109,9 +109,9 @@
   },
   "topic_matrix": {
    "hn": {
-    "ai-ml": 431,
+    "ai-ml": 432,
     "interpretability-alignment": 47,
-    "systems-hardware": 122,
+    "systems-hardware": 123,
     "econ-social": 39,
     "security-privacy": 108,
     "math-theory": 53,
@@ -138,7 +138,7 @@
     "other": 1
    },
    "rs": {
-    "physics-earth": 6,
+    "physics-earth": 7,
     "econ-social": 8,
     "scholarly-communication": 14,
     "ai-ml": 6,
@@ -150,12 +150,12 @@
    }
   },
   "topic_totals": {
-   "hn": 919,
+   "hn": 921,
    "fork": 104,
-   "rs": 55
+   "rs": 56
   },
-  "research_all": 788,
-  "explainer_all": 290,
+  "research_all": 790,
+  "explainer_all": 291,
   "backfill": {
    "pages": 20630,
    "errors": 2217,
@@ -2077,6 +2077,50 @@
      "origin": "daily"
     }
    ]
+  },
+  {
+   "original": {
+    "id": "50398678",
+    "url": "https://www.anthropic.com/research/components-of-agent-memory",
+    "domain": "anthropic.com",
+    "title": "The components of agent memory",
+    "category": "research_report",
+    "topic": "ai-ml",
+    "confidence": "high",
+    "political": "none",
+    "interactive": false,
+    "repo": true,
+    "arxiv": true,
+    "hf": false,
+    "github_io": false,
+    "cit": false,
+    "hn_id": "50398678",
+    "points": 8,
+    "comments": 0,
+    "date": "2026-11-06",
+    "submissions": 1,
+    "source": "hn",
+    "summary_zh": "Anthropic研究展示Claude如何通过“做梦”机制整理记忆并纠正错误。",
+    "summary_en": "Anthropic research shows how Claude organizes memory and corrects errors via a 'dreaming' mechanism."
+   },
+   "responses": [
+    {
+     "id": "50750027",
+     "title": "The bitter lesson for agent memory",
+     "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+     "domain": "hatchery.build",
+     "date": "2026-12-03",
+     "days_after": 0,
+     "points": 3,
+     "hn_id": "50750027",
+     "relation": "discussion",
+     "confidence": "high",
+     "source": "hn",
+     "summary_zh": "源文章以Anthropic的代理记忆定义为背景，提出基于事件日志搜索的新设计。",
+     "summary_en": "The source discusses Anthropic's definition of agent memory to propose a new design based on event log search.",
+     "origin": "daily"
+    }
+   ]
   }
  ],
  "reports": [
@@ -2340,7 +2384,8 @@
     "kagent.dev",
     "notebookcheck.net",
     "substack.com",
-    "xda-developers.com"
+    "xda-developers.com",
+    "ricfulop.github.io"
    ]
   },
   {
@@ -13058,7 +13103,9 @@
    "summary_zh": "FrontierCS 2基准用48个开放式CS研发任务评测AI智能体",
    "summary_en": "A benchmark of 48 open-ended computer science R&D tasks for evaluating AI agents.",
    "origin": "backfill",
-   "linkers": []
+   "linkers": [
+    "berkeley.edu"
+   ]
   },
   {
    "id": "50205746",
@@ -26342,7 +26389,7 @@
    "cit": false,
    "hn_id": "50643199",
    "points": 131,
-   "comments": 202,
+   "comments": 204,
    "date": "2026-11-25",
    "submissions": 1,
    "source": "hn",
@@ -28690,8 +28737,8 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50702171",
-   "points": 453,
-   "comments": 80,
+   "points": 455,
+   "comments": 81,
    "date": "2026-11-30",
    "submissions": 1,
    "source": "hn",
@@ -28831,7 +28878,7 @@
    "cit": false,
    "hn_id": "50704220",
    "points": 5,
-   "comments": 0,
+   "comments": 1,
    "date": "2026-11-30",
    "submissions": 1,
    "source": "hn",
@@ -29251,7 +29298,7 @@
    "cit": true,
    "hn_id": "50711712",
    "points": 1,
-   "comments": 0,
+   "comments": 1,
    "date": "2026-12-01",
    "submissions": 1,
    "source": "hn",
@@ -29315,7 +29362,9 @@
    "source": "hn",
    "summary_zh": "NIST报告描述了从量子脆弱算法向后量子密码标准过渡的方法和支持政策。",
    "summary_en": "NIST report describes the approach to transitioning from quantum-vulnerable algorithms to post-quantum cryptography standards.",
-   "linkers": [],
+   "linkers": [
+    "ricfulop.github.io"
+   ],
    "origin": "daily",
    "added": "2026-12-01",
    "model": "qwen/qwen3.7-flash"
@@ -30432,8 +30481,8 @@
    "github_io": true,
    "cit": true,
    "hn_id": "50740535",
-   "points": 247,
-   "comments": 66,
+   "points": 273,
+   "comments": 79,
    "date": "2026-12-03",
    "submissions": 1,
    "source": "hn",
@@ -30600,8 +30649,8 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50745210",
-   "points": 120,
-   "comments": 54,
+   "points": 180,
+   "comments": 100,
    "date": "2026-12-03",
    "submissions": 1,
    "source": "hn",
@@ -30712,8 +30761,8 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50747426",
-   "points": 1,
-   "comments": 0,
+   "points": 19,
+   "comments": 4,
    "date": "2026-12-03",
    "submissions": 1,
    "source": "hn",
@@ -30751,6 +30800,92 @@
    "origin": "daily",
    "added": "2026-12-03",
    "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "50750125",
+   "url": "https://three.dev/blog/how-the-memory-for-a-million-tokens-shrank",
+   "domain": "three.dev",
+   "title": "GPU memory for 1M tokens of context, from standard attention to DeepSeek-V4.1-Flash",
+   "category": "explainer",
+   "topic": "systems-hardware",
+   "confidence": "high",
+   "political": "none",
+   "interactive": false,
+   "repo": true,
+   "arxiv": true,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": "50750125",
+   "points": 1,
+   "comments": 1,
+   "date": "2026-12-03",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "文章详解从标准注意力到DeepSeek-V4.1-Flash的GPU显存优化技术演进。",
+   "summary_en": "Explains the technical evolution of GPU memory optimization for long context windows. ",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-03",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "50752176",
+   "url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+   "domain": "bair.berkeley.edu",
+   "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2 – The Berkeley Artificial Intelligence Research Blog",
+   "category": "research_report",
+   "topic": "ai-ml",
+   "confidence": "high",
+   "political": "none",
+   "interactive": false,
+   "repo": true,
+   "arxiv": true,
+   "hf": true,
+   "github_io": false,
+   "cit": false,
+   "hn_id": "50752176",
+   "points": 1,
+   "comments": 0,
+   "date": "2026-12-03",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "伯克利BAIR发布FrontierCS 2基准，评估AI代理重写计算机科学论文代码的能力。",
+   "summary_en": "Berkeley BAIR introduces FrontierCS 2 benchmark to evaluate AI agents rewriting CS papers. ",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-03",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "rs:r8wbh-60q42",
+   "url": "https://cwagen.substack.com/p/many-body-dispersion-in-argon",
+   "domain": "cwagen.substack.com",
+   "title": "Many-Body Dispersion in Argon",
+   "category": "research_report",
+   "topic": "physics-earth",
+   "confidence": "medium",
+   "political": "none",
+   "interactive": false,
+   "repo": true,
+   "arxiv": true,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": null,
+   "points": 0,
+   "comments": 0,
+   "date": "2026-12-03",
+   "submissions": 0,
+   "source": "rs",
+   "summary_zh": "Corin Wagen分析多体色散对氩液态行为模拟的影响及DFT功能表现。",
+   "summary_en": "Analysis of many-body dispersion effects in argon liquid simulations using DFT functionals. ",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-03",
+   "model": "qwen/qwen3.7-flash",
+   "doi": "10.59350/006s5-wtx13",
+   "blog": "Corin Wagen"
   }
  ],
  "issue": {
