@@ -16,7 +16,7 @@
    "other": 26,
    "explainer": 41
   },
-  "research": 725,
+  "research": 727,
   "explainer": 203,
   "r_interactive": 56,
   "r_repo": 117,
@@ -78,7 +78,7 @@
    "hn": {
     "scope": 30882,
     "pool": 928,
-    "research": 725,
+    "research": 727,
     "explainer": 203,
     "on_hn": null
    },
@@ -109,7 +109,7 @@
   },
   "topic_matrix": {
    "hn": {
-    "ai-ml": 437,
+    "ai-ml": 439,
     "interpretability-alignment": 47,
     "systems-hardware": 125,
     "econ-social": 39,
@@ -150,11 +150,11 @@
    }
   },
   "topic_totals": {
-   "hn": 928,
+   "hn": 930,
    "fork": 104,
    "rs": 56
   },
-  "research_all": 796,
+  "research_all": 798,
   "explainer_all": 292,
   "backfill": {
    "pages": 20630,
@@ -2155,7 +2155,7 @@
      "domain": "est.github.io",
      "date": "2026-12-04",
      "days_after": 2.7,
-     "points": 3,
+     "points": 4,
      "hn_id": "50755636",
      "relation": "discussion",
      "confidence": "high",
@@ -3479,7 +3479,8 @@
     "gov.uk",
     "substack.com",
     "aifutures.org",
-    "lesswrong.com"
+    "lesswrong.com",
+    "transformer-circuits.pub"
    ]
   },
   {
@@ -18232,7 +18233,9 @@
    "source": "hn",
    "summary_zh": "论证LLM神经元是可解释的计算单元，具有功能稀疏性和语义单一性。",
    "summary_en": "Argues that LLM neurons are interpretable computational units with functional sparsity and semantic clarity.",
-   "linkers": [],
+   "linkers": [
+    "transformer-circuits.pub"
+   ],
    "origin": "daily",
    "added": "2026-11-10",
    "model": "qwen/qwen3.7-flash"
@@ -19176,7 +19179,8 @@
     "leanprover-community.github.io",
     "nikolasgoebel.com",
     "scientificamerican.com",
-    "substack.com"
+    "substack.com",
+    "buzzing.cc"
    ],
    "origin": "daily",
    "added": "2026-11-12",
@@ -23399,7 +23403,9 @@
    "source": "hn",
    "summary_zh": "个人项目Amber Eye通过AlphaZero风格训练玩Slay the Spire。",
    "summary_en": "Personal project Amber Eye plays Slay the Spire using AlphaZero-style training.",
-   "linkers": [],
+   "linkers": [
+    "buzzing.cc"
+   ],
    "origin": "daily",
    "added": "2026-11-19",
    "model": "qwen/qwen3.7-flash"
@@ -23824,7 +23830,8 @@
    "summary_zh": "IETF草案提出Merkle Tree证书，将X.509与证书透明度日志集成以降低开销。",
    "summary_en": "IETF draft proposes Merkle Tree certificates integrating X.509 with certificate transparency logs.",
    "linkers": [
-    "cloudflare.com"
+    "cloudflare.com",
+    "blog.google"
    ],
    "origin": "daily",
    "added": "2026-11-21",
@@ -25971,7 +25978,9 @@
    "source": "hn",
    "summary_zh": "Datadog发布Ephyra库，利用AI代理进行属性测试并发现数百个漏洞。",
    "summary_en": "Datadog releases Ephyra, an agentic testing library that uncovered hundreds of bugs in open-source systems.",
-   "linkers": [],
+   "linkers": [
+    "buzzing.cc"
+   ],
    "origin": "daily",
    "added": "2026-11-24",
    "model": "qwen/qwen3.7-flash"
@@ -27015,7 +27024,9 @@
    "source": "hn",
    "summary_zh": "Anthropic研究通过关闭神经元验证了个体神经元在可解释性中的贡献。",
    "summary_en": "Anthropic research validates individual neuron contributions to interpretability by switching them off.",
-   "linkers": [],
+   "linkers": [
+    "transformer-circuits.pub"
+   ],
    "origin": "daily",
    "added": "2026-11-26",
    "model": "qwen/qwen3.7-flash"
@@ -28796,7 +28807,9 @@
    "source": "hn",
    "summary_zh": "通过可视化指南比较Pi、OpenCode、Hermes和OpenClaw等Agent框架。",
    "summary_en": "Visual guide comparing agent harnesses like Pi, OpenCode, Hermes, and OpenClaw.",
-   "linkers": [],
+   "linkers": [
+    "buzzing.cc"
+   ],
    "origin": "daily",
    "added": "2026-11-30",
    "model": "qwen/qwen3.7-flash"
@@ -29725,7 +29738,9 @@
    "source": "hn",
    "summary_zh": "Kiran Gopinathan 使用 Lean 验证 FizzBuzz 性能，展示形式化方法在系统优化中的应用。",
    "summary_en": "Kiran Gopinathan uses Lean to verify FizzBuzz performance, demonstrating formal methods in systems optimization.",
-   "linkers": [],
+   "linkers": [
+    "buzzing.cc"
+   ],
    "origin": "daily",
    "added": "2026-12-02",
    "model": "qwen/qwen3.7-flash"
@@ -30534,8 +30549,8 @@
    "github_io": true,
    "cit": true,
    "hn_id": "50740535",
-   "points": 284,
-   "comments": 85,
+   "points": 287,
+   "comments": 88,
    "date": "2026-12-03",
    "submissions": 1,
    "source": "hn",
@@ -30702,8 +30717,8 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50745210",
-   "points": 222,
-   "comments": 116,
+   "points": 229,
+   "comments": 123,
    "date": "2026-12-03",
    "submissions": 1,
    "source": "hn",
@@ -30814,8 +30829,8 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50747426",
-   "points": 109,
-   "comments": 33,
+   "points": 129,
+   "comments": 40,
    "date": "2026-12-03",
    "submissions": 1,
    "source": "hn",
@@ -30956,7 +30971,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50752509",
-   "points": 3,
+   "points": 4,
    "comments": 0,
    "date": "2026-12-03",
    "submissions": 1,
@@ -31040,8 +31055,8 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50753972",
-   "points": 10,
-   "comments": 2,
+   "points": 18,
+   "comments": 6,
    "date": "2026-12-03",
    "submissions": 1,
    "source": "hn",
@@ -31096,7 +31111,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50756053",
-   "points": 2,
+   "points": 3,
    "comments": 0,
    "date": "2026-12-04",
    "submissions": 1,
@@ -31124,13 +31139,69 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50756431",
-   "points": 1,
+   "points": 2,
    "comments": 1,
    "date": "2026-12-04",
    "submissions": 1,
    "source": "hn",
    "summary_zh": "介绍在本地小上下文窗口模型上运行编码代理的优化技巧。",
    "summary_en": "Techniques for running coding agents on local models with small context windows.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-04",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "50757665",
+   "url": "https://epoch.ai/data-insights/ai-image-detection-accuracy",
+   "domain": "epoch.ai",
+   "title": "People spot AI-generated images from recent models 54% of the time, close to chance",
+   "category": "research_report",
+   "topic": "ai-ml",
+   "confidence": "high",
+   "political": "none",
+   "interactive": false,
+   "repo": true,
+   "arxiv": false,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": "50757665",
+   "points": 1,
+   "comments": 1,
+   "date": "2026-12-04",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "Epoch AI研究显示美国成年人识别2025年后发布的AI生成图像的正确率约为54%，接近随机水平。",
+   "summary_en": "Epoch AI study finds US adults identify post-2025 AI images at 54%, near chance level.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-04",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "50758362",
+   "url": "https://surgehq.ai/blog/sudo-l7",
+   "domain": "surgehq.ai",
+   "title": "sudo L7: Do Coding Agents Have the Taste and Judgment of Staff Engineers?",
+   "category": "research_report",
+   "topic": "ai-ml",
+   "confidence": "high",
+   "political": "none",
+   "interactive": false,
+   "repo": false,
+   "arxiv": true,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": "50758362",
+   "points": 1,
+   "comments": 0,
+   "date": "2026-12-04",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "Surge AI发布sudo L7基准测试，评估AI编码代理是否具备高级工程师的工程判断力而非仅代码正确性。",
+   "summary_en": "Surge AI introduces sudo L7 benchmark to test if coding agents possess staff-level engineering judgment.",
    "linkers": [],
    "origin": "daily",
    "added": "2026-12-04",
