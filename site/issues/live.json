@@ -16,7 +16,7 @@
    "other": 26,
    "explainer": 41
   },
-  "research": 727,
+  "research": 728,
   "explainer": 203,
   "r_interactive": 56,
   "r_repo": 117,
@@ -55,7 +55,7 @@
    "rebuttal": 6
   },
   "chains": 31,
-  "responses": 72,
+  "responses": 74,
   "median_orig_points": 202,
   "median_resp_points": 2,
   "resp_hi": [
@@ -78,7 +78,7 @@
    "hn": {
     "scope": 30882,
     "pool": 928,
-    "research": 727,
+    "research": 728,
     "explainer": 203,
     "on_hn": null
    },
@@ -101,7 +101,7 @@
     "pool": 172,
     "blogs": 60,
     "research": 34,
-    "explainer": 22,
+    "explainer": 23,
     "on_hn": 12,
     "re_on_hn": 7,
     "german": 39
@@ -111,7 +111,7 @@
    "hn": {
     "ai-ml": 439,
     "interpretability-alignment": 47,
-    "systems-hardware": 125,
+    "systems-hardware": 126,
     "econ-social": 39,
     "security-privacy": 108,
     "math-theory": 53,
@@ -146,16 +146,17 @@
     "systems-hardware": 3,
     "bio-health": 9,
     "other": 3,
-    "math-theory": 1
+    "math-theory": 1,
+    "engineering-env": 1
    }
   },
   "topic_totals": {
-   "hn": 930,
+   "hn": 931,
    "fork": 104,
-   "rs": 56
+   "rs": 57
   },
-  "research_all": 798,
-  "explainer_all": 292,
+  "research_all": 799,
+  "explainer_all": 293,
   "backfill": {
    "pages": 20630,
    "errors": 2217,
@@ -2162,6 +2163,38 @@
      "source": "hn",
      "summary_zh": "该博客文章讨论 NIST IR 8547 标准，并检查其实施现状。",
      "summary_en": "The blog post discusses NIST IR 8547 standards and checks their implementation status.",
+     "origin": "daily"
+    },
+    {
+     "id": "50759407",
+     "title": "Your Cryptography Conspiracy Theory Is Wrong",
+     "url": "https://soatok.blog/2026/10/29/your-cryptography-conspiracy-theory-is-wrong/",
+     "domain": "soatok.blog",
+     "date": "2026-12-04",
+     "days_after": 3.1,
+     "points": 3,
+     "hn_id": "50759407",
+     "relation": "discussion",
+     "confidence": "high",
+     "source": "hn",
+     "summary_zh": "文章讨论了NIST IR 8547相关的NSA/NIST阴谋论并解释其为何错误。",
+     "summary_en": "The source discusses conspiracy theories regarding NIST IR 8547 and explains why they are wrong.",
+     "origin": "daily"
+    },
+    {
+     "id": "50761068",
+     "title": "Are Passkeys quantum safe? Passkeys and PQC in 2026",
+     "url": "https://www.corbado.com/blog/are-passkeys-quantum-safe",
+     "domain": "corbado.com",
+     "date": "2026-12-04",
+     "days_after": 3.2,
+     "points": 1,
+     "hn_id": "50761068",
+     "relation": "extension",
+     "confidence": "high",
+     "source": "hn",
+     "summary_zh": "文章基于NIST IR 8547标准提供Passkeys后量子迁移的具体实施建议。",
+     "summary_en": "The source provides specific implementation advice for post-quantum passkey migration based on NIST IR 8547.",
      "origin": "daily"
     }
    ]
@@ -16380,7 +16413,9 @@
    "source": "hn",
    "summary_zh": "METR报告指出Anthropic在2026年10月利用AI加速研发的能力提升了约两倍。",
    "summary_en": "METR report finds Anthropic's AI R&D acceleration doubled by October 2026 due to AI automation.",
-   "linkers": [],
+   "linkers": [
+    "mdickens.me"
+   ],
    "origin": "daily",
    "added": "2026-11-07",
    "model": "qwen/qwen3.7-flash"
@@ -19493,7 +19528,8 @@
    "summary_zh": "通过模型权重指纹分析，发现中国AI公司使用了受出口管制的NVIDIA Blackwell GPU。",
    "summary_en": "Forensic analysis of model weights reveals Chinese AI firms used export-controlled NVIDIA Blackwell GPUs.",
    "linkers": [
-    "interconnected.org"
+    "interconnected.org",
+    "techstatecraft.org"
    ],
    "origin": "daily",
    "added": "2026-11-13",
@@ -25882,7 +25918,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50634658",
-   "points": 358,
+   "points": 359,
    "comments": 97,
    "date": "2026-11-24",
    "submissions": 1,
@@ -29429,7 +29465,9 @@
    "summary_en": "NIST report describes the approach to transitioning from quantum-vulnerable algorithms to post-quantum cryptography standards.",
    "linkers": [
     "ricfulop.github.io",
-    "est.github.io"
+    "est.github.io",
+    "soatok.blog",
+    "corbado.com"
    ],
    "origin": "daily",
    "added": "2026-12-01",
@@ -30549,8 +30587,8 @@
    "github_io": true,
    "cit": true,
    "hn_id": "50740535",
-   "points": 288,
-   "comments": 88,
+   "points": 292,
+   "comments": 89,
    "date": "2026-12-03",
    "submissions": 1,
    "source": "hn",
@@ -30717,8 +30755,8 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50745210",
-   "points": 230,
-   "comments": 123,
+   "points": 233,
+   "comments": 125,
    "date": "2026-12-03",
    "submissions": 1,
    "source": "hn",
@@ -30829,8 +30867,8 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50747426",
-   "points": 135,
-   "comments": 42,
+   "points": 154,
+   "comments": 53,
    "date": "2026-12-03",
    "submissions": 1,
    "source": "hn",
@@ -31055,8 +31093,8 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50753972",
-   "points": 19,
-   "comments": 8,
+   "points": 23,
+   "comments": 9,
    "date": "2026-12-03",
    "submissions": 1,
    "source": "hn",
@@ -31206,6 +31244,64 @@
    "origin": "daily",
    "added": "2026-12-04",
    "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "50760104",
+   "url": "https://infino.ai/blog/or-queries/",
+   "domain": "infino.ai",
+   "title": "How Infino makes OR queries fast",
+   "category": "research_report",
+   "topic": "systems-hardware",
+   "confidence": "high",
+   "political": "none",
+   "interactive": false,
+   "repo": true,
+   "arxiv": true,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": "50760104",
+   "points": 2,
+   "comments": 0,
+   "date": "2026-12-04",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "Infino介绍其BM25 OR查询优化技术，通过窗口化MaxScore内核提升Agent搜索速度。",
+   "summary_en": "Infino describes its BM25 OR query optimization using windowed MaxScore kernels to speed up agent search.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-04",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "rs:28hcj-ewb91",
+   "url": "https://medical-education.pages.ub.uni-bielefeld.de/research/mes-blog/posts/2026-XX-YY-speed-watching/",
+   "domain": "medical-education.pages.ub.uni-bielefeld.de",
+   "title": "Doppelt so schnell, halb so gut?",
+   "category": "explainer",
+   "topic": "engineering-env",
+   "confidence": "high",
+   "political": "none",
+   "interactive": false,
+   "repo": false,
+   "arxiv": false,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": null,
+   "points": 0,
+   "comments": 0,
+   "date": "2026-12-03",
+   "submissions": 0,
+   "source": "rs",
+   "summary_zh": "研究综述显示加速播放讲座视频在1.5倍速下几乎无学习损失，但2.5倍速效果显著下降。",
+   "summary_en": "Research review shows accelerated lecture videos have minimal learning loss at 1.5x speed but significant decline at 2.5x.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-04",
+   "model": "qwen/qwen3.7-flash",
+   "doi": "10.59350/nyfgm-4j692",
+   "blog": "Entscheiden(d) lernen"
   }
  ],
  "issue": {
