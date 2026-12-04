@@ -2,7 +2,7 @@
  "stats": {
   "window": [
    "2026-10-07",
-   "2026-12-03"
+   "2026-12-04"
   ],
   "stories": 30882,
   "with_url": 29815,
@@ -16,7 +16,7 @@
    "other": 26,
    "explainer": 41
   },
-  "research": 720,
+  "research": 724,
   "explainer": 202,
   "r_interactive": 56,
   "r_repo": 117,
@@ -54,8 +54,8 @@
    "discussion": 7,
    "rebuttal": 6
   },
-  "chains": 30,
-  "responses": 71,
+  "chains": 31,
+  "responses": 72,
   "median_orig_points": 202,
   "median_resp_points": 2,
   "resp_hi": [
@@ -73,12 +73,12 @@
    }
   ],
   "median_resp_rest": 2,
-  "generated": "2026-12-03",
+  "generated": "2026-12-04",
   "sources": {
    "hn": {
     "scope": 30882,
     "pool": 928,
-    "research": 720,
+    "research": 724,
     "explainer": 202,
     "on_hn": null
    },
@@ -109,9 +109,9 @@
   },
   "topic_matrix": {
    "hn": {
-    "ai-ml": 433,
+    "ai-ml": 435,
     "interpretability-alignment": 47,
-    "systems-hardware": 123,
+    "systems-hardware": 125,
     "econ-social": 39,
     "security-privacy": 108,
     "math-theory": 53,
@@ -150,11 +150,11 @@
    }
   },
   "topic_totals": {
-   "hn": 922,
+   "hn": 926,
    "fork": 104,
    "rs": 56
   },
-  "research_all": 791,
+  "research_all": 795,
   "explainer_all": 291,
   "backfill": {
    "pages": 20630,
@@ -2118,6 +2118,50 @@
      "source": "hn",
      "summary_zh": "源文章以Anthropic的代理记忆定义为背景，提出基于事件日志搜索的新设计。",
      "summary_en": "The source discusses Anthropic's definition of agent memory to propose a new design based on event log search.",
+     "origin": "daily"
+    }
+   ]
+  },
+  {
+   "original": {
+    "id": "50712831",
+    "url": "https://csrc.nist.gov/pubs/ir/8547/final",
+    "domain": "csrc.nist.gov",
+    "title": "IR 8547, Transition to Post-Quantum Cryptography Standards",
+    "category": "research_report",
+    "topic": "security-privacy",
+    "confidence": "high",
+    "political": "some",
+    "interactive": true,
+    "repo": false,
+    "arxiv": false,
+    "hf": false,
+    "github_io": false,
+    "cit": true,
+    "hn_id": "50712831",
+    "points": 1,
+    "comments": 0,
+    "date": "2026-12-01",
+    "submissions": 1,
+    "source": "hn",
+    "summary_zh": "NIST报告描述了从量子脆弱算法向后量子密码标准过渡的方法和支持政策。",
+    "summary_en": "NIST report describes the approach to transitioning from quantum-vulnerable algorithms to post-quantum cryptography standards."
+   },
+   "responses": [
+    {
+     "id": "50755636",
+     "title": "Post-Quantum HTTPS Reality Check — 8/8 use PQ key exchange, 0/8 use PQ certificates",
+     "url": "https://est.github.io/post-quantum/#live",
+     "domain": "est.github.io",
+     "date": "2026-12-04",
+     "days_after": 2.7,
+     "points": 3,
+     "hn_id": "50755636",
+     "relation": "discussion",
+     "confidence": "high",
+     "source": "hn",
+     "summary_zh": "该博客文章讨论 NIST IR 8547 标准，并检查其实施现状。",
+     "summary_en": "The blog post discusses NIST IR 8547 standards and checks their implementation status.",
      "origin": "daily"
     }
    ]
@@ -10673,7 +10717,8 @@
     "maxliuyy.github.io",
     "sid.ai",
     "lesswrong.com",
-    "asya.ai"
+    "asya.ai",
+    "habibicode.org"
    ]
   },
   {
@@ -15375,7 +15420,8 @@
    "summary_en": "Formalizes Nvidia PTX in Lean to prove GPU kernel correctness, with accompanying paper.",
    "origin": "backfill",
    "linkers": [
-    "alcidesfonseca.com"
+    "alcidesfonseca.com",
+    "risemsr.github.io"
    ]
   },
   {
@@ -17272,7 +17318,9 @@
    "source": "hn",
    "summary_zh": "BIS发布1850至2026年全球官方货币数据库，记录货币发行与废止原因。",
    "summary_en": "BIS publishes global database of official currencies from 1850 to 2026, documenting issuance and discontinuation reasons.",
-   "linkers": [],
+   "linkers": [
+    "conversableeconomist.com"
+   ],
    "origin": "daily",
    "added": "2026-11-09",
    "model": "qwen/qwen3.7-flash"
@@ -18726,7 +18774,9 @@
    "source": "hn",
    "summary_zh": "Hao AI Lab提出vstack和veriserve以实现LLM推理引擎的形式化验证。",
    "summary_en": "Hao AI Lab introduces vstack and veriserve for formal verification of LLM inference engines.",
-   "linkers": [],
+   "linkers": [
+    "risemsr.github.io"
+   ],
    "origin": "daily",
    "added": "2026-11-11",
    "model": "qwen/qwen3.7-flash"
@@ -23715,7 +23765,9 @@
    "source": "hn",
    "summary_zh": "TensorLean formally verifies GPU kernels, finding bugs in production code. ",
    "summary_en": "TensorLean presents a framework that formally verifies production GPU kernels for correctness. ",
-   "linkers": [],
+   "linkers": [
+    "risemsr.github.io"
+   ],
    "origin": "daily",
    "added": "2026-11-20",
    "model": "qwen/qwen3.7-flash"
@@ -28537,7 +28589,7 @@
    "cit": false,
    "hn_id": "50699217",
    "points": 534,
-   "comments": 186,
+   "comments": 187,
    "date": "2026-11-30",
    "submissions": 1,
    "source": "hn",
@@ -28737,7 +28789,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50702171",
-   "points": 455,
+   "points": 456,
    "comments": 81,
    "date": "2026-11-30",
    "submissions": 1,
@@ -29363,7 +29415,8 @@
    "summary_zh": "NIST报告描述了从量子脆弱算法向后量子密码标准过渡的方法和支持政策。",
    "summary_en": "NIST report describes the approach to transitioning from quantum-vulnerable algorithms to post-quantum cryptography standards.",
    "linkers": [
-    "ricfulop.github.io"
+    "ricfulop.github.io",
+    "est.github.io"
    ],
    "origin": "daily",
    "added": "2026-12-01",
@@ -30481,8 +30534,8 @@
    "github_io": true,
    "cit": true,
    "hn_id": "50740535",
-   "points": 274,
-   "comments": 79,
+   "points": 284,
+   "comments": 84,
    "date": "2026-12-03",
    "submissions": 1,
    "source": "hn",
@@ -30649,8 +30702,8 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50745210",
-   "points": 184,
-   "comments": 103,
+   "points": 220,
+   "comments": 115,
    "date": "2026-12-03",
    "submissions": 1,
    "source": "hn",
@@ -30761,8 +30814,8 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50747426",
-   "points": 24,
-   "comments": 8,
+   "points": 103,
+   "comments": 31,
    "date": "2026-12-03",
    "submissions": 1,
    "source": "hn",
@@ -30903,7 +30956,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50752509",
-   "points": 2,
+   "points": 3,
    "comments": 0,
    "date": "2026-12-03",
    "submissions": 1,
@@ -30913,6 +30966,118 @@
    "linkers": [],
    "origin": "daily",
    "added": "2026-12-03",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "50753388",
+   "url": "https://attentiontuning.ai/blog/asking-is-not-waiting",
+   "domain": "attentiontuning.ai",
+   "title": "Asking is not waiting",
+   "category": "research_report",
+   "topic": "ai-ml",
+   "confidence": "high",
+   "political": "none",
+   "interactive": false,
+   "repo": false,
+   "arxiv": true,
+   "hf": true,
+   "github_io": false,
+   "cit": false,
+   "hn_id": "50753388",
+   "points": 1,
+   "comments": 0,
+   "date": "2026-12-03",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "对 Claude Fable 5.2 编码代理在等待用户回复时行为的探索性实验报告。",
+   "summary_en": "An exploratory report on coding agent behavior when waiting for user replies during task execution.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-04",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "50753805",
+   "url": "https://epoch.ai/benchmarks/terminal-bench-4/review",
+   "domain": "epoch.ai",
+   "title": "Terminal-Bench 4.0.0–Benchmark review",
+   "category": "research_report",
+   "topic": "ai-ml",
+   "confidence": "high",
+   "political": "none",
+   "interactive": false,
+   "repo": true,
+   "arxiv": false,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": "50753805",
+   "points": 1,
+   "comments": 0,
+   "date": "2026-12-03",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "Epoch AI 审查 Terminal-Bench 4.0.0，因评分缺陷将其标记为有瑕疵。",
+   "summary_en": "Epoch AI reviews Terminal-Bench 4.0.0, designating it as Flawed due to scoring defects.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-04",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "50753972",
+   "url": "https://fzakaria.com/2026/12/03/stop-linking-by-symbol",
+   "domain": "fzakaria.com",
+   "title": "Stop linking by symbol: from O(symbols) to O(store paths)",
+   "category": "research_report",
+   "topic": "systems-hardware",
+   "confidence": "high",
+   "political": "none",
+   "interactive": false,
+   "repo": true,
+   "arxiv": true,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": "50753972",
+   "points": 9,
+   "comments": 0,
+   "date": "2026-12-03",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "Farid Zakaria 介绍其博士研究中的动态链接优化技术 Shrinkwrap 和 MatR。",
+   "summary_en": "Farid Zakaria presents dynamic linking optimizations from his PhD thesis: Shrinkwrap and MatR.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-04",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "50755687",
+   "url": "https://risemsr.github.io/blog/2026-12-03-resolve-megakernels/",
+   "domain": "risemsr.github.io",
+   "title": "Test, Reduce, Prove: Validating the Most Complex AI GPU Kernels with RESOLVE",
+   "category": "research_report",
+   "topic": "systems-hardware",
+   "confidence": "high",
+   "political": "none",
+   "interactive": false,
+   "repo": true,
+   "arxiv": true,
+   "hf": false,
+   "github_io": true,
+   "cit": false,
+   "hn_id": "50755687",
+   "points": 2,
+   "comments": 0,
+   "date": "2026-12-04",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "MSR RiSE 团队提出 RESOLVE 方法，验证复杂的 AI GPU 内核正确性。",
+   "summary_en": "MSR RiSE team introduces RESOLVE, a validation approach for complex AI GPU mega-kernels.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-04",
    "model": "qwen/qwen3.7-flash"
   }
  ],
