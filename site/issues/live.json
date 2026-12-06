@@ -16,7 +16,7 @@
    "other": 26,
    "explainer": 41
   },
-  "research": 747,
+  "research": 748,
   "explainer": 205,
   "r_interactive": 56,
   "r_repo": 117,
@@ -78,7 +78,7 @@
    "hn": {
     "scope": 30882,
     "pool": 928,
-    "research": 747,
+    "research": 748,
     "explainer": 205,
     "on_hn": null
    },
@@ -114,7 +114,7 @@
     "systems-hardware": 128,
     "econ-social": 39,
     "security-privacy": 114,
-    "math-theory": 53,
+    "math-theory": 54,
     "physics-earth": 22,
     "other": 13,
     "robotics-graphics": 55,
@@ -151,11 +151,11 @@
    }
   },
   "topic_totals": {
-   "hn": 952,
+   "hn": 953,
    "fork": 104,
    "rs": 58
   },
-  "research_all": 818,
+  "research_all": 819,
   "explainer_all": 296,
   "backfill": {
    "pages": 20630,
@@ -18786,7 +18786,9 @@
    "source": "hn",
    "summary_zh": "Mithil Vakde训练1亿参数Transformer在ARC-AGI-2上达到37%得分，无需LLM。",
    "summary_en": "Mithil Vakde trains a 100M parameter transformer to reach 37% on ARC-AGI-2 without using large language models.",
-   "linkers": [],
+   "linkers": [
+    "arcprize.org"
+   ],
    "origin": "daily",
    "added": "2026-11-11",
    "model": "qwen/qwen3.7-flash"
@@ -31928,6 +31930,34 @@
    "model": "qwen/qwen3.7-flash",
    "doi": "10.59350/ytfwc-1sd27",
    "blog": "Thinking in spatial patterns"
+  },
+  {
+   "id": "50780499",
+   "url": "https://saariproject.web.illinois.edu/",
+   "domain": "saariproject.web.illinois.edu",
+   "title": "The Impossible Dance: Proving Saari’s four-body conjecture after 56 years",
+   "category": "research_report",
+   "topic": "math-theory",
+   "confidence": "high",
+   "political": "none",
+   "interactive": true,
+   "repo": true,
+   "arxiv": true,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": "50780499",
+   "points": 1,
+   "comments": 0,
+   "date": "2026-12-06",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "UIUC研究人员结合AI与形式化验证提出Saari四体猜想证明。",
+   "summary_en": "UIUC researchers propose a proof for Saari's four-body conjecture using AI and formal verification.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-06",
+   "model": "qwen/qwen3.7-flash"
   }
  ],
  "issue": {
