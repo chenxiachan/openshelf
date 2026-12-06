@@ -16,7 +16,7 @@
    "other": 26,
    "explainer": 41
   },
-  "research": 752,
+  "research": 753,
   "explainer": 205,
   "r_interactive": 56,
   "r_repo": 117,
@@ -55,7 +55,7 @@
    "rebuttal": 6
   },
   "chains": 31,
-  "responses": 74,
+  "responses": 75,
   "median_orig_points": 202,
   "median_resp_points": 2,
   "resp_hi": [
@@ -78,7 +78,7 @@
    "hn": {
     "scope": 30882,
     "pool": 928,
-    "research": 752,
+    "research": 753,
     "explainer": 205,
     "on_hn": null
    },
@@ -109,7 +109,7 @@
   },
   "topic_matrix": {
    "hn": {
-    "ai-ml": 452,
+    "ai-ml": 453,
     "interpretability-alignment": 48,
     "systems-hardware": 128,
     "econ-social": 39,
@@ -151,11 +151,11 @@
    }
   },
   "topic_totals": {
-   "hn": 957,
+   "hn": 958,
    "fork": 104,
    "rs": 58
   },
-  "research_all": 823,
+  "research_all": 824,
   "explainer_all": 296,
   "backfill": {
    "pages": 20630,
@@ -693,6 +693,22 @@
      "source": "hn",
      "summary_zh": "该文章复现了目标论文中的权重编辑实验并报告了结果。",
      "summary_en": "The source replicates the target's weight editing experiments and reports results.",
+     "origin": "daily"
+    },
+    {
+     "id": "50782538",
+     "title": "Booby-trapping an LLM with weight-space tripwires",
+     "url": "https://deepaksingh98.github.io/projects/safety-wire/",
+     "domain": "deepaksingh98.github.io",
+     "date": "2026-12-06",
+     "days_after": 0,
+     "points": 2,
+     "hn_id": "50782538",
+     "relation": "extension",
+     "confidence": "high",
+     "source": "hn",
+     "summary_zh": "作者基于Weight-space programming概念构建并测试了LLM的weight-space tripwire。",
+     "summary_en": "The source extends weight-space programming by creating and testing a novel tripwire mechanism.",
      "origin": "daily"
     }
    ]
@@ -2259,7 +2275,8 @@
     "antonrd.github.io",
     "papail.io",
     "nishparadox.com",
-    "morethanamachine.com"
+    "morethanamachine.com",
+    "deepaksingh98.github.io"
    ]
   },
   {
@@ -23873,7 +23890,8 @@
    "summary_en": "IETF draft proposes Merkle Tree certificates integrating X.509 with certificate transparency logs.",
    "linkers": [
     "cloudflare.com",
-    "blog.google"
+    "blog.google",
+    "windows.com"
    ],
    "origin": "daily",
    "added": "2026-11-21",
@@ -31975,7 +31993,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50780629",
-   "points": 4,
+   "points": 5,
    "comments": 0,
    "date": "2026-12-06",
    "submissions": 1,
@@ -32059,13 +32077,41 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50782250",
-   "points": 1,
-   "comments": 0,
+   "points": 6,
+   "comments": 3,
    "date": "2026-12-06",
    "submissions": 1,
    "source": "hn",
    "summary_zh": "伯克利推出FrontierCS 2基准测试，评估AI代理重写计算机科学研究代码的能力。",
    "summary_en": "Berkeley introduces FrontierCS 2 benchmark to evaluate AI agents' ability to rewrite computer science research code.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-06",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "50782538",
+   "url": "https://deepaksingh98.github.io/projects/safety-wire/",
+   "domain": "deepaksingh98.github.io",
+   "title": "Booby-trapping an LLM with weight-space tripwires",
+   "category": "research_report",
+   "topic": "ai-ml",
+   "confidence": "high",
+   "political": "none",
+   "interactive": false,
+   "repo": false,
+   "arxiv": true,
+   "hf": false,
+   "github_io": true,
+   "cit": false,
+   "hn_id": "50782538",
+   "points": 2,
+   "comments": 0,
+   "date": "2026-12-06",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "Deepak Singh在Qwen模型中手动写入神经元以构建防abliteration的安全机制。",
+   "summary_en": "Deepak Singh writes neurons into Qwen to create a safety mechanism resistant to abliteration.",
    "linkers": [],
    "origin": "daily",
    "added": "2026-12-06",
