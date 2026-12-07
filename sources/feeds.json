@@ -10610,6 +10610,12 @@
    "repo": "qudent/qudent.github.io"
   },
   {
+   "feed": "https://quentin-anthony.github.io/feed.xml",
+   "site": "quentin-anthony.github.io",
+   "template": "alfolio",
+   "repo": "Quentin-Anthony/Quentin-Anthony.github.io"
+  },
+  {
    "feed": "https://quinnmong.github.io/feed.xml",
    "site": "quinnmong.github.io",
    "template": "academicpages",
@@ -11964,6 +11970,12 @@
    "site": "shc02.github.io",
    "template": "alfolio",
    "repo": "SHC02/SHC02.github.io"
+  },
+  {
+   "feed": "https://shengjie-xu.com/feed.xml",
+   "site": "shengjie-xu.com",
+   "template": "alfolio",
+   "repo": "jayhsu0627/jayhsu0627.github.io"
   },
   {
    "feed": "https://shenzheyu.github.io/feed.xml",

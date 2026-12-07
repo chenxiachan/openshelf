@@ -2,7 +2,7 @@
  "stats": {
   "window": [
    "2026-10-07",
-   "2026-12-06"
+   "2026-12-07"
   ],
   "stories": 30882,
   "with_url": 29815,
@@ -73,7 +73,7 @@
    }
   ],
   "median_resp_rest": 2,
-  "generated": "2026-12-06",
+  "generated": "2026-12-07",
   "sources": {
    "hn": {
     "scope": 30882,
@@ -91,10 +91,10 @@
     "sites_with_posts": 306,
     "pool": 99,
     "pool_sites": 54,
-    "research": 37,
+    "research": 38,
     "explainer": 67,
     "on_hn": 0,
-    "re_sites": 52,
+    "re_sites": 53,
     "template_titles": 41
    },
    "rs": {
@@ -128,7 +128,7 @@
     "ai-ml": 36,
     "math-theory": 20,
     "robotics-graphics": 7,
-    "interpretability-alignment": 1,
+    "interpretability-alignment": 2,
     "physics-earth": 4,
     "humanities": 2,
     "security-privacy": 4,
@@ -152,10 +152,10 @@
   },
   "topic_totals": {
    "hn": 961,
-   "fork": 104,
+   "fork": 105,
    "rs": 58
   },
-  "research_all": 827,
+  "research_all": 828,
   "explainer_all": 296,
   "backfill": {
    "pages": 20630,
@@ -17578,7 +17578,8 @@
    "summary_en": "The paper derives exact bounds for the lightest primary dimension in 2D CFTs using the modular bootstrap.",
    "linkers": [
     "anthropic.com",
-    "substack.com"
+    "substack.com",
+    "sciencenews.org"
    ],
    "origin": "daily",
    "added": "2026-11-09",
@@ -23891,7 +23892,8 @@
    "linkers": [
     "cloudflare.com",
     "blog.google",
-    "windows.com"
+    "windows.com",
+    "1password.com"
    ],
    "origin": "daily",
    "added": "2026-11-21",
@@ -26208,7 +26210,9 @@
    "source": "hn",
    "summary_zh": "研究综述递归自我改进证据并提供LLM集成预测。",
    "summary_en": "The study reviews evidence for recursive self-improvement and provides LLM ensemble forecasts.",
-   "linkers": [],
+   "linkers": [
+    "dr-haoliu.github.io"
+   ],
    "origin": "daily",
    "added": "2026-11-25",
    "model": "qwen/qwen3.7-flash"
@@ -30781,7 +30785,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50745210",
-   "points": 258,
+   "points": 260,
    "comments": 132,
    "date": "2026-12-03",
    "submissions": 1,
@@ -30893,7 +30897,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50747426",
-   "points": 165,
+   "points": 166,
    "comments": 59,
    "date": "2026-12-03",
    "submissions": 1,
@@ -32078,7 +32082,7 @@
    "cit": false,
    "hn_id": "50782250",
    "points": 20,
-   "comments": 12,
+   "comments": 13,
    "date": "2026-12-06",
    "submissions": 1,
    "source": "hn",
@@ -32189,7 +32193,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50785744",
-   "points": 5,
+   "points": 6,
    "comments": 1,
    "date": "2026-12-06",
    "submissions": 1,
@@ -32199,6 +32203,34 @@
    "linkers": [],
    "origin": "daily",
    "added": "2026-12-06",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "fork:https://shengjie-xu.com/blog/sharing-a-variable-is-not-using-it/",
+   "url": "https://shengjie-xu.com/blog/sharing-a-variable-is-not-using-it/",
+   "domain": "shengjie-xu.com",
+   "title": "Sharing a variable is not using it",
+   "category": "research_report",
+   "topic": "interpretability-alignment",
+   "confidence": "medium",
+   "political": "none",
+   "interactive": false,
+   "repo": false,
+   "arxiv": false,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": null,
+   "points": 0,
+   "comments": 0,
+   "date": "2026-12-06",
+   "submissions": 0,
+   "source": "fork",
+   "summary_zh": "研究独立训练的语言模型间变量共享现象，区分实际使用与单纯共享。",
+   "summary_en": "Researches variable sharing between independently trained language models, distinguishing use from sharing.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-07",
    "model": "qwen/qwen3.7-flash"
   }
  ],
