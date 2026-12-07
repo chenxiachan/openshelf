@@ -16,7 +16,7 @@
    "other": 26,
    "explainer": 41
   },
-  "research": 756,
+  "research": 757,
   "explainer": 205,
   "r_interactive": 56,
   "r_repo": 117,
@@ -78,7 +78,7 @@
    "hn": {
     "scope": 30882,
     "pool": 928,
-    "research": 756,
+    "research": 757,
     "explainer": 205,
     "on_hn": null
    },
@@ -109,7 +109,7 @@
   },
   "topic_matrix": {
    "hn": {
-    "ai-ml": 456,
+    "ai-ml": 457,
     "interpretability-alignment": 48,
     "systems-hardware": 128,
     "econ-social": 39,
@@ -151,11 +151,11 @@
    }
   },
   "topic_totals": {
-   "hn": 961,
+   "hn": 962,
    "fork": 105,
    "rs": 58
   },
-  "research_all": 828,
+  "research_all": 829,
   "explainer_all": 296,
   "backfill": {
    "pages": 20630,
@@ -2904,7 +2904,8 @@
     "macanorak.com",
     "stiven.me",
     "thestack.technology",
-    "stratumus.com"
+    "stratumus.com",
+    "cnas.org"
    ]
   },
   {
@@ -32228,6 +32229,34 @@
    "source": "fork",
    "summary_zh": "研究独立训练的语言模型间变量共享现象，区分实际使用与单纯共享。",
    "summary_en": "Researches variable sharing between independently trained language models, distinguishing use from sharing.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-07",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "50790598",
+   "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+   "domain": "lesswrong.com",
+   "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+   "category": "research_report",
+   "topic": "ai-ml",
+   "confidence": "high",
+   "political": "none",
+   "interactive": false,
+   "repo": false,
+   "arxiv": false,
+   "hf": false,
+   "github_io": false,
+   "cit": true,
+   "hn_id": "50790598",
+   "points": 1,
+   "comments": 0,
+   "date": "2026-12-07",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "作者测试Pangram检测器，发现LessWrong语料库无误报。",
+   "summary_en": "Author tests Pangram detector and finds zero false positives on LessWrong corpus.",
    "linkers": [],
    "origin": "daily",
    "added": "2026-12-07",
