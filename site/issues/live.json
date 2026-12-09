@@ -2,7 +2,7 @@
  "stats": {
   "window": [
    "2026-10-07",
-   "2026-12-08"
+   "2026-12-09"
   ],
   "stories": 30882,
   "with_url": 29815,
@@ -16,7 +16,7 @@
    "other": 26,
    "explainer": 41
   },
-  "research": 794,
+  "research": 796,
   "explainer": 214,
   "r_interactive": 56,
   "r_repo": 117,
@@ -55,7 +55,7 @@
    "rebuttal": 6
   },
   "chains": 31,
-  "responses": 77,
+  "responses": 78,
   "median_orig_points": 202,
   "median_resp_points": 2,
   "resp_hi": [
@@ -73,12 +73,12 @@
    }
   ],
   "median_resp_rest": 2,
-  "generated": "2026-12-08",
+  "generated": "2026-12-09",
   "sources": {
    "hn": {
     "scope": 30882,
     "pool": 928,
-    "research": 794,
+    "research": 796,
     "explainer": 214,
     "on_hn": null
    },
@@ -109,11 +109,11 @@
   },
   "topic_matrix": {
    "hn": {
-    "ai-ml": 477,
+    "ai-ml": 478,
     "interpretability-alignment": 49,
     "systems-hardware": 136,
     "econ-social": 40,
-    "security-privacy": 120,
+    "security-privacy": 121,
     "math-theory": 57,
     "physics-earth": 24,
     "other": 13,
@@ -151,11 +151,11 @@
    }
   },
   "topic_totals": {
-   "hn": 1008,
+   "hn": 1010,
    "fork": 108,
    "rs": 58
   },
-  "research_all": 867,
+  "research_all": 869,
   "explainer_all": 307,
   "backfill": {
    "pages": 20630,
@@ -709,6 +709,22 @@
      "source": "hn",
      "summary_zh": "作者基于Weight-space programming概念构建并测试了LLM的weight-space tripwire。",
      "summary_en": "The source extends weight-space programming by creating and testing a novel tripwire mechanism.",
+     "origin": "daily"
+    },
+    {
+     "id": "50816605",
+     "title": "Removing Refusal by Editing 0.04% of a 26B Model",
+     "url": "https://kmad.ai/Removing-Refusal-By-Editing-0.04-Percent-Of-A-26B-Model",
+     "domain": "kmad.ai",
+     "date": "2026-12-09",
+     "days_after": 0,
+     "points": 2,
+     "hn_id": "50816605",
+     "relation": "extension",
+     "confidence": "high",
+     "source": "hn",
+     "summary_zh": "源文基于Weight-Space Programming概念，提出了更精细的模型权重编辑方法。",
+     "summary_en": "The source extends Weight-Space Programming by proposing a more surgical model weight editing method.",
      "origin": "daily"
     }
    ]
@@ -1937,7 +1953,7 @@
     "github_io": true,
     "cit": false,
     "hn_id": "50676390",
-    "points": 998,
+    "points": 999,
     "comments": 398,
     "date": "2026-11-28",
     "submissions": 1,
@@ -2308,7 +2324,8 @@
     "papail.io",
     "nishparadox.com",
     "morethanamachine.com",
-    "deepaksingh98.github.io"
+    "deepaksingh98.github.io",
+    "kmad.ai"
    ]
   },
   {
@@ -23817,7 +23834,8 @@
    "summary_zh": "Antithesis使用AI和形式化方法验证etcd和HashiCorp的Raft实现。",
    "summary_en": "Antithesis uses AI and formal methods to verify etcd and HashiCorp Raft implementations.",
    "linkers": [
-    "letfunny.com"
+    "letfunny.com",
+    "substack.com"
    ],
    "origin": "daily",
    "added": "2026-11-20",
@@ -26085,7 +26103,8 @@
    "summary_zh": "Datadog发布Ephyra库，利用AI代理进行属性测试并发现数百个漏洞。",
    "summary_en": "Datadog releases Ephyra, an agentic testing library that uncovered hundreds of bugs in open-source systems.",
    "linkers": [
-    "buzzing.cc"
+    "buzzing.cc",
+    "substack.com"
    ],
    "origin": "daily",
    "added": "2026-11-24",
@@ -27949,7 +27968,7 @@
    "github_io": true,
    "cit": false,
    "hn_id": "50676390",
-   "points": 998,
+   "points": 999,
    "comments": 399,
    "date": "2026-11-28",
    "submissions": 1,
@@ -32914,7 +32933,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50803387",
-   "points": 164,
+   "points": 167,
    "comments": 22,
    "date": "2026-12-08",
    "submissions": 1,
@@ -33167,7 +33186,7 @@
    "cit": false,
    "hn_id": "50805448",
    "points": 48,
-   "comments": 20,
+   "comments": 21,
    "date": "2026-12-08",
    "submissions": 1,
    "source": "hn",
@@ -33502,7 +33521,7 @@
    "github_io": false,
    "cit": true,
    "hn_id": "50809596",
-   "points": 5,
+   "points": 6,
    "comments": 0,
    "date": "2026-12-08",
    "submissions": 1,
@@ -33530,7 +33549,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50810809",
-   "points": 10,
+   "points": 11,
    "comments": 0,
    "date": "2026-12-08",
    "submissions": 1,
@@ -33586,7 +33605,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50813261",
-   "points": 6,
+   "points": 10,
    "comments": 0,
    "date": "2026-12-08",
    "submissions": 1,
@@ -33614,7 +33633,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50813436",
-   "points": 1,
+   "points": 2,
    "comments": 0,
    "date": "2026-12-08",
    "submissions": 1,
@@ -33642,8 +33661,8 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50814050",
-   "points": 5,
-   "comments": 0,
+   "points": 9,
+   "comments": 1,
    "date": "2026-12-08",
    "submissions": 1,
    "source": "hn",
@@ -33670,7 +33689,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50814115",
-   "points": 1,
+   "points": 4,
    "comments": 0,
    "date": "2026-12-08",
    "submissions": 1,
@@ -33680,6 +33699,62 @@
    "linkers": [],
    "origin": "daily",
    "added": "2026-12-08",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "50815269",
+   "url": "https://datatracker.ietf.org/doc/draft-preussmattsson-tls-mlkem1024-x448/",
+   "domain": "datatracker.ietf.org",
+   "title": "draft-preussmattsson-tls-mlkem1024-x448-04 - Post-Quantum Hybrid ML-KEM/X448 Key Agreement for TLS 1.3",
+   "category": "research_report",
+   "topic": "security-privacy",
+   "confidence": "high",
+   "political": "none",
+   "interactive": true,
+   "repo": true,
+   "arxiv": false,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": "50815269",
+   "points": 2,
+   "comments": 0,
+   "date": "2026-12-08",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "定义TLS 1.3中ML-KEM与X448的混合后量子密钥交换算法。",
+   "summary_en": "Defines hybrid post-quantum key exchange algorithms combining ML-KEM and X448 for TLS 1.3.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-09",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "50815308",
+   "url": "https://lightwave.ai/research/vault-zero-training-sparse-attention-with-logarithmic-growth",
+   "domain": "lightwave.ai",
+   "title": "Vault: Zero-Training Sparse Attention with Logarithmic Growth",
+   "category": "research_report",
+   "topic": "ai-ml",
+   "confidence": "high",
+   "political": "none",
+   "interactive": false,
+   "repo": true,
+   "arxiv": true,
+   "hf": true,
+   "github_io": false,
+   "cit": false,
+   "hn_id": "50815308",
+   "points": 1,
+   "comments": 0,
+   "date": "2026-12-08",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "提出Vault Attention，一种无需训练的对数级稀疏注意力机制。",
+   "summary_en": "Presents Vault Attention, a zero-training sparse attention mechanism with logarithmic growth.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-09",
    "model": "qwen/qwen3.7-flash"
   }
  ],

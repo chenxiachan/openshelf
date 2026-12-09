@@ -3236,6 +3236,12 @@
    "repo": "dohlee/dohlee.github.io"
   },
   {
+   "feed": "https://dolchan.github.io/feed.xml",
+   "site": "dolchan.github.io",
+   "template": "academicpages",
+   "repo": "dolchan/dolchan.github.io"
+  },
+  {
    "feed": "https://dominik-ho.github.io/feed.xml",
    "site": "dominik-ho.github.io",
    "template": "academicpages",
