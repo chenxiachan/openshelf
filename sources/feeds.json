@@ -10898,6 +10898,12 @@
    "repo": "ricardoheras/ricardoheras.github.io"
   },
   {
+   "feed": "https://richardluosc.github.io/feed.xml",
+   "site": "richardluosc.github.io",
+   "template": "academicpages",
+   "repo": "richardluosc/richardluosc.github.io"
+  },
+  {
    "feed": "https://richardstockey.github.io/feed.xml",
    "site": "richardstockey.github.io",
    "template": "alfolio",
