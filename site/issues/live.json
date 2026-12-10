@@ -16,8 +16,8 @@
    "other": 26,
    "explainer": 41
   },
-  "research": 822,
-  "explainer": 221,
+  "research": 826,
+  "explainer": 222,
   "r_interactive": 56,
   "r_repo": 117,
   "r_arxiv": 145,
@@ -54,8 +54,8 @@
    "discussion": 7,
    "rebuttal": 6
   },
-  "chains": 34,
-  "responses": 81,
+  "chains": 35,
+  "responses": 82,
   "median_orig_points": 202,
   "median_resp_points": 2,
   "resp_hi": [
@@ -78,8 +78,8 @@
    "hn": {
     "scope": 30882,
     "pool": 928,
-    "research": 822,
-    "explainer": 221,
+    "research": 826,
+    "explainer": 222,
     "on_hn": null
    },
    "fork": {
@@ -109,13 +109,13 @@
   },
   "topic_matrix": {
    "hn": {
-    "ai-ml": 496,
+    "ai-ml": 498,
     "interpretability-alignment": 52,
     "systems-hardware": 142,
-    "econ-social": 40,
-    "security-privacy": 123,
+    "econ-social": 41,
+    "security-privacy": 124,
     "math-theory": 58,
-    "physics-earth": 25,
+    "physics-earth": 26,
     "other": 13,
     "robotics-graphics": 62,
     "bio-health": 18,
@@ -151,12 +151,12 @@
    }
   },
   "topic_totals": {
-   "hn": 1043,
+   "hn": 1048,
    "fork": 111,
    "rs": 61
   },
-  "research_all": 896,
-  "explainer_all": 319,
+  "research_all": 900,
+  "explainer_all": 320,
   "backfill": {
    "pages": 20630,
    "errors": 2217,
@@ -2393,6 +2393,50 @@
      "origin": "daily"
     }
    ]
+  },
+  {
+   "original": {
+    "id": "50583134",
+    "url": "https://datatracker.ietf.org/doc/draft-ietf-plants-merkle-tree-certs/",
+    "domain": "datatracker.ietf.org",
+    "title": "draft-ietf-plants-merkle-tree-certs-08",
+    "category": "research_report",
+    "topic": "security-privacy",
+    "confidence": "high",
+    "political": "none",
+    "interactive": true,
+    "repo": true,
+    "arxiv": false,
+    "hf": false,
+    "github_io": false,
+    "cit": false,
+    "hn_id": "50583134",
+    "points": 40,
+    "comments": 13,
+    "date": "2026-11-20",
+    "submissions": 1,
+    "source": "hn",
+    "summary_zh": "IETF草案提出Merkle Tree证书，将X.509与证书透明度日志集成以降低开销。",
+    "summary_en": "IETF draft proposes Merkle Tree certificates integrating X.509 with certificate transparency logs."
+   },
+   "responses": [
+    {
+     "id": "50840513",
+     "title": "Post-quantum MLS",
+     "url": "https://blog.phoenixrd.com/post-quantum-mls/",
+     "domain": "blog.phoenixrd.com",
+     "date": "2026-12-10",
+     "days_after": 0,
+     "points": 5,
+     "hn_id": "50840513",
+     "relation": "discussion",
+     "confidence": "high",
+     "source": "hn",
+     "summary_zh": "源文章讨论目标技术以优化其消息大小。",
+     "summary_en": "The source discusses the target technology to optimize message sizes.",
+     "origin": "daily"
+    }
+   ]
   }
  ],
  "reports": [
@@ -3487,7 +3531,8 @@
    "linkers": [
     "nature.com",
     "bicamerallabs.org",
-    "veruscite.com"
+    "veruscite.com",
+    "gregorschmalzried.blog"
    ]
   },
   {
@@ -3963,7 +4008,8 @@
    "linkers": [
     "abundant.ai",
     "crawlspider.com",
-    "quickchat.ai"
+    "quickchat.ai",
+    "gregorschmalzried.blog"
    ]
   },
   {
@@ -24095,7 +24141,8 @@
     "blog.google",
     "windows.com",
     "1password.com",
-    "hashman.ca"
+    "hashman.ca",
+    "phoenixrd.com"
    ],
    "origin": "daily",
    "added": "2026-11-21",
@@ -31003,7 +31050,9 @@
    "source": "hn",
    "summary_zh": "训练适配器将脑电记录映射到Qwen，成功从静默思维生成文本。",
    "summary_en": "Trained adapter maps brain recordings to Qwen, generating text from silent thoughts with high accuracy.",
-   "linkers": [],
+   "linkers": [
+    "gregorschmalzried.blog"
+   ],
    "origin": "daily",
    "added": "2026-12-03",
    "model": "qwen/qwen3.7-flash"
@@ -34230,7 +34279,7 @@
    "github_io": true,
    "cit": false,
    "hn_id": "50822110",
-   "points": 2,
+   "points": 3,
    "comments": 2,
    "date": "2026-12-09",
    "submissions": 1,
@@ -34766,8 +34815,8 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50833330",
-   "points": 42,
-   "comments": 9,
+   "points": 51,
+   "comments": 10,
    "date": "2026-12-10",
    "submissions": 1,
    "source": "hn",
@@ -34850,7 +34899,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50837105",
-   "points": 2,
+   "points": 3,
    "comments": 0,
    "date": "2026-12-10",
    "submissions": 1,
@@ -35003,6 +35052,146 @@
    "model": "qwen/qwen3.7-flash",
    "doi": "10.59350/006rt-8ga87",
    "blog": "Aaron Tay's Musings about Librarianship"
+  },
+  {
+   "id": "50839520",
+   "url": "https://pageindex.ai/blog/do-we-need-ocr",
+   "domain": "pageindex.ai",
+   "title": "Do We Still Need OCR?",
+   "category": "explainer",
+   "topic": "ai-ml",
+   "confidence": "high",
+   "political": "none",
+   "interactive": false,
+   "repo": true,
+   "arxiv": true,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": "50839520",
+   "points": 1,
+   "comments": 0,
+   "date": "2026-12-10",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "文章分析了OCR管道中的信息瓶颈，并提出了基于任务导向的文档AI新设计思路。",
+   "summary_en": "Analyzes information bottlenecks in OCR pipelines and proposes task-guided document AI designs.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-10",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "50839782",
+   "url": "https://humansignal.com/blog/taxonomy-of-ai-slop/",
+   "domain": "humansignal.com",
+   "title": "The strange anatomy of AI slop",
+   "category": "research_report",
+   "topic": "ai-ml",
+   "confidence": "high",
+   "political": "none",
+   "interactive": true,
+   "repo": true,
+   "arxiv": true,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": "50839782",
+   "points": 3,
+   "comments": 2,
+   "date": "2026-12-10",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "基于12,771次人类判断，研究揭示了AI生成食品广告中“AI垃圾”的分类学特征。",
+   "summary_en": "Research on AI food ads using 12,771 human judgments to classify AI slop characteristics.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-10",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "50840480",
+   "url": "https://folkbench.com/en/research/study-01-measuring-model-integrity",
+   "domain": "folkbench.com",
+   "title": "Measuring Model Integrity Across Closed-Weight API Relays",
+   "category": "research_report",
+   "topic": "security-privacy",
+   "confidence": "high",
+   "political": "none",
+   "interactive": false,
+   "repo": true,
+   "arxiv": false,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": "50840480",
+   "points": 1,
+   "comments": 0,
+   "date": "2026-12-10",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "Folkbench研究发现第三方API中继会导致模型输出一致性显著下降和缓存命中率降低。",
+   "summary_en": "Folkbench study finds third-party API relays cause significant drops in model output agreement and cache hit rates.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-10",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "50841013",
+   "url": "https://www.eso.org/public/news/eso2615/",
+   "domain": "eso.org",
+   "title": "Gas found in youngest \"dead\" galaxy deepens cosmic mystery",
+   "category": "research_report",
+   "topic": "physics-earth",
+   "confidence": "high",
+   "political": "none",
+   "interactive": true,
+   "repo": false,
+   "arxiv": true,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": "50841013",
+   "points": 1,
+   "comments": 0,
+   "date": "2026-12-10",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "天文学家在年轻死亡星系RUBIES-UDS-QG-z7中发现大量气体，深化了宇宙学谜题。",
+   "summary_en": "Astronomers find large gas reservoir in young dead galaxy RUBIES-UDS-QG-z7, deepening cosmic mystery.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-10",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "50841320",
+   "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/",
+   "domain": "institute.anthropic.com",
+   "title": "What half a million people want from AI",
+   "category": "research_report",
+   "topic": "econ-social",
+   "confidence": "high",
+   "political": "some",
+   "interactive": true,
+   "repo": false,
+   "arxiv": false,
+   "hf": false,
+   "github_io": false,
+   "cit": true,
+   "hn_id": "50841320",
+   "points": 2,
+   "comments": 3,
+   "date": "2026-12-10",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "Anthropic对近50万人进行调研，发现高收入国家更关注AI安全，低收入国家更关注可及性。",
+   "summary_en": "Anthropic survey of nearly 500k people shows high-income countries prioritize AI safety while lower-income ones seek accessibility.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-10",
+   "model": "qwen/qwen3.7-flash"
   }
  ],
  "issue": {
