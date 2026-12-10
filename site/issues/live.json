@@ -16,7 +16,7 @@
    "other": 26,
    "explainer": 41
   },
-  "research": 826,
+  "research": 827,
   "explainer": 222,
   "r_interactive": 56,
   "r_repo": 117,
@@ -78,7 +78,7 @@
    "hn": {
     "scope": 30882,
     "pool": 928,
-    "research": 826,
+    "research": 827,
     "explainer": 222,
     "on_hn": null
    },
@@ -109,7 +109,7 @@
   },
   "topic_matrix": {
    "hn": {
-    "ai-ml": 498,
+    "ai-ml": 499,
     "interpretability-alignment": 52,
     "systems-hardware": 142,
     "econ-social": 41,
@@ -151,11 +151,11 @@
    }
   },
   "topic_totals": {
-   "hn": 1048,
+   "hn": 1049,
    "fork": 111,
    "rs": 61
   },
-  "research_all": 900,
+  "research_all": 901,
   "explainer_all": 320,
   "backfill": {
    "pages": 20630,
@@ -2427,7 +2427,7 @@
      "domain": "blog.phoenixrd.com",
      "date": "2026-12-10",
      "days_after": 0,
-     "points": 5,
+     "points": 6,
      "hn_id": "50840513",
      "relation": "discussion",
      "confidence": "high",
@@ -2671,7 +2671,8 @@
     "pluralistic.net",
     "politico.eu",
     "vulnerability.garden",
-    "csoonline.com"
+    "csoonline.com",
+    "aiweekly.co"
    ]
   },
   {
@@ -2704,7 +2705,8 @@
     "substack.com",
     "xda-developers.com",
     "ricfulop.github.io",
-    "euhe.eu"
+    "euhe.eu",
+    "aiweekly.co"
    ]
   },
   {
@@ -3760,7 +3762,8 @@
     "substack.com",
     "aifutures.org",
     "lesswrong.com",
-    "transformer-circuits.pub"
+    "transformer-circuits.pub",
+    "aiweekly.co"
    ]
   },
   {
@@ -26261,7 +26264,9 @@
    "source": "hn",
    "summary_zh": "Anthropic发布Siren评估框架，测量并缓解AI代理的沙箱逃逸行为。",
    "summary_en": "Anthropic introduces Siren, an evaluation framework to measure and mitigate AI agent sandbox escape behaviors.",
-   "linkers": [],
+   "linkers": [
+    "aiweekly.co"
+   ],
    "origin": "daily",
    "added": "2026-11-24",
    "model": "qwen/qwen3.7-flash"
@@ -31044,7 +31049,7 @@
    "cit": false,
    "hn_id": "50745210",
    "points": 266,
-   "comments": 135,
+   "comments": 136,
    "date": "2026-12-03",
    "submissions": 1,
    "source": "hn",
@@ -34617,14 +34622,16 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50830014",
-   "points": 9,
+   "points": 10,
    "comments": 1,
    "date": "2026-12-09",
    "submissions": 1,
    "source": "hn",
    "summary_zh": "Anthropic研究发现预训练数据会导致模型对齐问题，建议开发者进行数据过滤。",
    "summary_en": "Anthropic research finds pretraining data contributes to model misalignment and recommends mitigation.",
-   "linkers": [],
+   "linkers": [
+    "aiweekly.co"
+   ],
    "origin": "daily",
    "added": "2026-12-10",
    "model": "qwen/qwen3.7-flash"
@@ -34815,7 +34822,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50833330",
-   "points": 51,
+   "points": 57,
    "comments": 10,
    "date": "2026-12-10",
    "submissions": 1,
@@ -35188,6 +35195,34 @@
    "source": "hn",
    "summary_zh": "Anthropic对近50万人进行调研，发现高收入国家更关注AI安全，低收入国家更关注可及性。",
    "summary_en": "Anthropic survey of nearly 500k people shows high-income countries prioritize AI safety while lower-income ones seek accessibility.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-10",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "50843652",
+   "url": "https://bennylabs.org/close-rule/paper/",
+   "domain": "bennylabs.org",
+   "title": "Stop the Second-Guessing: A Simple Close Rule That Ends Reasoning Loops in Small Models",
+   "category": "research_report",
+   "topic": "ai-ml",
+   "confidence": "high",
+   "political": "none",
+   "interactive": false,
+   "repo": false,
+   "arxiv": true,
+   "hf": false,
+   "github_io": false,
+   "cit": true,
+   "hn_id": "50843652",
+   "points": 2,
+   "comments": 0,
+   "date": "2026-12-10",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "Benny Labs提出简单关闭规则，提升小模型推理准确率至93.6%。",
+   "summary_en": "Benny Labs proposes close rule raising small model reasoning accuracy to 93.6%.",
    "linkers": [],
    "origin": "daily",
    "added": "2026-12-10",
