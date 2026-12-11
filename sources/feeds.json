@@ -10238,6 +10238,12 @@
    "repo": "phenyomoletsane/phenyomoletsane.github.io"
   },
   {
+   "feed": "https://phgandhi02.github.io/feed.xml",
+   "site": "phgandhi02.github.io",
+   "template": "alfolio",
+   "repo": "phgandhi02/phgandhi02.github.io"
+  },
+  {
    "feed": "https://philip-2000.github.io/feed.xml",
    "site": "philip-2000.github.io",
    "template": "academicpages",
@@ -13344,6 +13350,12 @@
    "site": "ullasrajvanshi.github.io",
    "template": "academicpages",
    "repo": "ullasrajvanshi/ullasrajvanshi.github.io"
+  },
+  {
+   "feed": "https://universaladventurer.github.io/feed.xml",
+   "site": "universaladventurer.github.io",
+   "template": "academicpages",
+   "repo": "universaladventurer/universaladventurer.github.io"
   },
   {
    "feed": "https://uqasci.github.io/feed.xml",
