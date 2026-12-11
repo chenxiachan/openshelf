@@ -16,7 +16,7 @@
    "other": 26,
    "explainer": 41
   },
-  "research": 842,
+  "research": 843,
   "explainer": 227,
   "r_interactive": 56,
   "r_repo": 117,
@@ -78,7 +78,7 @@
    "hn": {
     "scope": 30882,
     "pool": 928,
-    "research": 842,
+    "research": 843,
     "explainer": 227,
     "on_hn": null
    },
@@ -109,7 +109,7 @@
   },
   "topic_matrix": {
    "hn": {
-    "ai-ml": 507,
+    "ai-ml": 508,
     "interpretability-alignment": 53,
     "systems-hardware": 146,
     "econ-social": 41,
@@ -151,11 +151,11 @@
    }
   },
   "topic_totals": {
-   "hn": 1069,
+   "hn": 1070,
    "fork": 118,
    "rs": 61
   },
-  "research_all": 919,
+  "research_all": 920,
   "explainer_all": 329,
   "backfill": {
    "pages": 20630,
@@ -5022,7 +5022,9 @@
    "source": "hn",
    "summary_zh": "预览ATLAS基准，评测代理在搜索密集任务上的表现",
    "summary_en": "Previews the ATLAS benchmark for agents on search-intensive tasks.",
-   "linkers": []
+   "linkers": [
+    "expand.ai"
+   ]
   },
   {
    "id": "50010101",
@@ -7827,7 +7829,8 @@
    "summary_zh": "发布面向 agent 的开源实时搜索引擎基准 Needle 及结果",
    "summary_en": "Releases Needle, an open-source real-time search engine benchmark for agents, with results.",
    "linkers": [
-    "keenable.ai"
+    "keenable.ai",
+    "expand.ai"
    ]
   },
   {
@@ -35676,7 +35679,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50850242",
-   "points": 4,
+   "points": 6,
    "comments": 0,
    "date": "2026-12-11",
    "submissions": 1,
@@ -35986,8 +35989,8 @@
    "github_io": true,
    "cit": false,
    "hn_id": "50856392",
-   "points": 35,
-   "comments": 6,
+   "points": 73,
+   "comments": 23,
    "date": "2026-12-11",
    "submissions": 1,
    "source": "hn",
@@ -36049,6 +36052,34 @@
    "source": "hn",
    "summary_zh": "研究评估高带宽闪存用于LLM KV缓存卸载的性能瓶颈。",
    "summary_en": "Study characterizes performance bottlenecks of High-Bandwidth Flash for LLM KV cache offloading.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-11",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "50858490",
+   "url": "https://expand.ai/blog/can-agents-see-the-web-mdbench-v2",
+   "domain": "expand.ai",
+   "title": "Can agents see the web? Introducing MDBench v2",
+   "category": "research_report",
+   "topic": "ai-ml",
+   "confidence": "high",
+   "political": "none",
+   "interactive": true,
+   "repo": true,
+   "arxiv": true,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": "50858490",
+   "points": 3,
+   "comments": 0,
+   "date": "2026-12-11",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "发布MDBench v2基准测试，评估13个AI代理从网页提取信息的准确性。",
+   "summary_en": "Introduces MDBench v2 to evaluate the accuracy of 13 AI agents in extracting information from web pages.",
    "linkers": [],
    "origin": "daily",
    "added": "2026-12-11",
