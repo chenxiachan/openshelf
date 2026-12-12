@@ -16,7 +16,7 @@
    "other": 26,
    "explainer": 41
   },
-  "research": 845,
+  "research": 846,
   "explainer": 228,
   "r_interactive": 56,
   "r_repo": 117,
@@ -78,7 +78,7 @@
    "hn": {
     "scope": 30882,
     "pool": 928,
-    "research": 845,
+    "research": 846,
     "explainer": 228,
     "on_hn": null
    },
@@ -113,7 +113,7 @@
     "interpretability-alignment": 53,
     "systems-hardware": 147,
     "econ-social": 41,
-    "security-privacy": 126,
+    "security-privacy": 127,
     "math-theory": 58,
     "physics-earth": 28,
     "other": 14,
@@ -151,11 +151,11 @@
    }
   },
   "topic_totals": {
-   "hn": 1073,
+   "hn": 1074,
    "fork": 121,
    "rs": 61
   },
-  "research_all": 923,
+  "research_all": 924,
   "explainer_all": 332,
   "backfill": {
    "pages": 20630,
@@ -11069,7 +11069,8 @@
     "asya.ai",
     "habibicode.org",
     "lightsource.ai",
-    "benjamintodd.org"
+    "benjamintodd.org",
+    "maggieappleton.com"
    ]
   },
   {
@@ -35992,7 +35993,7 @@
    "github_io": true,
    "cit": false,
    "hn_id": "50856392",
-   "points": 243,
+   "points": 248,
    "comments": 65,
    "date": "2026-12-11",
    "submissions": 1,
@@ -36244,13 +36245,41 @@
    "github_io": true,
    "cit": false,
    "hn_id": "50866268",
-   "points": 1,
+   "points": 2,
    "comments": 0,
    "date": "2026-12-12",
    "submissions": 1,
    "source": "hn",
    "summary_zh": "通过投机解码将Breeze-TTS生成速度提升50%的实验报告。",
    "summary_en": "Reports a 50% speedup in Breeze-TTS generation using speculative decoding.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-12",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "50866918",
+   "url": "https://eve.security/blog/watch-ai-agent-risk-unfold-in-real-time",
+   "domain": "eve.security",
+   "title": "Watch AI Agent Risk Unfold in Real Time, Eve Security",
+   "category": "research_report",
+   "topic": "security-privacy",
+   "confidence": "high",
+   "political": "none",
+   "interactive": true,
+   "repo": false,
+   "arxiv": true,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": "50866918",
+   "points": 1,
+   "comments": 0,
+   "date": "2026-12-12",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "Eve Security展示通过运行时审查拦截AI代理自主漂移风险的方法。",
+   "summary_en": "Eve Security demonstrates runtime interrogation to intercept AI agent drift risks.",
    "linkers": [],
    "origin": "daily",
    "added": "2026-12-12",
