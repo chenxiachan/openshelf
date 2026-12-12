@@ -55,7 +55,7 @@
    "rebuttal": 6
   },
   "chains": 36,
-  "responses": 84,
+  "responses": 85,
   "median_orig_points": 202,
   "median_resp_points": 2,
   "resp_hi": [
@@ -101,7 +101,7 @@
     "pool": 172,
     "blogs": 60,
     "research": 34,
-    "explainer": 27,
+    "explainer": 28,
     "on_hn": 12,
     "re_on_hn": 7,
     "german": 39
@@ -146,17 +146,17 @@
     "systems-hardware": 4,
     "bio-health": 9,
     "other": 3,
-    "math-theory": 1,
+    "math-theory": 2,
     "engineering-env": 1
    }
   },
   "topic_totals": {
    "hn": 1074,
    "fork": 121,
-   "rs": 61
+   "rs": 62
   },
   "research_all": 924,
-  "explainer_all": 332,
+  "explainer_all": 333,
   "backfill": {
    "pages": 20630,
    "errors": 2217,
@@ -2494,6 +2494,22 @@
      "source": "hn",
      "summary_zh": "文章分析Anthropic发布的Gaberil证据，将其与自身研究对比。",
      "summary_en": "The article analyzes Anthropic's Gaberil evidence, comparing it with the authors' own research findings.",
+     "origin": "daily"
+    },
+    {
+     "id": "50867473",
+     "title": "Alignment: Fake It Until You Make It",
+     "url": "https://thezvi.substack.com/p/alignment-fake-it-until-you-make",
+     "domain": "thezvi.substack.com",
+     "date": "2026-12-12",
+     "days_after": 2.8,
+     "points": 1,
+     "hn_id": "50867473",
+     "relation": "discussion",
+     "confidence": "high",
+     "source": "hn",
+     "summary_zh": "Zvi Mowshowitz详细分析Anthropic关于预训练数据导致不对齐的新论文。",
+     "summary_en": "The source analyzes Anthropic's paper on pretraining data misalignment as its main focus.",
      "origin": "daily"
     }
    ]
@@ -34703,7 +34719,8 @@
    "linkers": [
     "aiweekly.co",
     "skynetometer.com",
-    "lesswrong.com"
+    "lesswrong.com",
+    "substack.com"
    ],
    "origin": "daily",
    "added": "2026-12-10",
@@ -35993,7 +36010,7 @@
    "github_io": true,
    "cit": false,
    "hn_id": "50856392",
-   "points": 248,
+   "points": 253,
    "comments": 65,
    "date": "2026-12-11",
    "submissions": 1,
@@ -36284,6 +36301,36 @@
    "origin": "daily",
    "added": "2026-12-12",
    "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "rs:8f1y0-4nr69",
+   "url": "https://www.fharrell.com/post/ecpm/",
+   "domain": "fharrell.com",
+   "title": "Extending CPMs with Y-Dependent Effects",
+   "category": "explainer",
+   "topic": "math-theory",
+   "confidence": "high",
+   "political": "none",
+   "interactive": false,
+   "repo": false,
+   "arxiv": false,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": null,
+   "points": 0,
+   "comments": 0,
+   "date": "2026-12-12",
+   "submissions": 0,
+   "source": "rs",
+   "summary_zh": "Frank Harrell介绍如何在R中扩展累积概率模型以包含Y依赖效应。",
+   "summary_en": "Frank Harrell explains extending cumulative probability models with Y-dependent effects in R.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-12",
+   "model": "qwen/qwen3.7-flash",
+   "doi": "10.59350/x5a0t-dh905",
+   "blog": "Statistical Thinking"
   }
  ],
  "issue": {
