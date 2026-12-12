@@ -1,6 +1,6 @@
 {
- "hn_since": 1797024191,
- "rs_since": "2026-12-10",
+ "hn_since": 1797042561,
+ "rs_since": "2026-12-11",
  "feed_cache": {
   "https://constantinamarkou.github.io/feed.xml": {
    "etag": "\"6acffcae-19de\"",
@@ -11,8 +11,8 @@
    "modified": "Wed, 28 Oct 2026 21:04:25 GMT"
   },
   "https://laitty.github.io/feed.xml": {
-   "etag": "\"6b0e951c-309\"",
-   "modified": "Tue, 01 Dec 2026 09:36:28 GMT"
+   "etag": "\"6b13809e-309\"",
+   "modified": "Sat, 05 Dec 2026 03:10:22 GMT"
   },
   "https://nischaypatel.com/feed.xml": {
    "etag": "\"6b034945-3b31\"",
@@ -27,16 +27,20 @@
    "modified": "Wed, 25 Nov 2026 13:32:58 GMT"
   },
   "https://alpinho.github.io/feed.xml": {
-   "etag": "\"6b136267-658\"",
-   "modified": "Sat, 05 Dec 2026 01:01:27 GMT"
+   "etag": "\"6b136262-658\"",
+   "modified": "Sat, 05 Dec 2026 01:01:22 GMT"
   },
   "https://moinulshdu.github.io/feed.xml": {
    "etag": "\"6b066999-2bd\"",
    "modified": "Wed, 25 Nov 2026 04:52:41 GMT"
+  },
+  "https://parshakova.github.io/feed.xml": {
+   "etag": "\"6b19ceb1-91cb\"",
+   "modified": "Wed, 09 Dec 2026 21:57:05 GMT"
   }
  },
- "runs": 272,
- "feeds_last": "2026-12-05",
- "last_run": "2026-12-11",
- "forks_scan": "2026-12-11"
+ "runs": 273,
+ "feeds_last": "2026-12-12",
+ "last_run": "2026-12-12",
+ "forks_scan": "2026-12-12"
 }
