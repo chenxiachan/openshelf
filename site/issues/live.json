@@ -2,7 +2,7 @@
  "stats": {
   "window": [
    "2026-10-07",
-   "2026-12-12"
+   "2026-12-13"
   ],
   "stories": 30882,
   "with_url": 29815,
@@ -73,7 +73,7 @@
    }
   ],
   "median_resp_rest": 2,
-  "generated": "2026-12-12",
+  "generated": "2026-12-13",
   "sources": {
    "hn": {
     "scope": 30882,
@@ -91,17 +91,17 @@
     "sites_with_posts": 306,
     "pool": 99,
     "pool_sites": 54,
-    "research": 44,
+    "research": 45,
     "explainer": 77,
     "on_hn": 0,
-    "re_sites": 58,
+    "re_sites": 59,
     "template_titles": 41
    },
    "rs": {
     "pool": 172,
     "blogs": 60,
     "research": 34,
-    "explainer": 28,
+    "explainer": 29,
     "on_hn": 12,
     "re_on_hn": 7,
     "german": 39
@@ -131,14 +131,14 @@
     "interpretability-alignment": 2,
     "physics-earth": 4,
     "humanities": 2,
-    "security-privacy": 4,
+    "security-privacy": 5,
     "systems-hardware": 11,
     "engineering-env": 12,
     "econ-social": 4,
     "other": 3
    },
    "rs": {
-    "physics-earth": 8,
+    "physics-earth": 9,
     "econ-social": 8,
     "scholarly-communication": 15,
     "ai-ml": 7,
@@ -152,11 +152,11 @@
   },
   "topic_totals": {
    "hn": 1074,
-   "fork": 121,
-   "rs": 62
+   "fork": 122,
+   "rs": 63
   },
-  "research_all": 924,
-  "explainer_all": 333,
+  "research_all": 925,
+  "explainer_all": 334,
   "backfill": {
    "pages": 20630,
    "errors": 2217,
@@ -2503,7 +2503,7 @@
      "domain": "thezvi.substack.com",
      "date": "2026-12-12",
      "days_after": 2.8,
-     "points": 1,
+     "points": 3,
      "hn_id": "50867473",
      "relation": "discussion",
      "confidence": "high",
@@ -36010,7 +36010,7 @@
    "github_io": true,
    "cit": false,
    "hn_id": "50856392",
-   "points": 253,
+   "points": 255,
    "comments": 65,
    "date": "2026-12-11",
    "submissions": 1,
@@ -36331,6 +36331,64 @@
    "model": "qwen/qwen3.7-flash",
    "doi": "10.59350/x5a0t-dh905",
    "blog": "Statistical Thinking"
+  },
+  {
+   "id": "rs:7fakx-3bp72",
+   "url": "https://jgpausas.blogs.uv.es/2026/12/12/incendios-forestales-1968-2026/",
+   "domain": "jgpausas.blogs.uv.es",
+   "title": "Incendios forestales 1968-2026",
+   "category": "explainer",
+   "topic": "physics-earth",
+   "confidence": "high",
+   "political": "some",
+   "interactive": false,
+   "repo": false,
+   "arxiv": false,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": null,
+   "points": 0,
+   "comments": 0,
+   "date": "2026-12-12",
+   "submissions": 0,
+   "source": "rs",
+   "summary_zh": "文章分析了西班牙森林火灾中农村弃耕与气候变化各自随时间变化的影响。",
+   "summary_en": "The article analyzes the changing roles of rural abandonment and climate change in explaining forest fires in Spain.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-13",
+   "model": "qwen/qwen3.7-flash",
+   "doi": "10.59350/1heb2-hma43",
+   "blog": "j.g. pausas' blog"
+  },
+  {
+   "id": "fork:https://www.wonbeomjang.kr/blog/2026/2026-05-26-cve-bench/",
+   "url": "https://www.wonbeomjang.kr/blog/2026/2026-05-26-cve-bench/",
+   "domain": "wonbeomjang.kr",
+   "title": "",
+   "category": "research_report",
+   "topic": "security-privacy",
+   "confidence": "high",
+   "political": "none",
+   "interactive": false,
+   "repo": true,
+   "arxiv": true,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": null,
+   "points": 0,
+   "comments": 0,
+   "date": "2026-12-12",
+   "submissions": 0,
+   "source": "fork",
+   "summary_zh": "介绍CVE-Bench基准测试，评估AI智能体利用真实世界Web应用漏洞的能力。",
+   "summary_en": "Introduces CVE-Bench, a benchmark evaluating AI agents' ability to exploit real-world web application vulnerabilities.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-13",
+   "model": "qwen/qwen3.7-flash"
   }
  ],
  "issue": {
