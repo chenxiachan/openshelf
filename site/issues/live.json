@@ -23031,7 +23031,9 @@
    "source": "hn",
    "summary_zh": "SID研究估算2026年LLM每15天生成相当于公共互联网规模的输出token。",
    "summary_en": "SID research estimates LLMs generate public web volume of tokens every 15 days in 2026.",
-   "linkers": [],
+   "linkers": [
+    "gurwinder.blog"
+   ],
    "origin": "daily",
    "added": "2026-11-18",
    "model": "qwen/qwen3.7-flash"
@@ -36012,7 +36014,7 @@
    "github_io": true,
    "cit": false,
    "hn_id": "50856392",
-   "points": 256,
+   "points": 258,
    "comments": 65,
    "date": "2026-12-11",
    "submissions": 1,
@@ -36492,8 +36494,8 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50873899",
-   "points": 3,
-   "comments": 0,
+   "points": 8,
+   "comments": 1,
    "date": "2026-12-13",
    "submissions": 1,
    "source": "hn",
