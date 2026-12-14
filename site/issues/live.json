@@ -2,7 +2,7 @@
  "stats": {
   "window": [
    "2026-10-07",
-   "2026-12-13"
+   "2026-12-14"
   ],
   "stories": 30882,
   "with_url": 29815,
@@ -16,7 +16,7 @@
    "other": 26,
    "explainer": 41
   },
-  "research": 850,
+  "research": 851,
   "explainer": 230,
   "r_interactive": 56,
   "r_repo": 117,
@@ -73,12 +73,12 @@
    }
   ],
   "median_resp_rest": 2,
-  "generated": "2026-12-13",
+  "generated": "2026-12-14",
   "sources": {
    "hn": {
     "scope": 30882,
     "pool": 928,
-    "research": 850,
+    "research": 851,
     "explainer": 230,
     "on_hn": null
    },
@@ -109,7 +109,7 @@
   },
   "topic_matrix": {
    "hn": {
-    "ai-ml": 511,
+    "ai-ml": 512,
     "interpretability-alignment": 53,
     "systems-hardware": 147,
     "econ-social": 41,
@@ -151,11 +151,11 @@
    }
   },
   "topic_totals": {
-   "hn": 1080,
+   "hn": 1081,
    "fork": 122,
    "rs": 63
   },
-  "research_all": 929,
+  "research_all": 930,
   "explainer_all": 336,
   "backfill": {
    "pages": 20630,
@@ -25924,7 +25924,8 @@
    "summary_en": "Proposes a methodology for pacing AI development via compute reallocation.",
    "linkers": [
     "wordpress.com",
-    "aifutures.org"
+    "aifutures.org",
+    "forethought.org"
    ],
    "origin": "daily",
    "added": "2026-11-24",
@@ -30771,7 +30772,7 @@
    "cit": false,
    "hn_id": "50730934",
    "points": 2,
-   "comments": 0,
+   "comments": 1,
    "date": "2026-12-02",
    "submissions": 1,
    "source": "hn",
@@ -31252,7 +31253,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50747426",
-   "points": 167,
+   "points": 168,
    "comments": 59,
    "date": "2026-12-03",
    "submissions": 1,
@@ -35423,7 +35424,7 @@
    "github_io": false,
    "cit": true,
    "hn_id": "50846449",
-   "points": 18,
+   "points": 19,
    "comments": 2,
    "date": "2026-12-10",
    "submissions": 1,
@@ -36015,7 +36016,7 @@
    "github_io": true,
    "cit": false,
    "hn_id": "50856392",
-   "points": 262,
+   "points": 263,
    "comments": 65,
    "date": "2026-12-11",
    "submissions": 1,
@@ -36495,7 +36496,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50873899",
-   "points": 10,
+   "points": 11,
    "comments": 1,
    "date": "2026-12-13",
    "submissions": 1,
@@ -36561,6 +36562,34 @@
    "linkers": [],
    "origin": "daily",
    "added": "2026-12-13",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "50883016",
+   "url": "https://peoplemakethings.com/real-talk",
+   "domain": "peoplemakethings.com",
+   "title": "Real-STT Bench: speech-to-text accuracy on real conversations",
+   "category": "research_report",
+   "topic": "ai-ml",
+   "confidence": "high",
+   "political": "none",
+   "interactive": true,
+   "repo": false,
+   "arxiv": false,
+   "hf": true,
+   "github_io": false,
+   "cit": false,
+   "hn_id": "50883016",
+   "points": 2,
+   "comments": 0,
+   "date": "2026-12-13",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "Real-STT Bench评估了主流语音识别模型在真实对话中的表现，揭示了基准测试与实际表现的差距。",
+   "summary_en": "Real-STT Bench evaluates speech-to-text models on real conversations, revealing gaps in standard benchmarks.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-14",
    "model": "qwen/qwen3.7-flash"
   }
  ],
