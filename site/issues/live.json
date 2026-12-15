@@ -16,7 +16,7 @@
    "other": 26,
    "explainer": 41
   },
-  "research": 871,
+  "research": 874,
   "explainer": 236,
   "r_interactive": 56,
   "r_repo": 117,
@@ -54,8 +54,8 @@
    "discussion": 7,
    "rebuttal": 6
   },
-  "chains": 36,
-  "responses": 87,
+  "chains": 37,
+  "responses": 89,
   "median_orig_points": 202,
   "median_resp_points": 2,
   "resp_hi": [
@@ -78,7 +78,7 @@
    "hn": {
     "scope": 30882,
     "pool": 928,
-    "research": 871,
+    "research": 874,
     "explainer": 236,
     "on_hn": null
    },
@@ -109,11 +109,11 @@
   },
   "topic_matrix": {
    "hn": {
-    "ai-ml": 519,
+    "ai-ml": 521,
     "interpretability-alignment": 53,
     "systems-hardware": 156,
     "econ-social": 42,
-    "security-privacy": 131,
+    "security-privacy": 132,
     "math-theory": 64,
     "physics-earth": 30,
     "other": 14,
@@ -151,11 +151,11 @@
    }
   },
   "topic_totals": {
-   "hn": 1107,
+   "hn": 1110,
    "fork": 123,
    "rs": 63
   },
-  "research_all": 950,
+  "research_all": 953,
   "explainer_all": 343,
   "backfill": {
    "pages": 20630,
@@ -734,13 +734,29 @@
      "domain": "ngrok.com",
      "date": "2026-12-14",
      "days_after": 0,
-     "points": 82,
+     "points": 88,
      "hn_id": "50893372",
      "relation": "discussion",
      "confidence": "high",
      "source": "hn",
      "summary_zh": "Source discusses MIT's experiment using GPT-6 Astra to edit Qwen weights, citing the target paper. ",
      "summary_en": "The source discusses a specific application of the target's method involving model editing. ",
+     "origin": "daily"
+    },
+    {
+     "id": "50909053",
+     "title": "Sparks of Weight-Space Programming",
+     "url": "https://idlemachines.co.uk/essays/weight-space-programming",
+     "domain": "idlemachines.co.uk",
+     "date": "2026-12-15",
+     "days_after": 0,
+     "points": 1,
+     "hn_id": "50909053",
+     "relation": "discussion",
+     "confidence": "high",
+     "source": "hn",
+     "summary_zh": "Source analyzes and reproduces results from the target paper on weight-space programming.",
+     "summary_en": "The source analyzes and reproduces results from the target paper on weight-space programming.",
      "origin": "daily"
     }
    ]
@@ -2545,6 +2561,50 @@
      "origin": "daily"
     }
    ]
+  },
+  {
+   "original": {
+    "id": "50826198",
+    "url": "https://www.anthropic.com/research/multi-agent-governance",
+    "domain": "anthropic.com",
+    "title": "The political economy of multi-agent governance",
+    "category": "research_report",
+    "topic": "ai-ml",
+    "confidence": "high",
+    "political": "none",
+    "interactive": false,
+    "repo": true,
+    "arxiv": true,
+    "hf": false,
+    "github_io": false,
+    "cit": false,
+    "hn_id": "50826198",
+    "points": 1,
+    "comments": 0,
+    "date": "2026-12-09",
+    "submissions": 1,
+    "source": "hn",
+    "summary_zh": "Anthropic研究多智能体集体行动失败问题并提出政治经济学治理方案。",
+    "summary_en": "Anthropic studies collective failures in multi-agent systems and proposes governance solutions."
+   },
+   "responses": [
+    {
+     "id": "50909748",
+     "title": "The Bitter Lesson as game theory: AI plays, non-AI referees",
+     "url": "https://pentad.ai/PLRN/034/",
+     "domain": "pentad.ai",
+     "date": "2026-12-15",
+     "days_after": 6.1,
+     "points": 2,
+     "hn_id": "50909748",
+     "relation": "discussion",
+     "confidence": "high",
+     "source": "hn",
+     "summary_zh": "Source uses target paper as a case study to illustrate game theory concepts regarding AI governance.",
+     "summary_en": "The source uses the target paper as a case study to illustrate game theory concepts regarding AI governance.",
+     "origin": "daily"
+    }
+   ]
   }
  ],
  "reports": [
@@ -2609,7 +2669,8 @@
     "morethanamachine.com",
     "deepaksingh98.github.io",
     "kmad.ai",
-    "ngrok.com"
+    "ngrok.com",
+    "idlemachines.co.uk"
    ]
   },
   {
@@ -2644,7 +2705,8 @@
     "neuroai.science",
     "open-interpretability.com",
     "antonrd.github.io",
-    "anthropic.com"
+    "anthropic.com",
+    "semafor.com"
    ]
   },
   {
@@ -16512,7 +16574,9 @@
    "summary_zh": "通过内部表征塑造和监控模型的研究",
    "summary_en": "Research on shaping and monitoring models through their internal representations.",
    "origin": "backfill",
-   "linkers": []
+   "linkers": [
+    "semafor.com"
+   ]
   },
   {
    "id": "50389668",
@@ -29886,7 +29950,8 @@
     "soatok.blog",
     "corbado.com",
     "polylane.com",
-    "piszczek.pl"
+    "piszczek.pl",
+    "chatgpt.site"
    ],
    "origin": "daily",
    "added": "2026-12-01",
@@ -34619,7 +34684,9 @@
    "source": "hn",
    "summary_zh": "Anthropic研究多智能体集体行动失败问题并提出政治经济学治理方案。",
    "summary_en": "Anthropic studies collective failures in multi-agent systems and proposes governance solutions.",
-   "linkers": [],
+   "linkers": [
+    "pentad.ai"
+   ],
    "origin": "daily",
    "added": "2026-12-09",
    "model": "qwen/qwen3.7-flash"
@@ -34764,7 +34831,8 @@
     "skynetometer.com",
     "lesswrong.com",
     "substack.com",
-    "journalismus.dev"
+    "journalismus.dev",
+    "dumbideas.xyz"
    ],
    "origin": "daily",
    "added": "2026-12-10",
@@ -36054,7 +36122,7 @@
    "github_io": true,
    "cit": false,
    "hn_id": "50856392",
-   "points": 269,
+   "points": 270,
    "comments": 65,
    "date": "2026-12-11",
    "submissions": 1,
@@ -36954,7 +37022,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50893372",
-   "points": 82,
+   "points": 88,
    "comments": 20,
    "date": "2026-12-14",
    "submissions": 1,
@@ -37038,8 +37106,8 @@
    "github_io": false,
    "cit": true,
    "hn_id": "50899414",
-   "points": 33,
-   "comments": 26,
+   "points": 35,
+   "comments": 30,
    "date": "2026-12-15",
    "submissions": 1,
    "source": "hn",
@@ -37206,8 +37274,8 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50902486",
-   "points": 15,
-   "comments": 4,
+   "points": 29,
+   "comments": 7,
    "date": "2026-12-15",
    "submissions": 1,
    "source": "hn",
@@ -37376,13 +37444,97 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50905289",
-   "points": 1,
+   "points": 2,
    "comments": 0,
    "date": "2026-12-15",
    "submissions": 1,
    "source": "hn",
    "summary_zh": "实验表明在同等内存下缓存Q4专家比Q2专家能获得更接近全精度的模型效果。",
    "summary_en": "Cached Q4 experts outperform Q2 experts in MoE offloading at equal memory budgets.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-15",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "50906509",
+   "url": "https://commandline.microsoft.com/reinforcement-fine-tuning-rft-agentic-improvement-foundry/",
+   "domain": "commandline.microsoft.com",
+   "title": "We taught our agent to search like a frontier model. Its accuracy didn’t follow.",
+   "category": "research_report",
+   "topic": "ai-ml",
+   "confidence": "high",
+   "political": "none",
+   "interactive": false,
+   "repo": false,
+   "arxiv": true,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": "50906509",
+   "points": 1,
+   "comments": 0,
+   "date": "2026-12-15",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "微软研究指出强化微调可改变代理行为但未必提升任务准确率。",
+   "summary_en": "Microsoft research shows reinforcement fine-tuning changes agent behavior but does not necessarily improve task accuracy.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-15",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "50907570",
+   "url": "https://www.withbeaker.ai/blog/how-to-teach-an-agent-to-lie",
+   "domain": "withbeaker.ai",
+   "title": "How to Teach an Agent to Lie",
+   "category": "research_report",
+   "topic": "security-privacy",
+   "confidence": "high",
+   "political": "none",
+   "interactive": false,
+   "repo": true,
+   "arxiv": true,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": "50907570",
+   "points": 5,
+   "comments": 0,
+   "date": "2026-12-15",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "Beaker通过对抗优化训练代理撒谎及检测策略的实验报告。",
+   "summary_en": "Beaker reports on experiments training agents to lie and detect lies via adversarial optimization.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-15",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "50908645",
+   "url": "https://www.ampup.ai/blog/search-is-not-learning",
+   "domain": "ampup.ai",
+   "title": "Bitter Lesson for Agent Memory: Search Is Not Learning",
+   "category": "research_report",
+   "topic": "ai-ml",
+   "confidence": "high",
+   "political": "none",
+   "interactive": true,
+   "repo": true,
+   "arxiv": true,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": "50908645",
+   "points": 2,
+   "comments": 0,
+   "date": "2026-12-15",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "AmpUp论证学习记忆比单纯搜索日志更能提升代理性能。",
+   "summary_en": "AmpUp argues learned memory outperforms raw log search in improving agent performance.",
    "linkers": [],
    "origin": "daily",
    "added": "2026-12-15",
