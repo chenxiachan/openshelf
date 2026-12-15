@@ -8264,6 +8264,12 @@
    "repo": "mamtanlp/mamtanlp.github.io"
   },
   {
+   "feed": "https://manchilop.github.io/feed.xml",
+   "site": "manchilop.github.io",
+   "template": "alfolio",
+   "repo": "manchilop/manchilop.github.io"
+  },
+  {
    "feed": "https://mandakausthubh.github.io/feed.xml",
    "site": "mandakausthubh.github.io",
    "template": "academicpages",
