@@ -24332,7 +24332,8 @@
     "1password.com",
     "hashman.ca",
     "phoenixrd.com",
-    "joncphillips.com"
+    "joncphillips.com",
+    "vapor.codes"
    ],
    "origin": "daily",
    "added": "2026-11-21",
@@ -33163,7 +33164,8 @@
    "summary_zh": "RCT显示Claude Code增加项目启动但未提高论文产出或质量。",
    "summary_en": "RCT shows Claude Code increased project starts but did not improve paper output or quality.",
    "linkers": [
-    "venturenews.fyi"
+    "venturenews.fyi",
+    "thepricer.org"
    ],
    "origin": "daily",
    "added": "2026-12-07",
@@ -36122,7 +36124,7 @@
    "github_io": true,
    "cit": false,
    "hn_id": "50856392",
-   "points": 270,
+   "points": 271,
    "comments": 65,
    "date": "2026-12-11",
    "submissions": 1,
@@ -37107,7 +37109,7 @@
    "cit": true,
    "hn_id": "50899414",
    "points": 35,
-   "comments": 30,
+   "comments": 32,
    "date": "2026-12-15",
    "submissions": 1,
    "source": "hn",
@@ -37274,8 +37276,8 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50902486",
-   "points": 29,
-   "comments": 7,
+   "points": 32,
+   "comments": 8,
    "date": "2026-12-15",
    "submissions": 1,
    "source": "hn",
