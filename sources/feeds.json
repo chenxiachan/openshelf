@@ -1262,6 +1262,12 @@
    "repo": "Arkaprava-Bose/Arkaprava-Bose.github.io"
   },
   {
+   "feed": "https://arkaprava-bose.github.io/old-academic-website/feed.xml",
+   "site": "arkaprava-bose.github.io",
+   "template": "alfolio",
+   "repo": "Arkaprava-Bose/old-academic-website"
+  },
+  {
    "feed": "https://arnavmetrani.github.io/feed.xml",
    "site": "arnavmetrani.github.io",
    "template": "academicpages",
