@@ -16,7 +16,7 @@
    "other": 26,
    "explainer": 41
   },
-  "research": 876,
+  "research": 878,
   "explainer": 236,
   "r_interactive": 56,
   "r_repo": 117,
@@ -54,8 +54,8 @@
    "discussion": 7,
    "rebuttal": 6
   },
-  "chains": 37,
-  "responses": 89,
+  "chains": 38,
+  "responses": 90,
   "median_orig_points": 202,
   "median_resp_points": 2,
   "resp_hi": [
@@ -78,7 +78,7 @@
    "hn": {
     "scope": 30882,
     "pool": 928,
-    "research": 876,
+    "research": 878,
     "explainer": 236,
     "on_hn": null
    },
@@ -109,12 +109,12 @@
   },
   "topic_matrix": {
    "hn": {
-    "ai-ml": 522,
+    "ai-ml": 523,
     "interpretability-alignment": 53,
     "systems-hardware": 157,
     "econ-social": 42,
     "security-privacy": 132,
-    "math-theory": 64,
+    "math-theory": 65,
     "physics-earth": 30,
     "other": 14,
     "robotics-graphics": 63,
@@ -151,11 +151,11 @@
    }
   },
   "topic_totals": {
-   "hn": 1112,
+   "hn": 1114,
    "fork": 124,
    "rs": 63
   },
-  "research_all": 956,
+  "research_all": 958,
   "explainer_all": 343,
   "backfill": {
    "pages": 20630,
@@ -2602,6 +2602,50 @@
      "source": "hn",
      "summary_zh": "Source uses target paper as a case study to illustrate game theory concepts regarding AI governance.",
      "summary_en": "The source uses the target paper as a case study to illustrate game theory concepts regarding AI governance.",
+     "origin": "daily"
+    }
+   ]
+  },
+  {
+   "original": {
+    "id": "50474883",
+    "url": "https://unemploymentlabs.com/checkpoint-forensics",
+    "domain": "unemploymentlabs.com",
+    "title": "Top Chinese Frontier AI Models Carry the Fingerprint of Export-Controlled NVIDIA Blackwell GPUs",
+    "category": "research_report",
+    "topic": "security-privacy",
+    "confidence": "high",
+    "political": "strong",
+    "interactive": false,
+    "repo": true,
+    "arxiv": true,
+    "hf": true,
+    "github_io": false,
+    "cit": false,
+    "hn_id": "50474883",
+    "points": 458,
+    "comments": 199,
+    "date": "2026-11-12",
+    "submissions": 1,
+    "source": "hn",
+    "summary_zh": "通过模型权重指纹分析，发现中国AI公司使用了受出口管制的NVIDIA Blackwell GPU。",
+    "summary_en": "Forensic analysis of model weights reveals Chinese AI firms used export-controlled NVIDIA Blackwell GPUs."
+   },
+   "responses": [
+    {
+     "id": "50915210",
+     "title": "All Models Are Hardware Co-Design",
+     "url": "https://ianbarber.blog/2026/12/15/all-models-are-hardware-co-design/",
+     "domain": "ianbarber.blog",
+     "date": "2026-12-16",
+     "days_after": 0,
+     "points": 1,
+     "hn_id": "50915210",
+     "relation": "discussion",
+     "confidence": "high",
+     "source": "hn",
+     "summary_zh": "Ian Barber的文章深入讨论了Will DePue关于通过硬件指纹识别模型训练硬件的研究发现。",
+     "summary_en": "The source discusses Will DePue's findings on identifying training hardware via model fingerprints in the context of hardware co-design.",
      "origin": "daily"
     }
    ]
@@ -15262,7 +15306,8 @@
     "lsrx.net",
     "zoep.github.io",
     "socket.dev",
-    "serokell.io"
+    "serokell.io",
+    "engflow.com"
    ]
   },
   {
@@ -19981,7 +20026,8 @@
    "summary_en": "Forensic analysis of model weights reveals Chinese AI firms used export-controlled NVIDIA Blackwell GPUs.",
    "linkers": [
     "interconnected.org",
-    "techstatecraft.org"
+    "techstatecraft.org",
+    "ianbarber.blog"
    ],
    "origin": "daily",
    "added": "2026-11-13",
@@ -37559,8 +37605,8 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50913660",
-   "points": 49,
-   "comments": 13,
+   "points": 108,
+   "comments": 36,
    "date": "2026-12-16",
    "submissions": 1,
    "source": "hn",
@@ -37622,6 +37668,62 @@
    "source": "fork",
    "summary_zh": "ICML 2026论文利用Aitchison距离研究长上下文注意力权重变化，指出比率保持不变。",
    "summary_en": "ICML 2026 paper uses Aitchison distance to show attention weight ratios remain stable despite shrinking weights in long contexts. ",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-16",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "50915236",
+   "url": "https://terrytao.wordpress.com/2026/12/15/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/",
+   "domain": "terrytao.wordpress.com",
+   "title": "A motivated explanation of the negative solution to the invariant subspace problem",
+   "category": "research_report",
+   "topic": "math-theory",
+   "confidence": "high",
+   "political": "none",
+   "interactive": true,
+   "repo": true,
+   "arxiv": true,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": "50915236",
+   "points": 1,
+   "comments": 0,
+   "date": "2026-12-16",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "陶哲轩发布论文解释AI生成的不变子空间问题负解。",
+   "summary_en": "Tao explains the AI-generated negative solution to the invariant subspace problem.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-16",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "50915624",
+   "url": "https://www.alphaxiv.org/abs/2612.23541",
+   "domain": "alphaxiv.org",
+   "title": "Automated Auditing: Expanding Independent Oversight of Frontier AI Companies",
+   "category": "research_report",
+   "topic": "ai-ml",
+   "confidence": "high",
+   "political": "some",
+   "interactive": false,
+   "repo": true,
+   "arxiv": true,
+   "hf": false,
+   "github_io": false,
+   "cit": true,
+   "hn_id": "50915624",
+   "points": 1,
+   "comments": 0,
+   "date": "2026-12-16",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "Yang提出自动化审计框架以监督前沿AI公司的开发活动。",
+   "summary_en": "Yang proposes automated auditing framework to oversee frontier AI development.",
    "linkers": [],
    "origin": "daily",
    "added": "2026-12-16",
