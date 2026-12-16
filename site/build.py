@@ -101,10 +101,15 @@ def apply_editorial(D):
             hidden.setdefault("political", []).append(r["title"])
             return True
         return False
-    D["reports"] = keep = [r for r in D["reports"] if not drop(r)]
+    keep, gone = [], set()
+    for r in D["reports"]:
+        (gone.add(r["url"]) if drop(r) else keep.append(r))
+    D["reports"] = keep
     for c in D["chains"]:
         c["responses"] = [r for r in c["responses"] if not drop(r)]
-    D["chains"] = [c for c in D["chains"] if c["original"]["domain"] not in ex and ukey(c["original"]["url"]) not in by_url and c["responses"]]
+    # a thread goes with its original, whichever rule hid it (a post hidden as political can still get a response later)
+    D["chains"] = [c for c in D["chains"] if c["original"]["url"] not in gone and c["original"]["domain"] not in ex
+                   and ukey(c["original"]["url"]) not in by_url and c["responses"]]
     d, S = derived(keep), D["stats"]
     S["research_all"], S["explainer_all"] = d["research_all"], d["explainer_all"]
     S["topic_matrix"], S["topic_totals"] = d["topic_matrix"], d["topic_totals"]

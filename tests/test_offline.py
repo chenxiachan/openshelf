@@ -84,6 +84,22 @@ class OptOut(unittest.TestCase):
             self.assertEqual(optout.purge(copy.deepcopy(D), optout.blocker(os.path.join(tmp, "missing.json"))), 0)
 
 
+class Editorial(unittest.TestCase):
+    def test_hidden_original_takes_its_thread_along(self):
+        # 2026-12-16: a post hidden as political got a response, and its thread stayed without it: the build failed
+        import build as B
+        self.assertIn("political", B.ED.get("exclude_rules", {}))
+        D = copy.deepcopy(B.ISSUE)
+        c = D["chains"][0]
+        r = next(r for r in D["reports"] if r["url"] == c["original"]["url"])
+        r["political"] = "strong"
+        E = B.apply_editorial(D)
+        self.assertNotIn(r["url"], {x["original"]["url"] for x in E["chains"]})
+        self.assertNotIn(r["url"], {x["url"] for x in E["reports"]})
+        s = B.stream(E, "en")
+        self.assertEqual(s["figures"]["threads"], len(E["chains"]))
+
+
 class PrivacyGuard(unittest.TestCase):
     def test_feature_without_section_refuses_to_build(self):
         import build as B
