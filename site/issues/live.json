@@ -16,7 +16,7 @@
    "other": 26,
    "explainer": 41
   },
-  "research": 914,
+  "research": 915,
   "explainer": 240,
   "r_interactive": 56,
   "r_repo": 117,
@@ -78,7 +78,7 @@
    "hn": {
     "scope": 30882,
     "pool": 928,
-    "research": 914,
+    "research": 915,
     "explainer": 240,
     "on_hn": null
    },
@@ -109,7 +109,7 @@
   },
   "topic_matrix": {
    "hn": {
-    "ai-ml": 538,
+    "ai-ml": 539,
     "interpretability-alignment": 56,
     "systems-hardware": 163,
     "econ-social": 44,
@@ -151,11 +151,11 @@
    }
   },
   "topic_totals": {
-   "hn": 1154,
+   "hn": 1155,
    "fork": 125,
    "rs": 64
   },
-  "research_all": 995,
+  "research_all": 996,
   "explainer_all": 348,
   "backfill": {
    "pages": 20630,
@@ -17099,7 +17099,9 @@
    "source": "hn",
    "summary_zh": "研究显示LLM可直接读取和编写机器码，无需反汇编工具即可分析二进制文件。",
    "summary_en": "Research shows LLMs can read and write machine code directly without disassemblers.",
-   "linkers": [],
+   "linkers": [
+    "irlabs.ai"
+   ],
    "origin": "daily",
    "added": "2026-11-07",
    "model": "qwen/qwen3.7-flash"
@@ -32180,7 +32182,9 @@
    "source": "hn",
    "summary_zh": "Tacit Research展示使用Lean验证编译器重写等价性，实现超越传统启发式的内核级优化。",
    "summary_en": "Tacit Research demonstrates using Lean to verify compiler rewrites for kernel-level optimizations beyond heuristics.",
-   "linkers": [],
+   "linkers": [
+    "irlabs.ai"
+   ],
    "origin": "daily",
    "added": "2026-12-04",
    "model": "qwen/qwen3.7-flash"
@@ -38827,7 +38831,7 @@
    "cit": false,
    "hn_id": "50936241",
    "points": 1,
-   "comments": 1,
+   "comments": 4,
    "date": "2026-12-17",
    "submissions": 1,
    "source": "hn",
@@ -39063,6 +39067,34 @@
    "model": "qwen/qwen3.7-flash",
    "doi": "10.59350/qkfa1-3ep51",
    "blog": "Pensoft Blog"
+  },
+  {
+   "id": "50937260",
+   "url": "https://irlabs.ai/blog/compilers-vs-models/",
+   "domain": "irlabs.ai",
+   "title": "Do we still need optimizing compilers?",
+   "category": "research_report",
+   "topic": "ai-ml",
+   "confidence": "high",
+   "political": "none",
+   "interactive": false,
+   "repo": true,
+   "arxiv": true,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": "50937260",
+   "points": 1,
+   "comments": 0,
+   "date": "2026-12-17",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "IR Labs工程师评估AI模型直接优化x86机器代码的能力。",
+   "summary_en": "IR Labs engineer evaluates AI models optimizing x86 machine code directly.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-17",
+   "model": "qwen/qwen3.7-flash"
   }
  ],
  "issue": {
