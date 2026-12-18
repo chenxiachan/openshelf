@@ -3,8 +3,9 @@
 # GitHub Pages serves that branch. Run from the repository root: sh site/deploy_pages.sh
 # Needs: gh logged in, the repo already created (origin remote set).
 set -e
-# GitHub's API and git server sometimes answer 502 for a moment: try each call a few times
-api() { for i in 1 2 3; do gh api "$@" && return 0; sleep $((i * 10)); done; return 1; }
+# GitHub's API and git server are sometimes unreachable or answer 502 for a few minutes: try each call five times,
+# waiting 30 s, 1, 1.5 and 2 min in between (about five minutes in all)
+api() { for i in 1 2 3 4 5; do gh api "$@" && return 0; [ "$i" = 5 ] || sleep $((i * 30)); done; return 1; }
 URL=$(git remote get-url origin 2>/dev/null) || { echo "no 'origin' remote: create the GitHub repo and add it first" >&2; exit 1; }
 REPO=$(echo "$URL" | sed -E 's#(git@github.com:|https://github.com/)##; s#\.git$##')
 [ -n "$REPO" ] || { echo "cannot read owner/repo from origin ($URL)" >&2; exit 1; }
@@ -19,7 +20,7 @@ git config user.email "$(git -C "$OLDPWD" config user.email || echo 41898282+git
 git add -A
 git commit -q -m "Deploy site $(date -u +%Y-%m-%dT%H:%MZ)"
 if [ -n "$GITHUB_ACTIONS" ] && [ -n "$GITHUB_TOKEN" ]; then PUSH_URL="https://x-access-token:$GITHUB_TOKEN@github.com/$REPO.git"; else PUSH_URL="https://github.com/$REPO.git"; fi
-for i in 1 2 3; do git push -q -f "$PUSH_URL" gh-pages && break; [ "$i" = 3 ] && exit 1; sleep $((i * 10)); done
+for i in 1 2 3 4 5; do git push -q -f "$PUSH_URL" gh-pages && break; [ "$i" = 5 ] && exit 1; sleep $((i * 30)); done
 cd "$OLDPWD"
 rm -rf "$TMP"
 # The site is published once the push is done. What follows only matters the first time (turning Pages on) or is
