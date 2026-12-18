@@ -17,7 +17,7 @@
    "explainer": 41
   },
   "research": 923,
-  "explainer": 242,
+  "explainer": 243,
   "r_interactive": 56,
   "r_repo": 117,
   "r_arxiv": 145,
@@ -79,7 +79,7 @@
     "scope": 30882,
     "pool": 928,
     "research": 923,
-    "explainer": 242,
+    "explainer": 243,
     "on_hn": null
    },
    "fork": {
@@ -100,7 +100,7 @@
    "rs": {
     "pool": 172,
     "blogs": 60,
-    "research": 35,
+    "research": 36,
     "explainer": 30,
     "on_hn": 12,
     "re_on_hn": 7,
@@ -109,7 +109,7 @@
   },
   "topic_matrix": {
    "hn": {
-    "ai-ml": 545,
+    "ai-ml": 546,
     "interpretability-alignment": 57,
     "systems-hardware": 165,
     "econ-social": 44,
@@ -144,19 +144,19 @@
     "ai-ml": 7,
     "security-privacy": 5,
     "systems-hardware": 4,
-    "bio-health": 10,
+    "bio-health": 11,
     "other": 4,
     "math-theory": 2,
     "engineering-env": 1
    }
   },
   "topic_totals": {
-   "hn": 1165,
+   "hn": 1166,
    "fork": 125,
-   "rs": 65
+   "rs": 66
   },
-  "research_all": 1004,
-  "explainer_all": 351,
+  "research_all": 1005,
+  "explainer_all": 352,
   "backfill": {
    "pages": 20630,
    "errors": 2217,
@@ -4604,7 +4604,8 @@
    "summary_en": "Audits MiMo v2.6 coding tasks and finds two thirds leak the answer.",
    "linkers": [
     "modal.com",
-    "openathena.ai"
+    "openathena.ai",
+    "hamel.dev"
    ]
   },
   {
@@ -16378,7 +16379,9 @@
    "summary_zh": "审计公开评测发现评分器错误与歧义",
    "summary_en": "Audit of public LLM evaluations finding broken graders and ambiguous tasks.",
    "origin": "backfill",
-   "linkers": []
+   "linkers": [
+    "hamel.dev"
+   ]
   },
   {
    "id": "50375813",
@@ -31804,7 +31807,8 @@
    "summary_zh": "Epoch AI 审查 Terminal-Bench 4.0.0，因评分缺陷将其标记为有瑕疵。",
    "summary_en": "Epoch AI reviews Terminal-Bench 4.0.0, designating it as Flawed due to scoring defects.",
    "linkers": [
-    "baseten.co"
+    "baseten.co",
+    "hamel.dev"
    ],
    "origin": "daily",
    "added": "2026-12-04",
@@ -37816,7 +37820,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50913660",
-   "points": 200,
+   "points": 201,
    "comments": 104,
    "date": "2026-12-16",
    "submissions": 1,
@@ -38575,8 +38579,8 @@
    "github_io": false,
    "cit": true,
    "hn_id": "50926759",
-   "points": 109,
-   "comments": 28,
+   "points": 120,
+   "comments": 38,
    "date": "2026-12-16",
    "submissions": 1,
    "source": "hn",
@@ -38743,7 +38747,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50934643",
-   "points": 3,
+   "points": 4,
    "comments": 0,
    "date": "2026-12-17",
    "submissions": 1,
@@ -39335,7 +39339,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50943018",
-   "points": 4,
+   "points": 5,
    "comments": 0,
    "date": "2026-12-17",
    "submissions": 1,
@@ -39447,7 +39451,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50946096",
-   "points": 2,
+   "points": 3,
    "comments": 0,
    "date": "2026-12-18",
    "submissions": 1,
@@ -39458,6 +39462,64 @@
    "origin": "daily",
    "added": "2026-12-18",
    "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "50946537",
+   "url": "https://robertboy18.github.io/TorchLean-Verified-Examples/week-10-leanncd-lenses/",
+   "domain": "robertboy18.github.io",
+   "title": "So, is backprop really just composing lenses?",
+   "category": "explainer",
+   "topic": "ai-ml",
+   "confidence": "high",
+   "political": "none",
+   "interactive": false,
+   "repo": true,
+   "arxiv": true,
+   "hf": false,
+   "github_io": true,
+   "cit": true,
+   "hn_id": "50946537",
+   "points": 2,
+   "comments": 0,
+   "date": "2026-12-18",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "作者通过Lean代码验证反向传播可视为范畴论中透镜的组合。",
+   "summary_en": "The author verifies that backpropagation can be viewed as composing lenses in category theory using Lean.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-18",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "rs:c1nds-a5y29",
+   "url": "https://blog.pensoft.net/2026/12/18/why-protecting-plants-is-about-more-than-biology/",
+   "domain": "blog.pensoft.net",
+   "title": "Why Protecting Plants Is About More Than Biology",
+   "category": "research_report",
+   "topic": "bio-health",
+   "confidence": "high",
+   "political": "none",
+   "interactive": false,
+   "repo": false,
+   "arxiv": false,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": null,
+   "points": 0,
+   "comments": 0,
+   "date": "2026-12-18",
+   "submissions": 0,
+   "source": "rs",
+   "summary_zh": "研究分析三十年文献，指出植物保护领域过度偏向生物学而忽视人文社科维度。",
+   "summary_en": "A study of thirty years of literature shows plant conservation research is heavily biased towards biology over social sciences.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-18",
+   "model": "qwen/qwen3.7-flash",
+   "doi": "10.59350/4dfp3-yq073",
+   "blog": "Pensoft Blog"
   }
  ],
  "issue": {
