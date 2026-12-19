@@ -1,6 +1,6 @@
 {
- "hn_since": 1797628968,
- "rs_since": "2026-12-17",
+ "hn_since": 1797640942,
+ "rs_since": "2026-12-18",
  "feed_cache": {
   "https://constantinamarkou.github.io/feed.xml": {
    "etag": "\"6acffcae-19de\"",
@@ -11,36 +11,44 @@
    "modified": "Wed, 28 Oct 2026 21:04:25 GMT"
   },
   "https://laitty.github.io/feed.xml": {
-   "etag": "\"6b13809e-309\"",
-   "modified": "Sat, 05 Dec 2026 03:10:22 GMT"
+   "etag": "\"6b250c83-309\"",
+   "modified": "Fri, 18 Dec 2026 10:35:47 GMT"
   },
   "https://nischaypatel.com/feed.xml": {
    "etag": "\"6b034945-3b31\"",
    "modified": "Sun, 22 Nov 2026 19:57:57 GMT"
   },
   "https://tomohiro0427.github.io/feed.xml": {
-   "etag": "\"6b02f535-1b4f\"",
-   "modified": "Sun, 22 Nov 2026 13:59:17 GMT"
+   "etag": "\"6b02f536-1b4f\"",
+   "modified": "Sun, 22 Nov 2026 13:59:18 GMT"
   },
   "https://yubol-bobo.github.io/feed.xml": {
-   "etag": "\"6b06e38a-2c72\"",
-   "modified": "Wed, 25 Nov 2026 13:32:58 GMT"
+   "etag": "\"6b242cdb-2c72\"",
+   "modified": "Thu, 17 Dec 2026 18:41:31 GMT"
   },
   "https://alpinho.github.io/feed.xml": {
-   "etag": "\"6b136262-658\"",
-   "modified": "Sat, 05 Dec 2026 01:01:22 GMT"
+   "etag": "\"6b1ec36f-658\"",
+   "modified": "Sun, 13 Dec 2026 16:10:23 GMT"
   },
   "https://moinulshdu.github.io/feed.xml": {
-   "etag": "\"6b066999-2bd\"",
-   "modified": "Wed, 25 Nov 2026 04:52:41 GMT"
+   "etag": "\"6b242ad4-2bd\"",
+   "modified": "Thu, 17 Dec 2026 18:32:52 GMT"
   },
   "https://parshakova.github.io/feed.xml": {
-   "etag": "\"6b19ceb1-91cb\"",
-   "modified": "Wed, 09 Dec 2026 21:57:05 GMT"
+   "etag": "\"6b21a46b-91cb\"",
+   "modified": "Tue, 15 Dec 2026 20:34:51 GMT"
+  },
+  "https://lucasalegre.github.io/feed.xml": {
+   "etag": "\"6b1d831f-260\"",
+   "modified": "Sat, 12 Dec 2026 17:23:43 GMT"
+  },
+  "https://yibochenmath233.github.io/feed.xml": {
+   "etag": "\"6b1f1482-312\"",
+   "modified": "Sun, 13 Dec 2026 21:56:18 GMT"
   }
  },
- "runs": 331,
- "feeds_last": "2026-12-12",
- "last_run": "2026-12-18",
- "forks_scan": "2026-12-18"
+ "runs": 332,
+ "feeds_last": "2026-12-19",
+ "last_run": "2026-12-19",
+ "forks_scan": "2026-12-19"
 }

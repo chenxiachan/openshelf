@@ -12494,6 +12494,12 @@
    "repo": "srimanpankaj/srimanpankaj.github.io"
   },
   {
+   "feed": "http://sripathisridhar.com/feed.xml",
+   "site": "sripathisridhar.com",
+   "template": "academicpages",
+   "repo": "sripathisridhar/sripathisridhar.github.io"
+  },
+  {
    "feed": "https://ss26.github.io/ss26-old-website/feed.xml",
    "site": "ss26.github.io",
    "template": "alfolio",
