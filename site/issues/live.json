@@ -16,8 +16,8 @@
    "other": 26,
    "explainer": 41
   },
-  "research": 947,
-  "explainer": 246,
+  "research": 948,
+  "explainer": 247,
   "r_interactive": 56,
   "r_repo": 117,
   "r_arxiv": 145,
@@ -78,8 +78,8 @@
    "hn": {
     "scope": 30882,
     "pool": 928,
-    "research": 947,
-    "explainer": 246,
+    "research": 948,
+    "explainer": 247,
     "on_hn": null
    },
    "fork": {
@@ -109,7 +109,7 @@
   },
   "topic_matrix": {
    "hn": {
-    "ai-ml": 561,
+    "ai-ml": 563,
     "interpretability-alignment": 59,
     "systems-hardware": 167,
     "econ-social": 44,
@@ -151,12 +151,12 @@
    }
   },
   "topic_totals": {
-   "hn": 1193,
+   "hn": 1195,
    "fork": 126,
    "rs": 66
   },
-  "research_all": 1029,
-  "explainer_all": 356,
+  "research_all": 1030,
+  "explainer_all": 357,
   "backfill": {
    "pages": 20630,
    "errors": 2217,
@@ -11429,7 +11429,9 @@
    "summary_zh": "观察编码agent在无目标3D岛屿中的自发行为",
    "summary_en": "Reports observations of a coding agent left without a goal in a 3D island.",
    "origin": "backfill",
-   "linkers": []
+   "linkers": [
+    "yeartree.app"
+   ]
   },
   {
    "id": "50034182",
@@ -37348,7 +37350,8 @@
    "summary_zh": "Unemployment Labs通过取证分析发现中国实验室使用受控的NVIDIA Blackwell GPU。",
    "summary_en": "Unemployment Labs forensically identifies Chinese labs using export-controlled NVIDIA Blackwell GPUs.",
    "linkers": [
-    "substack.com"
+    "substack.com",
+    "lesswrong.com"
    ],
    "origin": "daily",
    "added": "2026-12-14",
@@ -40302,7 +40305,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50963855",
-   "points": 6,
+   "points": 7,
    "comments": 1,
    "date": "2026-12-19",
    "submissions": 1,
@@ -40423,6 +40426,62 @@
    "source": "hn",
    "summary_zh": "提出RAWATTA方法，通过近似注意力机制加速VGGT 3D重建。",
    "summary_en": "Proposes RAWATTA to accelerate VGGT 3D reconstruction via attention approximation.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-19",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "50970373",
+   "url": "https://www.lesswrong.com/posts/HEDCE4bbWJymkg4yv/are-alibaba-s-b300s-in-china",
+   "domain": "lesswrong.com",
+   "title": "Are Alibaba's B300s in China?",
+   "category": "research_report",
+   "topic": "ai-ml",
+   "confidence": "high",
+   "political": "some",
+   "interactive": false,
+   "repo": true,
+   "arxiv": false,
+   "hf": false,
+   "github_io": false,
+   "cit": true,
+   "hn_id": "50970373",
+   "points": 18,
+   "comments": 0,
+   "date": "2026-12-19",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "通过技术取证发现阿里巴巴使用L20D代号指代B300 GPU以规避出口限制。",
+   "summary_en": "Technical analysis reveals Alibaba uses L20D codename for B300 GPUs to circumvent export controls.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-19",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "50970721",
+   "url": "https://memgraph.com/blog/why-ai-memory-should-keep-agent-history",
+   "domain": "memgraph.com",
+   "title": "Why AI Memory Should Keep Agent History Instead of Summarizing It Away",
+   "category": "explainer",
+   "topic": "ai-ml",
+   "confidence": "high",
+   "political": "none",
+   "interactive": false,
+   "repo": true,
+   "arxiv": true,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": "50970721",
+   "points": 2,
+   "comments": 0,
+   "date": "2026-12-19",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "文章主张AI代理记忆应保留结构化历史而非摘要，以提升检索效果。",
+   "summary_en": "The article argues AI agent memory should preserve structured history instead of summarizing it away.",
    "linkers": [],
    "origin": "daily",
    "added": "2026-12-19",
