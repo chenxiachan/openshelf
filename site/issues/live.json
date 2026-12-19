@@ -16,7 +16,7 @@
    "other": 26,
    "explainer": 41
   },
-  "research": 946,
+  "research": 947,
   "explainer": 246,
   "r_interactive": 56,
   "r_repo": 117,
@@ -78,7 +78,7 @@
    "hn": {
     "scope": 30882,
     "pool": 928,
-    "research": 946,
+    "research": 947,
     "explainer": 246,
     "on_hn": null
    },
@@ -109,7 +109,7 @@
   },
   "topic_matrix": {
    "hn": {
-    "ai-ml": 560,
+    "ai-ml": 561,
     "interpretability-alignment": 59,
     "systems-hardware": 167,
     "econ-social": 44,
@@ -151,11 +151,11 @@
    }
   },
   "topic_totals": {
-   "hn": 1192,
+   "hn": 1193,
    "fork": 126,
    "rs": 66
   },
-  "research_all": 1028,
+  "research_all": 1029,
   "explainer_all": 356,
   "backfill": {
    "pages": 20630,
@@ -38442,7 +38442,7 @@
    "github_io": true,
    "cit": false,
    "hn_id": "50921806",
-   "points": 48,
+   "points": 49,
    "comments": 7,
    "date": "2026-12-16",
    "submissions": 1,
@@ -40302,7 +40302,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50963855",
-   "points": 5,
+   "points": 6,
    "comments": 1,
    "date": "2026-12-19",
    "submissions": 1,
@@ -40395,6 +40395,34 @@
    "source": "hn",
    "summary_zh": "文章分析了Apple M6芯片中新的返回地址签名机制及其安全影响。",
    "summary_en": "Analysis of Apple's new return address signing mechanism on M6 silicon for security.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-19",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "50969804",
+   "url": "https://sezer-muhammed.github.io/rawatta/",
+   "domain": "sezer-muhammed.github.io",
+   "title": "RAWATTA: Regime-Aware Attention Approximation",
+   "category": "research_report",
+   "topic": "ai-ml",
+   "confidence": "high",
+   "political": "none",
+   "interactive": true,
+   "repo": true,
+   "arxiv": true,
+   "hf": true,
+   "github_io": true,
+   "cit": false,
+   "hn_id": "50969804",
+   "points": 1,
+   "comments": 0,
+   "date": "2026-12-19",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "提出RAWATTA方法，通过近似注意力机制加速VGGT 3D重建。",
+   "summary_en": "Proposes RAWATTA to accelerate VGGT 3D reconstruction via attention approximation.",
    "linkers": [],
    "origin": "daily",
    "added": "2026-12-19",
