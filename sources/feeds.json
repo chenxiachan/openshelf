@@ -4250,6 +4250,12 @@
    "repo": "gasia77/gasia77.github.io"
   },
   {
+   "feed": "https://gauraw007.github.io/feed.xml",
+   "site": "gauraw007.github.io",
+   "template": "academicpages",
+   "repo": "Gauraw007/Gauraw007.github.io"
+  },
+  {
    "feed": "https://genglinxs.github.io/feed.xml",
    "site": "genglinxs.github.io",
    "template": "academicpages",
