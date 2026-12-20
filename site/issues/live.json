@@ -16,7 +16,7 @@
    "other": 26,
    "explainer": 41
   },
-  "research": 955,
+  "research": 956,
   "explainer": 249,
   "r_interactive": 56,
   "r_repo": 117,
@@ -78,7 +78,7 @@
    "hn": {
     "scope": 30882,
     "pool": 928,
-    "research": 955,
+    "research": 956,
     "explainer": 249,
     "on_hn": null
    },
@@ -109,7 +109,7 @@
   },
   "topic_matrix": {
    "hn": {
-    "ai-ml": 564,
+    "ai-ml": 565,
     "interpretability-alignment": 60,
     "systems-hardware": 168,
     "econ-social": 44,
@@ -151,11 +151,11 @@
    }
   },
   "topic_totals": {
-   "hn": 1204,
+   "hn": 1205,
    "fork": 129,
    "rs": 66
   },
-  "research_all": 1039,
+  "research_all": 1040,
   "explainer_all": 360,
   "backfill": {
    "pages": 20630,
@@ -15640,7 +15640,8 @@
     "socket.dev",
     "serokell.io",
     "engflow.com",
-    "amplifying.ai"
+    "amplifying.ai",
+    "tangenteffect.com"
    ]
   },
   {
@@ -27710,7 +27711,8 @@
    "summary_zh": "斯坦福报告利用ADP数据发现AI对年轻工人招聘有负面影响，但未造成大规模失业。",
    "summary_en": "Stanford report finds AI adoption reduces hiring for young workers in exposed occupations without causing widespread displacement.",
    "linkers": [
-    "anthropic.com"
+    "anthropic.com",
+    "tangenteffect.com"
    ],
    "origin": "daily",
    "added": "2026-11-25",
@@ -37697,7 +37699,8 @@
    "summary_en": "Anthropic reports that scaling up AI agent teams significantly accelerates research tasks and improves capabilities.",
    "linkers": [
     "cellcog.ai",
-    "substack.com"
+    "substack.com",
+    "transformernews.ai"
    ],
    "origin": "daily",
    "added": "2026-12-15",
@@ -38481,7 +38484,7 @@
    "cit": false,
    "hn_id": "50921806",
    "points": 51,
-   "comments": 8,
+   "comments": 9,
    "date": "2026-12-16",
    "submissions": 1,
    "source": "hn",
@@ -40568,8 +40571,8 @@
    "github_io": false,
    "cit": true,
    "hn_id": "50972208",
-   "points": 356,
-   "comments": 269,
+   "points": 369,
+   "comments": 274,
    "date": "2026-12-20",
    "submissions": 1,
    "source": "hn",
@@ -40855,6 +40858,34 @@
    "source": "hn",
    "summary_zh": "发现ICLR 2027投稿中大量由LLM生成的随机数字图表异常。",
    "summary_en": "Investigation reveals LLM-generated random number irregularities in ICLR 2027 submissions.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-20",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "50980885",
+   "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+   "domain": "bair.berkeley.edu",
+   "title": "Fantastic ML Discoveries and Where to Find Them – The Berkeley Artificial Intelligence Research Blog",
+   "category": "research_report",
+   "topic": "ai-ml",
+   "confidence": "high",
+   "political": "none",
+   "interactive": true,
+   "repo": true,
+   "arxiv": true,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": "50980885",
+   "points": 1,
+   "comments": 0,
+   "date": "2026-12-20",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "发布FantasticML基准，专家验证48个前沿ML研究任务，显示AI代理表现优异。",
+   "summary_en": "FantasticML benchmark released with expert-verified ML tasks, showing frontier agents surpass human state-of-the-art.",
    "linkers": [],
    "origin": "daily",
    "added": "2026-12-20",
