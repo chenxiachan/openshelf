@@ -17,7 +17,7 @@
    "explainer": 41
   },
   "research": 963,
-  "explainer": 249,
+  "explainer": 250,
   "r_interactive": 56,
   "r_repo": 117,
   "r_arxiv": 145,
@@ -54,8 +54,8 @@
    "discussion": 7,
    "rebuttal": 6
   },
-  "chains": 44,
-  "responses": 102,
+  "chains": 46,
+  "responses": 104,
   "median_orig_points": 202,
   "median_resp_points": 2,
   "resp_hi": [
@@ -79,7 +79,7 @@
     "scope": 30882,
     "pool": 928,
     "research": 963,
-    "explainer": 249,
+    "explainer": 250,
     "on_hn": null
    },
    "fork": {
@@ -100,7 +100,7 @@
    "rs": {
     "pool": 172,
     "blogs": 60,
-    "research": 36,
+    "research": 37,
     "explainer": 31,
     "on_hn": 12,
     "re_on_hn": 7,
@@ -116,7 +116,7 @@
     "security-privacy": 141,
     "math-theory": 72,
     "physics-earth": 35,
-    "other": 16,
+    "other": 17,
     "robotics-graphics": 65,
     "bio-health": 21,
     "scholarly-communication": 4,
@@ -147,16 +147,17 @@
     "bio-health": 11,
     "other": 4,
     "math-theory": 2,
-    "engineering-env": 1
+    "engineering-env": 1,
+    "humanities": 1
    }
   },
   "topic_totals": {
-   "hn": 1212,
+   "hn": 1213,
    "fork": 130,
-   "rs": 67
+   "rs": 68
   },
-  "research_all": 1047,
-  "explainer_all": 362,
+  "research_all": 1048,
+  "explainer_all": 363,
   "backfill": {
    "pages": 20630,
    "errors": 2217,
@@ -2998,13 +2999,101 @@
      "domain": "tangenteffect.com",
      "date": "2026-12-20",
      "days_after": 0,
-     "points": 25,
+     "points": 28,
      "hn_id": "50981622",
      "relation": "discussion",
      "confidence": "high",
      "source": "hn",
      "summary_zh": "分析斯坦福研究结果，探讨初级工程师在AI时代建立专业判断力的挑战。",
      "summary_en": "Analyzes Stanford research findings to discuss challenges for junior engineers building judgment in the AI era.",
+     "origin": "daily"
+    }
+   ]
+  },
+  {
+   "original": {
+    "id": "50851013",
+    "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+    "domain": "moreisdifferent.blog",
+    "title": "Detecting random number generator usage in scientific datasets",
+    "category": "research_report",
+    "topic": "scholarly-communication",
+    "confidence": "high",
+    "political": "none",
+    "interactive": false,
+    "repo": true,
+    "arxiv": false,
+    "hf": false,
+    "github_io": false,
+    "cit": false,
+    "hn_id": "50851013",
+    "points": 3,
+    "comments": 0,
+    "date": "2026-12-11",
+    "submissions": 1,
+    "source": "hn",
+    "summary_zh": "利用代码检测科学数据集中未报告的随机数生成器使用情况。",
+    "summary_en": "Using code to detect unreported RNG usage in scientific datasets for research integrity."
+   },
+   "responses": [
+    {
+     "id": "50988919",
+     "title": "What Blacklights Reveal",
+     "url": "https://joebakcoleman.com/blog/2026-12-20-what-blacklights-reveal/",
+     "domain": "joebakcoleman.com",
+     "date": "2026-12-21",
+     "days_after": 10.0,
+     "points": 3,
+     "hn_id": "50988919",
+     "relation": "discussion",
+     "confidence": "high",
+     "source": "hn",
+     "summary_zh": "文章讨论了检测科学论文中随机数生成器使用情况的努力及其对科学可信度的影响。",
+     "summary_en": "The source discusses the implications of efforts to detect RNG usage in scientific papers.",
+     "origin": "daily"
+    }
+   ]
+  },
+  {
+   "original": {
+    "id": "50733290",
+    "url": "https://microsoft.github.io/FreeHand/",
+    "domain": "microsoft.github.io",
+    "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+    "category": "research_report",
+    "topic": "ai-ml",
+    "confidence": "high",
+    "political": "none",
+    "interactive": false,
+    "repo": true,
+    "arxiv": true,
+    "hf": false,
+    "github_io": true,
+    "cit": false,
+    "hn_id": "50733290",
+    "points": 5,
+    "comments": 0,
+    "date": "2026-12-02",
+    "submissions": 1,
+    "source": "hn",
+    "summary_zh": "Freehand项目提出一种让AI自主决策的代理框架，在多个基准测试中表现优异。",
+    "summary_en": "Freehand presents an agent harness that lets AI decide workflows, outperforming competitors."
+   },
+   "responses": [
+    {
+     "id": "50991331",
+     "title": "the bitter lesson is still upon us",
+     "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+     "domain": "plicara.ai",
+     "date": "2026-12-21",
+     "days_after": 0,
+     "points": 2,
+     "hn_id": "50991331",
+     "relation": "discussion",
+     "confidence": "high",
+     "source": "hn",
+     "summary_zh": "文章以Freehand为例讨论代理工具链中的“痛苦教训”，分析其简单性带来的优势。",
+     "summary_en": "The source discusses Freehand as an example of the bitter lesson in agent harnesses.",
      "origin": "daily"
     }
    ]
@@ -3074,7 +3163,8 @@
     "kmad.ai",
     "ngrok.com",
     "idlemachines.co.uk",
-    "weightspacetools.dev"
+    "weightspacetools.dev",
+    "plicara.ai"
    ]
   },
   {
@@ -31379,7 +31469,8 @@
    "summary_zh": "Freehand项目提出一种让AI自主决策的代理框架，在多个基准测试中表现优异。",
    "summary_en": "Freehand presents an agent harness that lets AI decide workflows, outperforming competitors.",
    "linkers": [
-    "agentique.ch"
+    "agentique.ch",
+    "plicara.ai"
    ],
    "origin": "daily",
    "added": "2026-12-02",
@@ -36331,7 +36422,8 @@
    "summary_zh": "利用代码检测科学数据集中未报告的随机数生成器使用情况。",
    "summary_en": "Using code to detect unreported RNG usage in scientific datasets for research integrity.",
    "linkers": [
-    "strangemodels.com"
+    "strangemodels.com",
+    "joebakcoleman.com"
    ],
    "origin": "daily",
    "added": "2026-12-11",
@@ -37059,7 +37151,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50873899",
-   "points": 132,
+   "points": 133,
    "comments": 41,
    "date": "2026-12-13",
    "submissions": 1,
@@ -40390,7 +40482,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50963855",
-   "points": 7,
+   "points": 8,
    "comments": 1,
    "date": "2026-12-19",
    "submissions": 1,
@@ -40618,8 +40710,8 @@
    "github_io": false,
    "cit": true,
    "hn_id": "50972208",
-   "points": 380,
-   "comments": 290,
+   "points": 384,
+   "comments": 291,
    "date": "2026-12-20",
    "submissions": 1,
    "source": "hn",
@@ -41010,7 +41102,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50982754",
-   "points": 7,
+   "points": 8,
    "comments": 0,
    "date": "2026-12-20",
    "submissions": 1,
@@ -41038,7 +41130,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50983059",
-   "points": 26,
+   "points": 27,
    "comments": 0,
    "date": "2026-12-20",
    "submissions": 1,
@@ -41094,7 +41186,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50983987",
-   "points": 1,
+   "points": 2,
    "comments": 0,
    "date": "2026-12-21",
    "submissions": 1,
@@ -41122,7 +41214,7 @@
    "github_io": true,
    "cit": false,
    "hn_id": "50984025",
-   "points": 2,
+   "points": 3,
    "comments": 0,
    "date": "2026-12-21",
    "submissions": 1,
@@ -41150,7 +41242,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50988579",
-   "points": 1,
+   "points": 2,
    "comments": 0,
    "date": "2026-12-21",
    "submissions": 1,
@@ -41191,6 +41283,64 @@
    "model": "qwen/qwen3.7-flash",
    "doi": "10.59350/6dmn1-dtn57",
    "blog": "iRights.info"
+  },
+  {
+   "id": "50989906",
+   "url": "https://ahrefs.com/blog/everything-old-in-seo-is-new-again/",
+   "domain": "ahrefs.com",
+   "title": "Everything Old in SEO Is New Again",
+   "category": "explainer",
+   "topic": "other",
+   "confidence": "high",
+   "political": "none",
+   "interactive": false,
+   "repo": false,
+   "arxiv": true,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": "50989906",
+   "points": 1,
+   "comments": 0,
+   "date": "2026-12-21",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "文章回顾SEO技术的历史根源及其在现代AI搜索中的应用。",
+   "summary_en": "The article traces the historical roots of SEO techniques and their application in modern AI search.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-21",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "rs:b0h1j-yfj13",
+   "url": "https://blogatarraya.com/2026/12/21/estudiar-los-actores-subalternos-en-las-fuentes-militares-del-archivo-historico-de-la-provincia-de-mendoza-argentina/",
+   "domain": "blogatarraya.com",
+   "title": "Estudiar los actores subalternos en las fuentes militares del Archivo Histórico de la Provincia de Mendoza (Argentina)",
+   "category": "research_report",
+   "topic": "humanities",
+   "confidence": "high",
+   "political": "none",
+   "interactive": false,
+   "repo": false,
+   "arxiv": false,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": null,
+   "points": 0,
+   "comments": 0,
+   "date": "2026-12-21",
+   "submissions": 0,
+   "source": "rs",
+   "summary_zh": "文章探讨如何利用门多萨省军事档案研究1820至1880年间阿根廷民兵的历史作用。",
+   "summary_en": "The article explores how to use military archives in Mendoza Province to study the historical role of Argentine militias between 1820 and 1880.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-21",
+   "model": "qwen/qwen3.7-flash",
+   "doi": "10.59350/h5sac-sbp72",
+   "blog": "BLOG ATARRAYA"
   }
  ],
  "issue": {
