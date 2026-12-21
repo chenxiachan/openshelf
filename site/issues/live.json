@@ -16,7 +16,7 @@
    "other": 26,
    "explainer": 41
   },
-  "research": 963,
+  "research": 969,
   "explainer": 250,
   "r_interactive": 56,
   "r_repo": 117,
@@ -54,8 +54,8 @@
    "discussion": 7,
    "rebuttal": 6
   },
-  "chains": 46,
-  "responses": 104,
+  "chains": 47,
+  "responses": 105,
   "median_orig_points": 202,
   "median_resp_points": 2,
   "resp_hi": [
@@ -78,7 +78,7 @@
    "hn": {
     "scope": 30882,
     "pool": 928,
-    "research": 963,
+    "research": 969,
     "explainer": 250,
     "on_hn": null
    },
@@ -109,11 +109,11 @@
   },
   "topic_matrix": {
    "hn": {
-    "ai-ml": 570,
+    "ai-ml": 573,
     "interpretability-alignment": 60,
-    "systems-hardware": 169,
+    "systems-hardware": 171,
     "econ-social": 45,
-    "security-privacy": 141,
+    "security-privacy": 142,
     "math-theory": 72,
     "physics-earth": 35,
     "other": 17,
@@ -152,11 +152,11 @@
    }
   },
   "topic_totals": {
-   "hn": 1213,
+   "hn": 1219,
    "fork": 130,
    "rs": 68
   },
-  "research_all": 1048,
+  "research_all": 1054,
   "explainer_all": 363,
   "backfill": {
    "pages": 20630,
@@ -2999,7 +2999,7 @@
      "domain": "tangenteffect.com",
      "date": "2026-12-20",
      "days_after": 0,
-     "points": 28,
+     "points": 30,
      "hn_id": "50981622",
      "relation": "discussion",
      "confidence": "high",
@@ -3094,6 +3094,50 @@
      "source": "hn",
      "summary_zh": "文章以Freehand为例讨论代理工具链中的“痛苦教训”，分析其简单性带来的优势。",
      "summary_en": "The source discusses Freehand as an example of the bitter lesson in agent harnesses.",
+     "origin": "daily"
+    }
+   ]
+  },
+  {
+   "original": {
+    "id": "50903110",
+    "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+    "domain": "anthropic.com",
+    "title": "Anthropic Economic Index report: Undercurrents",
+    "category": "research_report",
+    "topic": "econ-social",
+    "confidence": "high",
+    "political": "some",
+    "interactive": false,
+    "repo": true,
+    "arxiv": false,
+    "hf": true,
+    "github_io": false,
+    "cit": false,
+    "hn_id": "50903110",
+    "points": 5,
+    "comments": 0,
+    "date": "2026-12-15",
+    "submissions": 1,
+    "source": "hn",
+    "summary_zh": "Anthropic报告指出AI提高了高暴露行业的生产力，但未显著影响失业或工资。",
+    "summary_en": "Anthropic reports AI boosts productivity in exposed industries without affecting unemployment or wages."
+   },
+   "responses": [
+    {
+     "id": "50994092",
+     "title": "AI Tokens Are the New Money. Who Owns the Mint?",
+     "url": "https://tej.as/blog/ai-tokens-are-the-new-money",
+     "domain": "tej.as",
+     "date": "2026-12-21",
+     "days_after": 6.3,
+     "points": 2,
+     "hn_id": "50994092",
+     "relation": "discussion",
+     "confidence": "high",
+     "source": "hn",
+     "summary_zh": "文章分析Anthropic报告中关于劳动力份额下降的观点。",
+     "summary_en": "The article discusses the view on declining labor share from Anthropic's report.",
      "origin": "daily"
     }
    ]
@@ -3558,7 +3602,8 @@
     "xn--2-kmb.com",
     "pacing-ai.com",
     "ekzhang.com",
-    "ericsteinberger.org"
+    "ericsteinberger.org",
+    "techstatecraft.org"
    ]
   },
   {
@@ -4579,7 +4624,9 @@
    "source": "hn",
    "summary_zh": "声称给出整数分解N^O(1)确定性算法",
    "summary_en": "Claims a deterministic integer factoring algorithm running in time N^o(1).",
-   "linkers": []
+   "linkers": [
+    "quantamagazine.org"
+   ]
   },
   {
    "id": "50350302",
@@ -12119,7 +12166,9 @@
    "summary_zh": "用300行规范实现并证明gzip解压器",
    "summary_en": "Presents a 300-line specified, proven gzip decompressor in Rust.",
    "origin": "backfill",
-   "linkers": []
+   "linkers": [
+    "djinn.rs"
+   ]
   },
   {
    "id": "50091404",
@@ -34605,7 +34654,9 @@
    "source": "hn",
    "summary_zh": "英国AISI报告Kimi K3.1 Pro在网络安全测试中表现媲美Claude Mythos 5。",
    "summary_en": "UK AISI reports Kimi K3.1 Pro matches Claude Mythos 5 performance on new cyber ranges.",
-   "linkers": [],
+   "linkers": [
+    "techstatecraft.org"
+   ],
    "origin": "daily",
    "added": "2026-12-08",
    "model": "qwen/qwen3.7-flash"
@@ -37895,7 +37946,8 @@
    "summary_zh": "Anthropic报告指出AI提高了高暴露行业的生产力，但未显著影响失业或工资。",
    "summary_en": "Anthropic reports AI boosts productivity in exposed industries without affecting unemployment or wages.",
    "linkers": [
-    "kadoa.com"
+    "kadoa.com",
+    "tej.as"
    ],
    "origin": "daily",
    "added": "2026-12-15",
@@ -38872,7 +38924,7 @@
    "github_io": false,
    "cit": true,
    "hn_id": "50926759",
-   "points": 132,
+   "points": 133,
    "comments": 42,
    "date": "2026-12-16",
    "submissions": 1,
@@ -40426,7 +40478,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50959836",
-   "points": 5,
+   "points": 51,
    "comments": 0,
    "date": "2026-12-19",
    "submissions": 1,
@@ -41341,6 +41393,174 @@
    "model": "qwen/qwen3.7-flash",
    "doi": "10.59350/h5sac-sbp72",
    "blog": "BLOG ATARRAYA"
+  },
+  {
+   "id": "50992655",
+   "url": "https://benjamintrom.com/writing/distraction-bench/",
+   "domain": "benjamintrom.com",
+   "title": "Trying to Cure My ADHD With Neon (and Building a Benchmark Instead)",
+   "category": "research_report",
+   "topic": "ai-ml",
+   "confidence": "high",
+   "political": "none",
+   "interactive": false,
+   "repo": true,
+   "arxiv": false,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": "50992655",
+   "points": 1,
+   "comments": 0,
+   "date": "2026-12-21",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "作者使用Gemini 4 Neon辅助管理ADHD并构建了一个包含432次对话的基准测试以评估模型表现。",
+   "summary_en": "Author used Gemini 4 Neon for ADHD management and built a 432-chat benchmark to evaluate model performance.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-21",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "50992789",
+   "url": "https://blog.kog.ai/in-defense-of-megakernels/",
+   "domain": "blog.kog.ai",
+   "title": "In defense of megakernels",
+   "category": "research_report",
+   "topic": "systems-hardware",
+   "confidence": "high",
+   "political": "none",
+   "interactive": true,
+   "repo": true,
+   "arxiv": true,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": "50992789",
+   "points": 3,
+   "comments": 0,
+   "date": "2026-12-21",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "Kog Labs展示在NVIDIA B200上通过融合内核将Llama 3.2 1B推理速度提升至2260 tok/s。",
+   "summary_en": "Kog Labs demonstrates achieving 2260 tok/s on Llama 3.2 1B via kernel fusion on NVIDIA B200.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-21",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "50993484",
+   "url": "https://koivualeksi.github.io/blog/main-content-is-a-policy/",
+   "domain": "koivualeksi.github.io",
+   "title": "Main Content Is a Policy",
+   "category": "research_report",
+   "topic": "ai-ml",
+   "confidence": "high",
+   "political": "none",
+   "interactive": false,
+   "repo": true,
+   "arxiv": true,
+   "hf": true,
+   "github_io": true,
+   "cit": false,
+   "hn_id": "50993484",
+   "points": 2,
+   "comments": 1,
+   "date": "2026-12-21",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "通过消融实验证明HTML主内容提取策略显著影响基准测试结果和数据集质量评分。",
+   "summary_en": "Ablation study shows HTML main-content extraction policies significantly impact benchmark rankings and dataset quality.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-21",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "50993671",
+   "url": "https://techstatecraft.org/robot-cyber/",
+   "domain": "techstatecraft.org",
+   "title": "Improving Robotics Cybersecurity",
+   "category": "research_report",
+   "topic": "security-privacy",
+   "confidence": "high",
+   "political": "some",
+   "interactive": false,
+   "repo": true,
+   "arxiv": true,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": "50993671",
+   "points": 1,
+   "comments": 0,
+   "date": "2026-12-21",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "报告分析了自主机器人集群面临的网络安全威胁及潜在的国家级攻击风险。",
+   "summary_en": "Report analyzes cybersecurity threats to autonomous robot fleets and potential state-level attack risks.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-21",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "50994107",
+   "url": "http://muratbuffalo.blogspot.com/2026/12/specular-push-button-model-checking-of.html",
+   "domain": "muratbuffalo.blogspot.com",
+   "title": "Specular: Push-Button Model Checking of Real-World Systems",
+   "category": "research_report",
+   "topic": "systems-hardware",
+   "confidence": "high",
+   "political": "none",
+   "interactive": false,
+   "repo": true,
+   "arxiv": true,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": "50994107",
+   "points": 4,
+   "comments": 0,
+   "date": "2026-12-21",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "介绍Specular工具，通过自动化模型检查在开源项目中发现了1350个并发系统漏洞。",
+   "summary_en": "Introduces Specular, an agentic tool that found 1350 concurrency bugs in open-source projects via automated model checking.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-21",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "50994235",
+   "url": "https://www.brandson.digital/insights/how-ai-assistants-see-your-company",
+   "domain": "brandson.digital",
+   "title": "How ChatGPT, Gemini and Perplexity See Your Company",
+   "category": "research_report",
+   "topic": "ai-ml",
+   "confidence": "high",
+   "political": "none",
+   "interactive": false,
+   "repo": false,
+   "arxiv": true,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": "50994235",
+   "points": 1,
+   "comments": 0,
+   "date": "2026-12-21",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "Brandson Digital测量ChatGPT等AI助手对自家公司的认知并分享结果。",
+   "summary_en": "Brandson Digital measured how AI assistants perceive their company and shared the results.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-21",
+   "model": "qwen/qwen3.7-flash"
   }
  ],
  "issue": {
