@@ -3050,6 +3050,12 @@
    "repo": "houeix/houeix.github.io"
   },
   {
+   "feed": "https://delicate314.github.io/feed.xml",
+   "site": "delicate314.github.io",
+   "template": "academicpages",
+   "repo": "Delicate314/Delicate314.github.io"
+  },
+  {
    "feed": "https://delin-an.github.io/feed.xml",
    "site": "delin-an.github.io",
    "template": "academicpages",
@@ -12234,6 +12240,12 @@
    "site": "sjduque.dev",
    "template": "alfolio",
    "repo": "SjDuque/sjduque.github.io"
+  },
+  {
+   "feed": "https://sjfandrews.com/feed.xml",
+   "site": "sjfandrews.com",
+   "template": "alfolio",
+   "repo": "sjfandrews/sjfandrews.github.io"
   },
   {
    "feed": "https://sjorsverhaak.com/feed.xml",
