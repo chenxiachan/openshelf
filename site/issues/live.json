@@ -2999,7 +2999,7 @@
      "domain": "tangenteffect.com",
      "date": "2026-12-20",
      "days_after": 0,
-     "points": 30,
+     "points": 31,
      "hn_id": "50981622",
      "relation": "discussion",
      "confidence": "high",
@@ -18501,7 +18501,9 @@
    "source": "hn",
    "summary_zh": "NIST发布关于对抗性机器学习的攻击与缓解措施分类及术语的公共草案。",
    "summary_en": "NIST publishes a public draft on taxonomy and terminology for adversarial machine learning attacks and mitigations.",
-   "linkers": [],
+   "linkers": [
+    "rockcybermusings.com"
+   ],
    "origin": "daily",
    "added": "2026-11-09",
    "model": "qwen/qwen3.7-flash"
@@ -29953,7 +29955,8 @@
    "summary_zh": "通过可视化指南比较Pi、OpenCode、Hermes和OpenClaw等Agent框架。",
    "summary_en": "Visual guide comparing agent harnesses like Pi, OpenCode, Hermes, and OpenClaw.",
    "linkers": [
-    "buzzing.cc"
+    "buzzing.cc",
+    "rmoff.net"
    ],
    "origin": "daily",
    "added": "2026-11-30",
@@ -39800,7 +39803,9 @@
    "source": "hn",
    "summary_zh": "Databricks介绍Lakebase Postgres中交换Paxos法定人数的技术实现。",
    "summary_en": "Databricks details the technical implementation of swapping Paxos quorums in Lakebase Postgres.",
-   "linkers": [],
+   "linkers": [
+    "rmoff.net"
+   ],
    "origin": "daily",
    "added": "2026-12-18",
    "model": "qwen/qwen3.7-flash"
@@ -40560,7 +40565,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50960488",
-   "points": 165,
+   "points": 168,
    "comments": 46,
    "date": "2026-12-19",
    "submissions": 1,
@@ -41208,8 +41213,8 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50982754",
-   "points": 17,
-   "comments": 2,
+   "points": 25,
+   "comments": 6,
    "date": "2026-12-20",
    "submissions": 1,
    "source": "hn",
@@ -41348,8 +41353,8 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50988579",
-   "points": 125,
-   "comments": 30,
+   "points": 155,
+   "comments": 34,
    "date": "2026-12-21",
    "submissions": 1,
    "source": "hn",
@@ -41583,7 +41588,9 @@
    "source": "hn",
    "summary_zh": "介绍Specular工具，通过自动化模型检查在开源项目中发现了1350个并发系统漏洞。",
    "summary_en": "Introduces Specular, an agentic tool that found 1350 concurrency bugs in open-source projects via automated model checking.",
-   "linkers": [],
+   "linkers": [
+    "rmoff.net"
+   ],
    "origin": "daily",
    "added": "2026-12-21",
    "model": "qwen/qwen3.7-flash"
@@ -41772,7 +41779,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50998337",
-   "points": 83,
+   "points": 84,
    "comments": 17,
    "date": "2026-12-21",
    "submissions": 1,
@@ -41912,8 +41919,8 @@
    "github_io": false,
    "cit": false,
    "hn_id": "51001954",
-   "points": 58,
-   "comments": 10,
+   "points": 59,
+   "comments": 16,
    "date": "2026-12-22",
    "submissions": 1,
    "source": "hn",
@@ -42080,7 +42087,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "51006894",
-   "points": 2,
+   "points": 3,
    "comments": 1,
    "date": "2026-12-22",
    "submissions": 1,
@@ -42108,7 +42115,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "51007362",
-   "points": 1,
+   "points": 2,
    "comments": 0,
    "date": "2026-12-22",
    "submissions": 1,
