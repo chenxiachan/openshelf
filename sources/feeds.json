@@ -3494,6 +3494,12 @@
    "repo": "eahowerton/eahowerton.github.io"
   },
   {
+   "feed": "https://earl-pogi.github.io/feed.xml",
+   "site": "earl-pogi.github.io",
+   "template": "academicpages",
+   "repo": "earl-pogi/earl-pogi.github.io"
+  },
+  {
    "feed": "https://echorliu.github.io/feed.xml",
    "site": "echorliu.github.io",
    "template": "alfolio",
