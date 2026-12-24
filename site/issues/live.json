@@ -16,7 +16,7 @@
    "other": 26,
    "explainer": 41
   },
-  "research": 1016,
+  "research": 1018,
   "explainer": 254,
   "r_interactive": 56,
   "r_repo": 117,
@@ -54,8 +54,8 @@
    "discussion": 7,
    "rebuttal": 6
   },
-  "chains": 52,
-  "responses": 111,
+  "chains": 53,
+  "responses": 112,
   "median_orig_points": 202,
   "median_resp_points": 2,
   "resp_hi": [
@@ -78,7 +78,7 @@
    "hn": {
     "scope": 30882,
     "pool": 928,
-    "research": 1016,
+    "research": 1018,
     "explainer": 254,
     "on_hn": null
    },
@@ -109,8 +109,8 @@
   },
   "topic_matrix": {
    "hn": {
-    "ai-ml": 596,
-    "interpretability-alignment": 62,
+    "ai-ml": 597,
+    "interpretability-alignment": 63,
     "systems-hardware": 178,
     "econ-social": 45,
     "security-privacy": 151,
@@ -152,11 +152,11 @@
    }
   },
   "topic_totals": {
-   "hn": 1270,
+   "hn": 1272,
    "fork": 138,
    "rs": 68
   },
-  "research_all": 1106,
+  "research_all": 1108,
   "explainer_all": 370,
   "backfill": {
    "pages": 20630,
@@ -3374,6 +3374,49 @@
      "source": "hn",
      "summary_zh": "文章讨论Swarms do not yet raise the roof的研究，分析AI代理协调能力的局限性。",
      "summary_en": "The source discusses the target paper, analyzing limitations in AI agent coordination capabilities.",
+     "origin": "daily"
+    }
+   ]
+  },
+  {
+   "original": {
+    "id": "50348473",
+    "url": "https://transformer-circuits.pub/2021/framework/index.html#summary-of-results",
+    "domain": "transformer-circuits.pub",
+    "title": "A Mathematical Framework for Transformer Circuits",
+    "category": "research_report",
+    "topic": "interpretability-alignment",
+    "confidence": "high",
+    "interactive": true,
+    "repo": false,
+    "arxiv": false,
+    "hf": false,
+    "github_io": false,
+    "cit": false,
+    "hn_id": "50348473",
+    "points": 4,
+    "comments": 0,
+    "date": "2026-11-03",
+    "submissions": 1,
+    "source": "hn",
+    "summary_zh": "Transformer 电路的数学框架，机制可解释性奠基论文",
+    "summary_en": "A mathematical framework for transformer circuits, a foundational paper of mechanistic interpretability."
+   },
+   "responses": [
+    {
+     "id": "51035594",
+     "title": "Neuron-Based Attention Might Just Work",
+     "url": "https://www.goodfire.com/research/neuron-based-attention-might-just-work",
+     "domain": "goodfire.com",
+     "date": "2026-12-24",
+     "days_after": 0,
+     "points": 2,
+     "hn_id": "51035594",
+     "relation": "discussion",
+     "confidence": "high",
+     "source": "hn",
+     "summary_zh": "Goodfire文章引用Transformer Circuits框架分析注意力机制。",
+     "summary_en": "The source discusses the target framework to analyze attention mechanisms.",
      "origin": "daily"
     }
    ]
@@ -28375,7 +28418,8 @@
    "summary_zh": "Anthropic研究通过关闭神经元验证了个体神经元在可解释性中的贡献。",
    "summary_en": "Anthropic research validates individual neuron contributions to interpretability by switching them off.",
    "linkers": [
-    "transformer-circuits.pub"
+    "transformer-circuits.pub",
+    "goodfire.com"
    ],
    "origin": "daily",
    "added": "2026-11-26",
@@ -40624,7 +40668,8 @@
    "summary_zh": "Transformer Circuits研究Nemotron 3 Ultra中生日信息的神经元存储机制。",
    "summary_en": "Transformer Circuits studies neuron storage mechanisms for birthdays in Nemotron 3 Ultra.",
    "linkers": [
-    "curiousengineer.eu"
+    "curiousengineer.eu",
+    "goodfire.com"
    ],
    "origin": "daily",
    "added": "2026-12-18",
@@ -41576,7 +41621,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50988579",
-   "points": 245,
+   "points": 246,
    "comments": 53,
    "date": "2026-12-21",
    "submissions": 1,
@@ -42143,7 +42188,7 @@
    "cit": false,
    "hn_id": "51001954",
    "points": 63,
-   "comments": 16,
+   "comments": 17,
    "date": "2026-12-22",
    "submissions": 1,
    "source": "hn",
@@ -42930,7 +42975,7 @@
    "github_io": true,
    "cit": false,
    "hn_id": "51018966",
-   "points": 3,
+   "points": 4,
    "comments": 0,
    "date": "2026-12-23",
    "submissions": 1,
@@ -43266,8 +43311,8 @@
    "github_io": false,
    "cit": true,
    "hn_id": "51028661",
-   "points": 112,
-   "comments": 20,
+   "points": 114,
+   "comments": 23,
    "date": "2026-12-23",
    "submissions": 1,
    "source": "hn",
@@ -43497,6 +43542,62 @@
    "source": "hn",
    "summary_zh": "研究评估代码代理停止轮询的最佳策略，发现固定超时优于精确重复检测。",
    "summary_en": "Study evaluates agent polling strategies, finding fixed timeouts outperform exact-repeat detection.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-24",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "51035594",
+   "url": "https://www.goodfire.com/research/neuron-based-attention-might-just-work",
+   "domain": "goodfire.com",
+   "title": "Neuron-Based Attention Might Just Work",
+   "category": "research_report",
+   "topic": "interpretability-alignment",
+   "confidence": "high",
+   "political": "none",
+   "interactive": false,
+   "repo": true,
+   "arxiv": true,
+   "hf": true,
+   "github_io": false,
+   "cit": false,
+   "hn_id": "51035594",
+   "points": 2,
+   "comments": 0,
+   "date": "2026-12-24",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "Goodfire提出稀疏神经元注意力机制，在保持可解释性的同时未显著降低模型能力。",
+   "summary_en": "Goodfire introduces sparse neuron attention that maintains interpretability without significant capability loss.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-24",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "51035699",
+   "url": "https://zlu.me/2026/12/24/digital-camouflage-shirt-yolo-detection",
+   "domain": "zlu.me",
+   "title": "Digital Camouflage shirt and YOLO detection",
+   "category": "research_report",
+   "topic": "ai-ml",
+   "confidence": "high",
+   "political": "none",
+   "interactive": true,
+   "repo": true,
+   "arxiv": true,
+   "hf": true,
+   "github_io": false,
+   "cit": false,
+   "hn_id": "51035699",
+   "points": 1,
+   "comments": 0,
+   "date": "2026-12-24",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "Zhao Lü测试多个YOLO和VLM模型对数字迷彩衬衫的物体检测效果。",
+   "summary_en": "Zhao Lü evaluates YOLO and VLM models on detecting digital camouflage shirt patterns.",
    "linkers": [],
    "origin": "daily",
    "added": "2026-12-24",
