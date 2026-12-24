@@ -16,7 +16,7 @@
    "other": 26,
    "explainer": 41
   },
-  "research": 1015,
+  "research": 1016,
   "explainer": 254,
   "r_interactive": 56,
   "r_repo": 117,
@@ -54,8 +54,8 @@
    "discussion": 7,
    "rebuttal": 6
   },
-  "chains": 51,
-  "responses": 110,
+  "chains": 52,
+  "responses": 111,
   "median_orig_points": 202,
   "median_resp_points": 2,
   "resp_hi": [
@@ -78,7 +78,7 @@
    "hn": {
     "scope": 30882,
     "pool": 928,
-    "research": 1015,
+    "research": 1016,
     "explainer": 254,
     "on_hn": null
    },
@@ -109,7 +109,7 @@
   },
   "topic_matrix": {
    "hn": {
-    "ai-ml": 595,
+    "ai-ml": 596,
     "interpretability-alignment": 62,
     "systems-hardware": 178,
     "econ-social": 45,
@@ -152,11 +152,11 @@
    }
   },
   "topic_totals": {
-   "hn": 1269,
+   "hn": 1270,
    "fork": 138,
    "rs": 68
   },
-  "research_all": 1105,
+  "research_all": 1106,
   "explainer_all": 370,
   "backfill": {
    "pages": 20630,
@@ -3235,7 +3235,7 @@
      "domain": "buttondown.com",
      "date": "2026-12-22",
      "days_after": 0,
-     "points": 126,
+     "points": 127,
      "hn_id": "51012902",
      "relation": "discussion",
      "confidence": "high",
@@ -3330,6 +3330,50 @@
      "source": "hn",
      "summary_zh": "LessWrong文章引用OpenAI研究以讨论AI代理对人类监督的影响。",
      "summary_en": "The source discusses the target to illustrate human oversight challenges in AI labs.",
+     "origin": "daily"
+    }
+   ]
+  },
+  {
+   "original": {
+    "id": "50643705",
+    "url": "https://www.paradigm3.org/research/swarms/",
+    "domain": "paradigm3.org",
+    "title": "Swarms do not yet raise the roof",
+    "category": "research_report",
+    "topic": "ai-ml",
+    "confidence": "high",
+    "political": "none",
+    "interactive": true,
+    "repo": true,
+    "arxiv": true,
+    "hf": false,
+    "github_io": false,
+    "cit": false,
+    "hn_id": "50643705",
+    "points": 1,
+    "comments": 0,
+    "date": "2026-11-25",
+    "submissions": 1,
+    "source": "hn",
+    "summary_zh": "实验发现LLM群体协作速度更快但准确率略低于单个智能体。",
+    "summary_en": "Experiments show LLM swarms are faster but less accurate than single agents."
+   },
+   "responses": [
+    {
+     "id": "51034321",
+     "title": "Making AI Work at Work",
+     "url": "https://xyne.ai/blog/making-ai-work-at-work",
+     "domain": "xyne.ai",
+     "date": "2026-12-24",
+     "days_after": 0,
+     "points": 1,
+     "hn_id": "51034321",
+     "relation": "discussion",
+     "confidence": "high",
+     "source": "hn",
+     "summary_zh": "文章讨论Swarms do not yet raise the roof的研究，分析AI代理协调能力的局限性。",
+     "summary_en": "The source discusses the target paper, analyzing limitations in AI agent coordination capabilities.",
      "origin": "daily"
     }
    ]
@@ -27809,7 +27853,9 @@
    "source": "hn",
    "summary_zh": "实验发现LLM群体协作速度更快但准确率略低于单个智能体。",
    "summary_en": "Experiments show LLM swarms are faster but less accurate than single agents.",
-   "linkers": [],
+   "linkers": [
+    "xyne.ai"
+   ],
    "origin": "daily",
    "added": "2026-11-25",
    "model": "qwen/qwen3.7-flash"
@@ -29181,7 +29227,9 @@
    "source": "hn",
    "summary_zh": "Malspark报告Hugging Face上GGUF模型隐藏恶意软件并导致2400+受害者。",
    "summary_en": "Malspark reports hidden malware in GGUF models on Hugging Face affecting over 2400 downloads.",
-   "linkers": [],
+   "linkers": [
+    "quesma.com"
+   ],
    "origin": "daily",
    "added": "2026-11-28",
    "model": "qwen/qwen3.7-flash"
@@ -30742,7 +30790,8 @@
     "corbado.com",
     "polylane.com",
     "piszczek.pl",
-    "chatgpt.site"
+    "chatgpt.site",
+    "apnic.net"
    ],
    "origin": "daily",
    "added": "2026-12-01",
@@ -35820,7 +35869,8 @@
    "summary_zh": "Dan Shapiro发现LLM代理在搜索时倾向于寻找支持其预设答案的数据，存在“搜索走私”现象。",
    "summary_en": "Dan Shapiro finds LLM agents exhibit search smuggling by filtering data to support their guesses.",
    "linkers": [
-    "substack.com"
+    "substack.com",
+    "martinfowler.com"
    ],
    "origin": "daily",
    "added": "2026-12-10",
@@ -38390,7 +38440,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50913660",
-   "points": 204,
+   "points": 205,
    "comments": 106,
    "date": "2026-12-16",
    "submissions": 1,
@@ -40738,7 +40788,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50960488",
-   "points": 178,
+   "points": 179,
    "comments": 47,
    "date": "2026-12-19",
    "submissions": 1,
@@ -42372,7 +42422,7 @@
    "github_io": true,
    "cit": true,
    "hn_id": "51009572",
-   "points": 44,
+   "points": 45,
    "comments": 3,
    "date": "2026-12-22",
    "submissions": 1,
@@ -42908,7 +42958,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "51019239",
-   "points": 124,
+   "points": 126,
    "comments": 32,
    "date": "2026-12-23",
    "submissions": 1,
@@ -43048,7 +43098,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "51024401",
-   "points": 4,
+   "points": 9,
    "comments": 0,
    "date": "2026-12-23",
    "submissions": 1,
@@ -43216,8 +43266,8 @@
    "github_io": false,
    "cit": true,
    "hn_id": "51028661",
-   "points": 75,
-   "comments": 12,
+   "points": 112,
+   "comments": 20,
    "date": "2026-12-23",
    "submissions": 1,
    "source": "hn",
@@ -43419,6 +43469,34 @@
    "source": "fork",
    "summary_zh": "提出任意形状参数下Polya-Gamma分布的精确拒绝采样方法。",
    "summary_en": "Presents an exact rejection sampling method for Polya-Gamma distributions with arbitrary shape parameters.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-24",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "51034592",
+   "url": "https://brickerp.github.io/agent-progress-guard-study/",
+   "domain": "brickerp.github.io",
+   "title": "When should an agent stop polling?",
+   "category": "research_report",
+   "topic": "ai-ml",
+   "confidence": "high",
+   "political": "none",
+   "interactive": false,
+   "repo": true,
+   "arxiv": false,
+   "hf": false,
+   "github_io": true,
+   "cit": false,
+   "hn_id": "51034592",
+   "points": 1,
+   "comments": 0,
+   "date": "2026-12-24",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "研究评估代码代理停止轮询的最佳策略，发现固定超时优于精确重复检测。",
+   "summary_en": "Study evaluates agent polling strategies, finding fixed timeouts outperform exact-repeat detection.",
    "linkers": [],
    "origin": "daily",
    "added": "2026-12-24",
