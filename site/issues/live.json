@@ -54,8 +54,8 @@
    "discussion": 7,
    "rebuttal": 6
   },
-  "chains": 53,
-  "responses": 112,
+  "chains": 54,
+  "responses": 113,
   "median_orig_points": 202,
   "median_resp_points": 2,
   "resp_hi": [
@@ -3417,6 +3417,50 @@
      "source": "hn",
      "summary_zh": "Goodfire文章引用Transformer Circuits框架分析注意力机制。",
      "summary_en": "The source discusses the target framework to analyze attention mechanisms.",
+     "origin": "daily"
+    }
+   ]
+  },
+  {
+   "original": {
+    "id": "50902486",
+    "url": "https://www.anthropic.com/institute/scaling-agents",
+    "domain": "anthropic.com",
+    "title": "Evidence from scaling agents at Anthropic",
+    "category": "research_report",
+    "topic": "ai-ml",
+    "confidence": "high",
+    "political": "none",
+    "interactive": true,
+    "repo": false,
+    "arxiv": false,
+    "hf": false,
+    "github_io": false,
+    "cit": false,
+    "hn_id": "50902486",
+    "points": 39,
+    "comments": 9,
+    "date": "2026-12-15",
+    "submissions": 1,
+    "source": "hn",
+    "summary_zh": "Anthropic报告称扩大AI代理团队规模可显著加速研究任务完成并提升能力。",
+    "summary_en": "Anthropic reports that scaling up AI agent teams significantly accelerates research tasks and improves capabilities."
+   },
+   "responses": [
+    {
+     "id": "51045495",
+     "title": "The Risk of Discoveries Spreading",
+     "url": "https://urlahmed.com/2026/12/21/the-risk-of-discoveries-spreading/",
+     "domain": "urlahmed.com",
+     "date": "2026-12-25",
+     "days_after": 9.7,
+     "points": 1,
+     "hn_id": "51045495",
+     "relation": "discussion",
+     "confidence": "high",
+     "source": "hn",
+     "summary_zh": "作者分析Anthropic的代理扩展实验，探讨知识获取的不平等。",
+     "summary_en": "The source analyzes Anthropic's agent scaling experiments to discuss knowledge infrastructure asymmetry.",
      "origin": "daily"
     }
    ]
@@ -27527,7 +27571,8 @@
    "summary_zh": "研究综述递归自我改进证据并提供LLM集成预测。",
    "summary_en": "The study reviews evidence for recursive self-improvement and provides LLM ensemble forecasts.",
    "linkers": [
-    "dr-haoliu.github.io"
+    "dr-haoliu.github.io",
+    "conspicuouscognition.com"
    ],
    "origin": "daily",
    "added": "2026-11-25",
@@ -28190,7 +28235,8 @@
    "summary_en": "Stanford report finds AI adoption reduces hiring for young workers in exposed occupations without causing widespread displacement.",
    "linkers": [
     "anthropic.com",
-    "tangenteffect.com"
+    "tangenteffect.com",
+    "conspicuouscognition.com"
    ],
    "origin": "daily",
    "added": "2026-11-25",
@@ -38211,7 +38257,8 @@
     "danclark.org",
     "claude.dev",
     "gizmodo.com",
-    "pydantic.dev"
+    "pydantic.dev",
+    "urlahmed.com"
    ],
    "origin": "daily",
    "added": "2026-12-15",
@@ -40811,7 +40858,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "50959836",
-   "points": 87,
+   "points": 88,
    "comments": 18,
    "date": "2026-12-19",
    "submissions": 1,
@@ -43157,7 +43204,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "51024401",
-   "points": 28,
+   "points": 32,
    "comments": 3,
    "date": "2026-12-23",
    "submissions": 1,
