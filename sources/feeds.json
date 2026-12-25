@@ -2960,6 +2960,12 @@
    "repo": "DavidLBick/davidlbick.github.io"
   },
   {
+   "feed": "https://davidnanor.github.io/feed.xml",
+   "site": "davidnanor.github.io",
+   "template": "academicpages",
+   "repo": "davidnanor/davidnanor.github.io"
+  },
+  {
    "feed": "https://davidwilliam.github.io/feed.xml",
    "site": "davidwilliam.github.io",
    "template": "alfolio",
@@ -13308,6 +13314,12 @@
    "site": "tropaafsara.github.io",
    "template": "academicpages",
    "repo": "tropaafsara/tropaafsara.github.io"
+  },
+  {
+   "feed": "https://trustshiftai.github.io/feed.xml",
+   "site": "trustshiftai.github.io",
+   "template": "academicpages",
+   "repo": "TrustShiftAI/TrustShiftAI.github.io"
   },
   {
    "feed": "https://trustworthy-ml-resources.github.io/feed.xml",
