@@ -16,7 +16,7 @@
    "other": 26,
    "explainer": 41
   },
-  "research": 1023,
+  "research": 1024,
   "explainer": 258,
   "r_interactive": 56,
   "r_repo": 117,
@@ -78,7 +78,7 @@
    "hn": {
     "scope": 30882,
     "pool": 928,
-    "research": 1023,
+    "research": 1024,
     "explainer": 258,
     "on_hn": null
    },
@@ -117,7 +117,7 @@
     "math-theory": 78,
     "physics-earth": 37,
     "other": 17,
-    "robotics-graphics": 67,
+    "robotics-graphics": 68,
     "bio-health": 24,
     "scholarly-communication": 4,
     "humanities": 2,
@@ -152,11 +152,11 @@
    }
   },
   "topic_totals": {
-   "hn": 1281,
+   "hn": 1282,
    "fork": 143,
    "rs": 69
   },
-  "research_all": 1115,
+  "research_all": 1116,
   "explainer_all": 378,
   "backfill": {
    "pages": 20630,
@@ -44048,7 +44048,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "51049767",
-   "points": 4,
+   "points": 6,
    "comments": 0,
    "date": "2026-12-25",
    "submissions": 1,
@@ -44089,6 +44089,34 @@
    "model": "qwen/qwen3.7-flash",
    "doi": "10.59350/pb1hm-y1409",
    "blog": "kumulonimbus"
+  },
+  {
+   "id": "51053463",
+   "url": "https://www.alphaxiv.org/abs/2612.39768",
+   "domain": "alphaxiv.org",
+   "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+   "category": "research_report",
+   "topic": "robotics-graphics",
+   "confidence": "high",
+   "political": "none",
+   "interactive": false,
+   "repo": true,
+   "arxiv": true,
+   "hf": false,
+   "github_io": false,
+   "cit": true,
+   "hn_id": "51053463",
+   "points": 1,
+   "comments": 0,
+   "date": "2026-12-25",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "MimicNow利用世界模型课程学习，在单GPU上训练15分钟即可实现零失败的人形机器人运动跟踪。",
+   "summary_en": "MimicNow is a humanoid motion-tracking method that trains in 15 minutes and achieves zero failures across 129k simulated clips.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-25",
+   "model": "qwen/qwen3.7-flash"
   }
  ],
  "issue": {
