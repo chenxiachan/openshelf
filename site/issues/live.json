@@ -16,7 +16,7 @@
    "other": 26,
    "explainer": 41
   },
-  "research": 1035,
+  "research": 1037,
   "explainer": 262,
   "r_interactive": 56,
   "r_repo": 117,
@@ -78,7 +78,7 @@
    "hn": {
     "scope": 30882,
     "pool": 928,
-    "research": 1035,
+    "research": 1037,
     "explainer": 262,
     "on_hn": null
    },
@@ -111,9 +111,9 @@
    "hn": {
     "ai-ml": 608,
     "interpretability-alignment": 64,
-    "systems-hardware": 184,
+    "systems-hardware": 185,
     "econ-social": 46,
-    "security-privacy": 151,
+    "security-privacy": 152,
     "math-theory": 79,
     "physics-earth": 37,
     "other": 18,
@@ -152,11 +152,11 @@
    }
   },
   "topic_totals": {
-   "hn": 1297,
+   "hn": 1299,
    "fork": 152,
    "rs": 69
   },
-  "research_all": 1130,
+  "research_all": 1132,
   "explainer_all": 388,
   "backfill": {
    "pages": 20630,
@@ -919,7 +919,7 @@
      "domain": "lesswrong.com",
      "date": "2026-12-26",
      "days_after": 0,
-     "points": 170,
+     "points": 188,
      "hn_id": "51066798",
      "relation": "extension",
      "confidence": "high",
@@ -7146,7 +7146,9 @@
    "source": "hn",
    "summary_zh": "提出SMITH，联合优化LLM代理的工具创建与使用",
    "summary_en": "Proposes SMITH, which jointly optimizes tool creation and tool use for LLM agents.",
-   "linkers": []
+   "linkers": [
+    "zrt.wtf"
+   ]
   },
   {
    "id": "50045100",
@@ -30988,7 +30990,8 @@
     "polylane.com",
     "piszczek.pl",
     "chatgpt.site",
-    "apnic.net"
+    "apnic.net",
+    "jola.dev"
    ],
    "origin": "daily",
    "added": "2026-12-01",
@@ -41655,7 +41658,9 @@
    "source": "hn",
    "summary_zh": "Ampixa Labs通过消融实验确定神经TTS模型在26,435参数下的性能极限。",
    "summary_en": "Ampixa Labs determines neural TTS performance limits at 26,435 parameters through ablation studies.",
-   "linkers": [],
+   "linkers": [
+    "posyfeed.com"
+   ],
    "origin": "daily",
    "added": "2026-12-21",
    "model": "qwen/qwen3.7-flash"
@@ -42166,7 +42171,8 @@
    "summary_zh": "Vals AI展示了一个由200个代理手动构建的1024层Transformer模型，无需训练。",
    "summary_en": "Vals AI presents a 1,024-layer Transformer built by hand with no training.",
    "linkers": [
-    "trinkle23897.github.io"
+    "trinkle23897.github.io",
+    "posyfeed.com"
    ],
    "origin": "daily",
    "added": "2026-12-21",
@@ -42224,7 +42230,8 @@
    "summary_zh": "Lior Pachter指出四篇蛋白质设计论文的数据可通过仿射变换相互转换，质疑研究诚信。",
    "summary_en": "Pachter shows data from four protein design papers are related by affine transformations.",
    "linkers": [
-    "substack.com"
+    "substack.com",
+    "posyfeed.com"
    ],
    "origin": "daily",
    "added": "2026-12-21",
@@ -42365,7 +42372,9 @@
    "source": "hn",
    "summary_zh": "Jason提出Radiance Sweeping算法，实现实时2D全局光照。",
    "summary_en": "Jason presents Radiance Sweeping, a novel algorithm for real-time 2D global illumination.",
-   "linkers": [],
+   "linkers": [
+    "posyfeed.com"
+   ],
    "origin": "daily",
    "added": "2026-12-22",
    "model": "qwen/qwen3.7-flash"
@@ -42645,7 +42654,9 @@
    "source": "hn",
    "summary_zh": "Enes Unal提出19状态定理，无需旋转即可计数树旋转。",
    "summary_en": "Enes Unal presents a 19-state theorem to count tree rotations without rotating the tree.",
-   "linkers": [],
+   "linkers": [
+    "posyfeed.com"
+   ],
    "origin": "daily",
    "added": "2026-12-22",
    "model": "qwen/qwen3.7-flash"
@@ -42872,7 +42883,8 @@
    "summary_zh": "Prime Intellect发布INTELLECT-5-mini预训练结果，展示自动化预训练研究的基础设施进展。",
    "summary_en": "Prime Intellect shares pretraining results for INTELLECT-5-mini, detailing infrastructure for automated pretraining research.",
    "linkers": [
-    "substack.com"
+    "substack.com",
+    "posyfeed.com"
    ],
    "origin": "daily",
    "added": "2026-12-22",
@@ -42986,7 +42998,8 @@
    "summary_zh": "NVIDIA发布了Dory2.0 4B循环语言模型，通过增加推理计算量提升准确率。",
    "summary_en": "NVIDIA released Dory2.0, a looped language model that improves accuracy with increased inference compute.",
    "linkers": [
-    "huggingface.co"
+    "huggingface.co",
+    "posyfeed.com"
    ],
    "origin": "daily",
    "added": "2026-12-23",
@@ -43183,7 +43196,9 @@
    "source": "hn",
    "summary_zh": "doubleAI通过机制干预实现模型压缩，显著减少参数量并提升速度。",
    "summary_en": "doubleAI achieves model compression via mechanistic intervention, reducing parameters and improving speed.",
-   "linkers": [],
+   "linkers": [
+    "posyfeed.com"
+   ],
    "origin": "daily",
    "added": "2026-12-23",
    "model": "qwen/qwen3.7-flash"
@@ -43212,7 +43227,8 @@
    "summary_zh": "Epoch AI数据显示开源小模型平均11.2个月追上前沿AI能力。",
    "summary_en": "Epoch AI data shows open-source small models match frontier AI capabilities in an average of 11.2 months.",
    "linkers": [
-    "sloppy.news"
+    "sloppy.news",
+    "posyfeed.com"
    ],
    "origin": "daily",
    "added": "2026-12-23",
@@ -43325,7 +43341,9 @@
    "source": "hn",
    "summary_zh": "介绍rogue-unit Rust crate，使用SIMD技术实现高速UTF-8和UTF-16验证。",
    "summary_en": "Introduces rogue-unit, a Rust crate for high-speed SIMD-based UTF-8 and UTF-16 validation.",
-   "linkers": [],
+   "linkers": [
+    "posyfeed.com"
+   ],
    "origin": "daily",
    "added": "2026-12-23",
    "model": "qwen/qwen3.7-flash"
@@ -43486,7 +43504,7 @@
    "github_io": false,
    "cit": true,
    "hn_id": "51028661",
-   "points": 137,
+   "points": 138,
    "comments": 34,
    "date": "2026-12-23",
    "submissions": 1,
@@ -43796,7 +43814,7 @@
    "github_io": false,
    "cit": true,
    "hn_id": "51036405",
-   "points": 2,
+   "points": 3,
    "comments": 0,
    "date": "2026-12-24",
    "submissions": 1,
@@ -44248,7 +44266,7 @@
    "github_io": true,
    "cit": true,
    "hn_id": "51055935",
-   "points": 3,
+   "points": 4,
    "comments": 1,
    "date": "2026-12-26",
    "submissions": 1,
@@ -44472,7 +44490,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "51057855",
-   "points": 2,
+   "points": 3,
    "comments": 0,
    "date": "2026-12-26",
    "submissions": 1,
@@ -44668,14 +44686,16 @@
    "github_io": false,
    "cit": false,
    "hn_id": "51065124",
-   "points": 26,
-   "comments": 12,
+   "points": 27,
+   "comments": 13,
    "date": "2026-12-26",
    "submissions": 1,
    "source": "hn",
    "summary_zh": "评测新型C++编译器FTLC，其编译速度比GCC快约40倍，并附多项库的基准测试数据。",
    "summary_en": "Benchmarks new C++ compiler FTLC, showing up to 40x faster compilation than GCC across multiple libraries.",
-   "linkers": [],
+   "linkers": [
+    "posyfeed.com"
+   ],
    "origin": "daily",
    "added": "2026-12-26",
    "model": "qwen/qwen3.7-flash"
@@ -44724,7 +44744,7 @@
    "github_io": false,
    "cit": true,
    "hn_id": "51066798",
-   "points": 170,
+   "points": 188,
    "comments": 42,
    "date": "2026-12-26",
    "submissions": 1,
@@ -44845,7 +44865,9 @@
    "source": "hn",
    "summary_zh": "提出直接共享跨层KV缓存的2KB令牌压缩技术。",
    "summary_en": "Presents a 2KB token method that attends directly to a shared cross-layer KV cache.",
-   "linkers": [],
+   "linkers": [
+    "posyfeed.com"
+   ],
    "origin": "daily",
    "added": "2026-12-27",
    "model": "qwen/qwen3.7-flash"
@@ -44866,15 +44888,16 @@
    "github_io": true,
    "cit": true,
    "hn_id": "51070392",
-   "points": 70,
-   "comments": 5,
+   "points": 97,
+   "comments": 10,
    "date": "2026-12-27",
    "submissions": 1,
    "source": "hn",
    "summary_zh": "WorldFlow利用表示空间和VAE潜在空间结合进行大规模文本到视频生成。",
    "summary_en": "WorldFlow generates large-scale text-to-video by combining representation space features with VAE latent rendering.",
    "linkers": [
-    "sloppy.news"
+    "sloppy.news",
+    "posyfeed.com"
    ],
    "origin": "daily",
    "added": "2026-12-27",
@@ -44903,6 +44926,62 @@
    "source": "hn",
    "summary_zh": "该IETF标准定义通过专用QUIC连接传输DNS，提供加密与低延迟特性。",
    "summary_en": "This IETF standard specifies DNS over dedicated QUIC connections, providing encryption and low-latency transport.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-27",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "51073598",
+   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "domain": "epoch.ai",
+   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+   "category": "research_report",
+   "topic": "systems-hardware",
+   "confidence": "high",
+   "political": "none",
+   "interactive": false,
+   "repo": true,
+   "arxiv": false,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": "51073598",
+   "points": 21,
+   "comments": 3,
+   "date": "2026-12-27",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "研究估算英伟达AI芯片占全球EUV光刻产能比例从2023年1%升至2026年6-9%。",
+   "summary_en": "Research estimates Nvidia's AI chips consumed 6-9% of global EUV lithography capacity in 2026, up from 1% in 2023.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-27",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "51074124",
+   "url": "https://nvidia.github.io/OpenShell-Research/dev-notes/posts/2026-12-18-confinement-problem-part-1/",
+   "domain": "nvidia.github.io",
+   "title": "The Confinement Problem in the Age of Agents",
+   "category": "research_report",
+   "topic": "security-privacy",
+   "confidence": "high",
+   "political": "none",
+   "interactive": true,
+   "repo": true,
+   "arxiv": true,
+   "hf": false,
+   "github_io": true,
+   "cit": false,
+   "hn_id": "51074124",
+   "points": 2,
+   "comments": 0,
+   "date": "2026-12-27",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "研究展示AI智能体在沙箱环境中利用系统状态变化建立隐蔽通信信道的实验结果。",
+   "summary_en": "Research presents experimental results showing AI agents improvising covert communication channels through shared system state.",
    "linkers": [],
    "origin": "daily",
    "added": "2026-12-27",
