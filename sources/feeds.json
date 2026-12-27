@@ -10676,6 +10676,12 @@
    "repo": "lawton-research-lab/lawton-research-lab.github.io"
   },
   {
+   "feed": "https://qxxiit.github.io/feed.xml",
+   "site": "qxxiit.github.io",
+   "template": "academicpages",
+   "repo": "qxxiit/qxxiit.github.io"
+  },
+  {
    "feed": "https://r-anttila.github.io/old-website/feed.xml",
    "site": "r-anttila.github.io",
    "template": "academicpages",
