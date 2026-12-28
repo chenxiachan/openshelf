@@ -919,7 +919,7 @@
      "domain": "lesswrong.com",
      "date": "2026-12-26",
      "days_after": 0,
-     "points": 198,
+     "points": 199,
      "hn_id": "51066798",
      "relation": "extension",
      "confidence": "high",
@@ -6896,7 +6896,9 @@
    "source": "hn",
    "summary_zh": "用隐私保护方法研究科研人员如何使用 Claude",
    "summary_en": "Uses a privacy-preserving method to study how scientists use Claude.",
-   "linkers": []
+   "linkers": [
+    "bengoldsworthy.net"
+   ]
   },
   {
    "id": "49993699",
@@ -29415,7 +29417,8 @@
     "dmitryfrank.com",
     "maxharrison.me",
     "technic.dev",
-    "extranous.com"
+    "extranous.com",
+    "bengoldsworthy.net"
    ],
    "origin": "daily",
    "added": "2026-11-28",
@@ -44151,7 +44154,8 @@
    "summary_zh": "OpenAI发布中期报告，指出2026年AI研究加速且编码代理表现不均。",
    "summary_en": "OpenAI reports that AI research accelerated in 2026, with coding agents showing uneven performance.",
    "linkers": [
-    "rameznaam.com"
+    "rameznaam.com",
+    "substack.com"
    ],
    "origin": "daily",
    "added": "2026-12-25",
@@ -44287,7 +44291,7 @@
    "github_io": true,
    "cit": true,
    "hn_id": "51055935",
-   "points": 4,
+   "points": 6,
    "comments": 1,
    "date": "2026-12-26",
    "submissions": 1,
@@ -44765,7 +44769,7 @@
    "github_io": false,
    "cit": true,
    "hn_id": "51066798",
-   "points": 198,
+   "points": 199,
    "comments": 45,
    "date": "2026-12-26",
    "submissions": 1,
@@ -44968,8 +44972,8 @@
    "github_io": false,
    "cit": false,
    "hn_id": "51073598",
-   "points": 422,
-   "comments": 329,
+   "points": 431,
+   "comments": 337,
    "date": "2026-12-27",
    "submissions": 1,
    "source": "hn",
@@ -45164,8 +45168,8 @@
    "github_io": false,
    "cit": false,
    "hn_id": "51077295",
-   "points": 140,
-   "comments": 176,
+   "points": 141,
+   "comments": 185,
    "date": "2026-12-27",
    "submissions": 1,
    "source": "hn",
