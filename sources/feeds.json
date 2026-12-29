@@ -13982,6 +13982,12 @@
    "repo": "wrborrelli/wrborrelli.github.io"
   },
   {
+   "feed": "https://wruffena.github.io/feed.xml",
+   "site": "wruffena.github.io",
+   "template": "academicpages",
+   "repo": "wruffena/wruffena.github.io"
+  },
+  {
    "feed": "https://wujuihsuan2016.github.io/feed.xml",
    "site": "wujuihsuan2016.github.io",
    "template": "alfolio",
