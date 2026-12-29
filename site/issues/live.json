@@ -16,7 +16,7 @@
    "other": 26,
    "explainer": 41
   },
-  "research": 1058,
+  "research": 1059,
   "explainer": 270,
   "r_interactive": 56,
   "r_repo": 117,
@@ -54,8 +54,8 @@
    "discussion": 7,
    "rebuttal": 6
   },
-  "chains": 57,
-  "responses": 120,
+  "chains": 58,
+  "responses": 121,
   "median_orig_points": 202,
   "median_resp_points": 2,
   "resp_hi": [
@@ -78,7 +78,7 @@
    "hn": {
     "scope": 30882,
     "pool": 928,
-    "research": 1058,
+    "research": 1059,
     "explainer": 270,
     "on_hn": null
    },
@@ -114,7 +114,7 @@
     "systems-hardware": 188,
     "econ-social": 46,
     "security-privacy": 156,
-    "math-theory": 83,
+    "math-theory": 84,
     "physics-earth": 40,
     "other": 18,
     "robotics-graphics": 69,
@@ -152,11 +152,11 @@
    }
   },
   "topic_totals": {
-   "hn": 1328,
+   "hn": 1329,
    "fork": 158,
    "rs": 69
   },
-  "research_all": 1155,
+  "research_all": 1156,
   "explainer_all": 400,
   "backfill": {
    "pages": 20630,
@@ -3371,7 +3371,7 @@
      "domain": "lesswrong.com",
      "date": "2026-12-23",
      "days_after": 5.0,
-     "points": 3,
+     "points": 4,
      "hn_id": "51028355",
      "relation": "discussion",
      "confidence": "high",
@@ -3657,6 +3657,50 @@
      "source": "hn",
      "summary_zh": "文章详细讨论了Paradigm的接力式Agent测试与结果。",
      "summary_en": "The source discusses Paradigm's relay-based agent testing methodology and results.",
+     "origin": "daily"
+    }
+   ]
+  },
+  {
+   "original": {
+    "id": "51109646",
+    "url": "https://math.mit.edu/~drew/gln/",
+    "domain": "math.mit.edu",
+    "title": "Verification files for Lean proofs of Langlands reciprocity for GLn and related results",
+    "category": "research_report",
+    "topic": "math-theory",
+    "confidence": "high",
+    "political": "none",
+    "interactive": false,
+    "repo": true,
+    "arxiv": false,
+    "hf": false,
+    "github_io": false,
+    "cit": true,
+    "hn_id": "51109646",
+    "points": 3,
+    "comments": 0,
+    "date": "2026-12-29",
+    "submissions": 1,
+    "source": "hn",
+    "summary_zh": "发布Langlands reciprocity for GLn的Lean证明验证文件与独立检查结果。",
+    "summary_en": "Provides verification files and independent check results for Lean proofs of Langlands reciprocity for GLn."
+   },
+   "responses": [
+    {
+     "id": "51108369",
+     "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+     "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+     "domain": "the-decoder.com",
+     "date": "2026-12-29",
+     "days_after": 0,
+     "points": 2,
+     "hn_id": "51108369",
+     "relation": "discussion",
+     "confidence": "high",
+     "source": "hn",
+     "summary_zh": "文章分析了AI辅助证明朗兰兹纲领的部分内容及其Lean验证文件。",
+     "summary_en": "The source analyzes an AI-assisted proof of the Langlands program and its independent verification using Lean.",
      "origin": "daily"
     }
    ]
@@ -5349,7 +5393,8 @@
    "summary_zh": "提出声明式拖拽交互，UIST 2026 最佳论文项目页",
    "summary_en": "Proposes declarative dragging interaction; project page of a UIST 2026 best paper.",
    "linkers": [
-    "inkandswitch.com"
+    "inkandswitch.com",
+    "redblobgames.com"
    ]
   },
   {
@@ -8594,7 +8639,9 @@
    "source": "hn",
    "summary_zh": "介绍TPU上LLM扩展的系统视角教程",
    "summary_en": "A systems-perspective tutorial on scaling LLMs on TPUs.",
-   "linkers": []
+   "linkers": [
+    "kevlopez.com"
+   ]
   },
   {
    "id": "50332213",
@@ -13325,7 +13372,9 @@
    "summary_zh": "介绍简化矩阵梯度推导的技巧",
    "summary_en": "Teaches a simple trick for deriving matrix gradients without index notation.",
    "origin": "backfill",
-   "linkers": []
+   "linkers": [
+    "kevlopez.com"
+   ]
   },
   {
    "id": "50131429",
@@ -41652,7 +41701,9 @@
    "source": "hn",
    "summary_zh": "发现ICLR 2027投稿中大量由LLM生成的随机数字图表异常。",
    "summary_en": "Investigation reveals LLM-generated random number irregularities in ICLR 2027 submissions.",
-   "linkers": [],
+   "linkers": [
+    "thedigger.co"
+   ],
    "origin": "daily",
    "added": "2026-12-20",
    "model": "qwen/qwen3.7-flash"
@@ -44287,7 +44338,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "51049767",
-   "points": 174,
+   "points": 175,
    "comments": 77,
    "date": "2026-12-25",
    "submissions": 1,
@@ -44709,7 +44760,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "51061178",
-   "points": 27,
+   "points": 28,
    "comments": 0,
    "date": "2026-12-26",
    "submissions": 1,
@@ -45841,7 +45892,7 @@
    "cit": true,
    "hn_id": "51100967",
    "points": 3,
-   "comments": 1,
+   "comments": 2,
    "date": "2026-12-29",
    "submissions": 1,
    "source": "hn",
@@ -46008,8 +46059,8 @@
    "github_io": true,
    "cit": false,
    "hn_id": "51104917",
-   "points": 2,
-   "comments": 0,
+   "points": 11,
+   "comments": 1,
    "date": "2026-12-29",
    "submissions": 1,
    "source": "hn",
@@ -46072,6 +46123,36 @@
    "summary_zh": "作者实验发现更好的权重重建误差反而导致语言模型性能下降。",
    "summary_en": "Experiments show that better weight reconstruction error can actually degrade language model performance.",
    "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-29",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "51109646",
+   "url": "https://math.mit.edu/~drew/gln/",
+   "domain": "math.mit.edu",
+   "title": "Verification files for Lean proofs of Langlands reciprocity for GLn and related results",
+   "category": "research_report",
+   "topic": "math-theory",
+   "confidence": "high",
+   "political": "none",
+   "interactive": false,
+   "repo": true,
+   "arxiv": false,
+   "hf": false,
+   "github_io": false,
+   "cit": true,
+   "hn_id": "51109646",
+   "points": 3,
+   "comments": 0,
+   "date": "2026-12-29",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "发布Langlands reciprocity for GLn的Lean证明验证文件与独立检查结果。",
+   "summary_en": "Provides verification files and independent check results for Lean proofs of Langlands reciprocity for GLn.",
+   "linkers": [
+    "the-decoder.com"
+   ],
    "origin": "daily",
    "added": "2026-12-29",
    "model": "qwen/qwen3.7-flash"
