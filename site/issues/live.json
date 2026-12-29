@@ -16,7 +16,7 @@
    "other": 26,
    "explainer": 41
   },
-  "research": 1048,
+  "research": 1049,
   "explainer": 267,
   "r_interactive": 56,
   "r_repo": 117,
@@ -78,7 +78,7 @@
    "hn": {
     "scope": 30882,
     "pool": 928,
-    "research": 1048,
+    "research": 1049,
     "explainer": 267,
     "on_hn": null
    },
@@ -109,7 +109,7 @@
   },
   "topic_matrix": {
    "hn": {
-    "ai-ml": 616,
+    "ai-ml": 617,
     "interpretability-alignment": 64,
     "systems-hardware": 187,
     "econ-social": 46,
@@ -152,11 +152,11 @@
    }
   },
   "topic_totals": {
-   "hn": 1315,
+   "hn": 1316,
    "fork": 158,
    "rs": 69
   },
-  "research_all": 1145,
+  "research_all": 1146,
   "explainer_all": 397,
   "backfill": {
    "pages": 20630,
@@ -44790,7 +44790,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "51065124",
-   "points": 31,
+   "points": 32,
    "comments": 13,
    "date": "2026-12-26",
    "submissions": 1,
@@ -45052,7 +45052,7 @@
    "cit": false,
    "hn_id": "51073598",
    "points": 433,
-   "comments": 340,
+   "comments": 341,
    "date": "2026-12-27",
    "submissions": 1,
    "source": "hn",
@@ -45704,6 +45704,34 @@
    "source": "fork",
    "summary_zh": "利用云纹干涉模拟解释刚体转动与剪切变形的位移场计算。",
    "summary_en": "Uses moiré interferometry simulations to explain displacement field calculations for rigid body rotation and shear deformation.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-29",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "51096819",
+   "url": "https://blog.osm-ai.net/posts/2026-12-27-small-neural-networks-cpp-vs-pytorch-and-gpu.html",
+   "domain": "blog.osm-ai.net",
+   "title": "Small neural networks: plain C++ on the CPU compared with PyTorch and the GPU",
+   "category": "research_report",
+   "topic": "ai-ml",
+   "confidence": "high",
+   "political": "none",
+   "interactive": true,
+   "repo": true,
+   "arxiv": true,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": "51096819",
+   "points": 2,
+   "comments": 0,
+   "date": "2026-12-29",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "比较了CPU上纯C++与PyTorch在小型神经网络训练中的速度。",
+   "summary_en": "Benchmarks show plain C++ on CPU outperforms PyTorch on CPU or GPU for small neural networks.",
    "linkers": [],
    "origin": "daily",
    "added": "2026-12-29",
