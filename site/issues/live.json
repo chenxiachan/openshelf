@@ -16,8 +16,8 @@
    "other": 26,
    "explainer": 41
   },
-  "research": 1067,
-  "explainer": 275,
+  "research": 1069,
+  "explainer": 277,
   "r_interactive": 56,
   "r_repo": 117,
   "r_arxiv": 145,
@@ -55,7 +55,7 @@
    "rebuttal": 6
   },
   "chains": 61,
-  "responses": 124,
+  "responses": 125,
   "median_orig_points": 202,
   "median_resp_points": 2,
   "resp_hi": [
@@ -78,8 +78,8 @@
    "hn": {
     "scope": 30882,
     "pool": 928,
-    "research": 1067,
-    "explainer": 275,
+    "research": 1069,
+    "explainer": 277,
     "on_hn": null
    },
    "fork": {
@@ -113,11 +113,11 @@
     "interpretability-alignment": 67,
     "systems-hardware": 189,
     "econ-social": 46,
-    "security-privacy": 158,
-    "math-theory": 86,
-    "physics-earth": 40,
+    "security-privacy": 159,
+    "math-theory": 87,
+    "physics-earth": 41,
     "other": 18,
-    "robotics-graphics": 70,
+    "robotics-graphics": 71,
     "bio-health": 26,
     "scholarly-communication": 4,
     "humanities": 2,
@@ -152,12 +152,12 @@
    }
   },
   "topic_totals": {
-   "hn": 1342,
+   "hn": 1346,
    "fork": 162,
    "rs": 69
   },
-  "research_all": 1165,
-  "explainer_all": 408,
+  "research_all": 1167,
+  "explainer_all": 410,
   "backfill": {
    "pages": 20630,
    "errors": 2217,
@@ -774,6 +774,22 @@
      "source": "hn",
      "summary_zh": "源文提出Weight Space Programming需要工具使用，并提供了比原博客更完善的工具包和基准测试结果。",
      "summary_en": "The source extends the original blog post by providing a toolkit and benchmark results for weight-space programming.",
+     "origin": "daily"
+    },
+    {
+     "id": "51122098",
+     "title": "Text-to-Probabilistic-Model: Weight-Space Programming for Probabilistic Models",
+     "url": "https://text-to-probabilistic-model.pages.dev/",
+     "domain": "text-to-probabilistic-model.pages.dev",
+     "date": "2026-12-30",
+     "days_after": 0,
+     "points": 2,
+     "hn_id": "51122098",
+     "relation": "extension",
+     "confidence": "high",
+     "source": "hn",
+     "summary_zh": "该研究将权重空间编程扩展至概率模型并开展实验。",
+     "summary_en": "This paper extends weight-space programming to probabilistic models with new experiments.",
      "origin": "daily"
     }
    ]
@@ -3904,7 +3920,8 @@
     "idlemachines.co.uk",
     "weightspacetools.dev",
     "plicara.ai",
-    "kylekukshtel.com"
+    "kylekukshtel.com",
+    "pages.dev"
    ]
   },
   {
@@ -6410,7 +6427,9 @@
    "source": "hn",
    "summary_zh": "提出DeLM，用共享上下文与任务队列组织多代理",
    "summary_en": "Proposes DeLM, which organizes multiple agents with shared context and a task queue.",
-   "linkers": []
+   "linkers": [
+    "raohacker.com"
+   ]
   },
   {
    "id": "50010369",
@@ -16172,7 +16191,9 @@
    "summary_zh": "DeepMind分析AGI经济学中协调与能力的关系",
    "summary_en": "A DeepMind institute analysis of AGI economics, covering jagged agents and mosaic organizations.",
    "origin": "backfill",
-   "linkers": []
+   "linkers": [
+    "raohacker.com"
+   ]
   },
   {
    "id": "50299568",
@@ -20836,7 +20857,8 @@
    "summary_zh": "研究多用户多智能体协作性能下降问题并发布MAMUBench基准测试。",
    "summary_en": "Investigates performance degradation in multi-user multi-agent teams and releases the MAMUBench benchmark.",
    "linkers": [
-    "trailhq.com"
+    "trailhq.com",
+    "raohacker.com"
    ],
    "origin": "daily",
    "added": "2026-11-12",
@@ -35446,7 +35468,8 @@
    "summary_en": "OpenAI reports observing update-aware reasoning behavior in an internal model during reinforcement learning.",
    "linkers": [
     "ericsteinberger.org",
-    "lesswrong.com"
+    "lesswrong.com",
+    "raohacker.com"
    ],
    "origin": "daily",
    "added": "2026-12-08",
@@ -36043,7 +36066,8 @@
    "summary_en": "Anthropic studies collective failures in multi-agent systems and proposes governance solutions.",
    "linkers": [
     "pentad.ai",
-    "jeremycai.com"
+    "jeremycai.com",
+    "raohacker.com"
    ],
    "origin": "daily",
    "added": "2026-12-09",
@@ -38666,7 +38690,8 @@
     "pydantic.dev",
     "urlahmed.com",
     "paradigm.xyz",
-    "jeremycai.com"
+    "jeremycai.com",
+    "raohacker.com"
    ],
    "origin": "daily",
    "added": "2026-12-15",
@@ -41076,7 +41101,8 @@
    "summary_en": "OpenAI reports on Codex agent decision frequency and human oversight effectiveness.",
    "linkers": [
     "lesswrong.com",
-    "astralcodexten.com"
+    "astralcodexten.com",
+    "raohacker.com"
    ],
    "origin": "daily",
    "added": "2026-12-18",
@@ -45254,7 +45280,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "51073598",
-   "points": 437,
+   "points": 438,
    "comments": 345,
    "date": "2026-12-27",
    "submissions": 1,
@@ -46124,7 +46150,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "51102844",
-   "points": 4,
+   "points": 5,
    "comments": 0,
    "date": "2026-12-29",
    "submissions": 1,
@@ -46302,7 +46328,8 @@
    "linkers": [
     "the-decoder.com",
     "alphaxiv.org",
-    "macchinazero.com"
+    "macchinazero.com",
+    "massr.net"
    ],
    "origin": "daily",
    "added": "2026-12-29",
@@ -46381,7 +46408,7 @@
    "cit": false,
    "hn_id": "51110478",
    "points": 3,
-   "comments": 2,
+   "comments": 3,
    "date": "2026-12-29",
    "submissions": 1,
    "source": "hn",
@@ -46772,13 +46799,125 @@
    "github_io": false,
    "cit": false,
    "hn_id": "51120884",
-   "points": 17,
-   "comments": 0,
+   "points": 469,
+   "comments": 93,
    "date": "2026-12-30",
    "submissions": 1,
    "source": "hn",
    "summary_zh": "文章通过二元语言模型示例直观图解大语言模型预测下一个词的工作原理。",
    "summary_en": "An intuitive guide explains how large language models predict the next token using probability tables and bigram examples.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-30",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "51121231",
+   "url": "https://www.sciencefocus.com/space/ingenious-experiment-might-reveal-what-science-missing-gravity",
+   "domain": "sciencefocus.com",
+   "title": "‘Hugely exciting’: A radical new experiment could finally reveal gravity’s deepest secret",
+   "category": "explainer",
+   "topic": "physics-earth",
+   "confidence": "high",
+   "political": "none",
+   "interactive": false,
+   "repo": false,
+   "arxiv": true,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": "51121231",
+   "points": 3,
+   "comments": 0,
+   "date": "2026-12-30",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "一项新实验可能揭示引力在量子尺度上的行为，为量子引力理论提供线索。",
+   "summary_en": "A new experiment may reveal how gravity behaves at the quantum scale, offering clues for quantum gravity theory.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-30",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "51121638",
+   "url": "https://promptguardlocal.waisway.com/arxiv-hidden-prompt-benchmark",
+   "domain": "promptguardlocal.waisway.com",
+   "title": "18 Months After the arXiv Hidden-Prompt Incident: 2025–2026 Benchmark",
+   "category": "research_report",
+   "topic": "security-privacy",
+   "confidence": "high",
+   "political": "none",
+   "interactive": false,
+   "repo": true,
+   "arxiv": true,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": "51121638",
+   "points": 1,
+   "comments": 0,
+   "date": "2026-12-30",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "审计发现13篇含隐藏提示词的arXiv论文中11篇已清理，公开预印本残留率低于0.15%。",
+   "summary_en": "An audit finds 11 of 13 arXiv papers with hidden prompts were cleaned, with live prevalence below 0.15%.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-30",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "51121701",
+   "url": "https://sheepseb.github.io/SwarmStream/",
+   "domain": "sheepseb.github.io",
+   "title": "SwarmStream",
+   "category": "research_report",
+   "topic": "robotics-graphics",
+   "confidence": "high",
+   "political": "none",
+   "interactive": false,
+   "repo": true,
+   "arxiv": true,
+   "hf": false,
+   "github_io": true,
+   "cit": false,
+   "hn_id": "51121701",
+   "points": 3,
+   "comments": 0,
+   "date": "2026-12-30",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "提出iStream-AC和cStream-AC两种流式强化学习算法，用于多无人机编队跟踪与任务适应。",
+   "summary_en": "Two streaming RL algorithms, iStream-AC and cStream-AC, enable fast multi-UAV formation tracking and adaptation.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-30",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "51123345",
+   "url": "https://johncarlosbaez.wordpress.com/2026/12/30/post-millennium-problem-6/",
+   "domain": "johncarlosbaez.wordpress.com",
+   "title": "Post-Millennium Problem 6",
+   "category": "explainer",
+   "topic": "math-theory",
+   "confidence": "high",
+   "political": "none",
+   "interactive": true,
+   "repo": true,
+   "arxiv": true,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": "51123345",
+   "points": 2,
+   "comments": 0,
+   "date": "2026-12-30",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "约翰·卡洛斯·贝兹提出庞加莱猜想的后继问题，作为千禧年七大数学问题的候选之一。",
+   "summary_en": "John Carlos Baez proposes a successor to the Poincaré conjecture as a candidate post-millennium math problem.",
    "linkers": [],
    "origin": "daily",
    "added": "2026-12-30",
