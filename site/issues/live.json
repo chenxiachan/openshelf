@@ -16,7 +16,7 @@
    "other": 26,
    "explainer": 41
   },
-  "research": 1064,
+  "research": 1065,
   "explainer": 274,
   "r_interactive": 56,
   "r_repo": 117,
@@ -78,7 +78,7 @@
    "hn": {
     "scope": 30882,
     "pool": 928,
-    "research": 1064,
+    "research": 1065,
     "explainer": 274,
     "on_hn": null
    },
@@ -110,7 +110,7 @@
   "topic_matrix": {
    "hn": {
     "ai-ml": 622,
-    "interpretability-alignment": 66,
+    "interpretability-alignment": 67,
     "systems-hardware": 189,
     "econ-social": 46,
     "security-privacy": 158,
@@ -152,11 +152,11 @@
    }
   },
   "topic_totals": {
-   "hn": 1338,
+   "hn": 1339,
    "fork": 162,
    "rs": 69
   },
-  "research_all": 1162,
+  "research_all": 1163,
   "explainer_all": 407,
   "backfill": {
    "pages": 20630,
@@ -3903,7 +3903,8 @@
     "ngrok.com",
     "idlemachines.co.uk",
     "weightspacetools.dev",
-    "plicara.ai"
+    "plicara.ai",
+    "kylekukshtel.com"
    ]
   },
   {
@@ -26930,7 +26931,8 @@
    "summary_zh": "LLM直接编写循环Transformer权重以解决长程推理迷宫问题。",
    "summary_en": "LLMs write transformer weights directly to solve long-horizon maze reasoning without training.",
    "linkers": [
-    "dtsbourg.me"
+    "dtsbourg.me",
+    "kylekukshtel.com"
    ],
    "origin": "daily",
    "added": "2026-11-23",
@@ -30449,7 +30451,8 @@
    "summary_en": "Researchers propose using LLMs to write neural network weights directly as code, bypassing gradient descent.",
    "linkers": [
     "myhn.dev",
-    "maxharrison.me"
+    "maxharrison.me",
+    "kylekukshtel.com"
    ],
    "origin": "daily",
    "added": "2026-11-30",
@@ -35267,7 +35270,9 @@
    "source": "hn",
    "summary_zh": "Weight Space Labs发布Theta，首个基于神经网络权重的基础模型。",
    "summary_en": "Weight Space Labs introduces Theta, the first foundation model trained directly on neural network weights.",
-   "linkers": [],
+   "linkers": [
+    "kylekukshtel.com"
+   ],
    "origin": "daily",
    "added": "2026-12-08",
    "model": "qwen/qwen3.7-flash"
@@ -45446,7 +45451,7 @@
    "cit": false,
    "hn_id": "51077295",
    "points": 143,
-   "comments": 195,
+   "comments": 196,
    "date": "2026-12-27",
    "submissions": 1,
    "source": "hn",
@@ -46119,7 +46124,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "51102844",
-   "points": 2,
+   "points": 4,
    "comments": 0,
    "date": "2026-12-29",
    "submissions": 1,
@@ -46147,7 +46152,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "51104829",
-   "points": 1,
+   "points": 2,
    "comments": 0,
    "date": "2026-12-29",
    "submissions": 1,
@@ -46662,6 +46667,34 @@
    "source": "hn",
    "summary_zh": "博文通过餐厅预订示例解释大语言模型强化学习的核心概念与单条轨迹流程。",
    "summary_en": "This blog post explains core reinforcement learning concepts for LLMs using a single trajectory example.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-30",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "51118225",
+   "url": "https://www.alphaxiv.org/abs/2612.double-dissociation",
+   "domain": "alphaxiv.org",
+   "title": "Double Dissociation in Weight Space: Separating Memory and Math Inside Frozen LLMs",
+   "category": "research_report",
+   "topic": "interpretability-alignment",
+   "confidence": "high",
+   "political": "none",
+   "interactive": true,
+   "repo": true,
+   "arxiv": false,
+   "hf": true,
+   "github_io": false,
+   "cit": false,
+   "hn_id": "51118225",
+   "points": 1,
+   "comments": 0,
+   "date": "2026-12-30",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "研究通过消融实验发现大语言模型中负责事实记忆与数学推理的神经回路相互独立。",
+   "summary_en": "Ablation studies on frozen LLMs reveal separate neural circuits for factual recall and mathematical reasoning.",
    "linkers": [],
    "origin": "daily",
    "added": "2026-12-30",
