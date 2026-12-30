@@ -6440,6 +6440,12 @@
    "repo": "jokoeliyanto/jokoeliyanto.github.io"
   },
   {
+   "feed": "https://jonahoschwartz.com/feed.xml",
+   "site": "jonahoschwartz.com",
+   "template": "alfolio",
+   "repo": "Jonahoschwartz/jonahoschwartz.github.io"
+  },
+  {
    "feed": "https://jonaspvean.github.io/feed.xml",
    "site": "jonaspvean.github.io",
    "template": "alfolio",
