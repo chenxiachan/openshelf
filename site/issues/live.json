@@ -16,7 +16,7 @@
    "other": 26,
    "explainer": 41
   },
-  "research": 1072,
+  "research": 1074,
   "explainer": 277,
   "r_interactive": 56,
   "r_repo": 117,
@@ -54,8 +54,8 @@
    "discussion": 7,
    "rebuttal": 6
   },
-  "chains": 61,
-  "responses": 125,
+  "chains": 62,
+  "responses": 128,
   "median_orig_points": 202,
   "median_resp_points": 2,
   "resp_hi": [
@@ -78,7 +78,7 @@
    "hn": {
     "scope": 30882,
     "pool": 928,
-    "research": 1072,
+    "research": 1074,
     "explainer": 277,
     "on_hn": null
    },
@@ -109,9 +109,9 @@
   },
   "topic_matrix": {
    "hn": {
-    "ai-ml": 626,
+    "ai-ml": 627,
     "interpretability-alignment": 67,
-    "systems-hardware": 189,
+    "systems-hardware": 190,
     "econ-social": 46,
     "security-privacy": 160,
     "math-theory": 87,
@@ -152,11 +152,11 @@
    }
   },
   "topic_totals": {
-   "hn": 1349,
+   "hn": 1351,
    "fork": 168,
    "rs": 69
   },
-  "research_all": 1172,
+  "research_all": 1174,
   "explainer_all": 414,
   "backfill": {
    "pages": 20630,
@@ -790,6 +790,22 @@
      "source": "hn",
      "summary_zh": "该研究将权重空间编程扩展至概率模型并开展实验。",
      "summary_en": "This paper extends weight-space programming to probabilistic models with new experiments.",
+     "origin": "daily"
+    },
+    {
+     "id": "51133348",
+     "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+     "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+     "domain": "magazine.sebastianraschka.com",
+     "date": "2026-12-31",
+     "days_after": 0,
+     "points": 2,
+     "hn_id": "51133348",
+     "relation": "discussion",
+     "confidence": "high",
+     "source": "hn",
+     "summary_zh": "本文详细分析了目标论文中关于大语言模型直接编辑权重的实验结果。",
+     "summary_en": "This article details and analyzes the target paper's experiment on LLMs directly editing model weights.",
      "origin": "daily"
     }
    ]
@@ -2193,6 +2209,22 @@
      "source": "hn",
      "summary_zh": "文章介绍TLX.ops如何基于TLX内核构建高性能GPU算子库。",
      "summary_en": "The source extends on TLX by introducing TLX.ops for high-performance GPU kernels.",
+     "origin": "daily"
+    },
+    {
+     "id": "51133767",
+     "title": "Faster Muse Spark Open decoding on AMD MI350X with TLX kernels",
+     "url": "https://pytorch.org/blog/faster-muse-spark-open-decoding-on-amd-mi350x-with-tlx-kernels/",
+     "domain": "pytorch.org",
+     "date": "2026-12-31",
+     "days_after": 0,
+     "points": 2,
+     "hn_id": "51133767",
+     "relation": "extension",
+     "confidence": "high",
+     "source": "hn",
+     "summary_zh": "本文基于目标介绍的TLX内核，报告了在AMD硬件上加速特定模型推理的新实验结果。",
+     "summary_en": "This post applies the target's TLX kernels to report new benchmarking results for accelerated model inference.",
      "origin": "daily"
     }
    ]
@@ -3852,6 +3884,50 @@
      "origin": "daily"
     }
    ]
+  },
+  {
+   "original": {
+    "id": "51020788",
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "domain": "epoch.ai",
+    "title": "Laptop-sized open models match frontier 11 months later",
+    "category": "research_report",
+    "topic": "ai-ml",
+    "confidence": "high",
+    "political": "none",
+    "interactive": false,
+    "repo": true,
+    "arxiv": true,
+    "hf": true,
+    "github_io": false,
+    "cit": false,
+    "hn_id": "51020788",
+    "points": 5,
+    "comments": 0,
+    "date": "2026-12-23",
+    "submissions": 1,
+    "source": "hn",
+    "summary_zh": "Epoch AI数据显示开源小模型平均11.2个月追上前沿AI能力。",
+    "summary_en": "Epoch AI data shows open-source small models match frontier AI capabilities in an average of 11.2 months."
+   },
+   "responses": [
+    {
+     "id": "51133348",
+     "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+     "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+     "domain": "magazine.sebastianraschka.com",
+     "date": "2026-12-31",
+     "days_after": 8.2,
+     "points": 2,
+     "hn_id": "51133348",
+     "relation": "discussion",
+     "confidence": "high",
+     "source": "hn",
+     "summary_zh": "本文引用了目标研究的数据来讨论本地与前沿模型的性能差距。",
+     "summary_en": "This article cites the target study's data to discuss the performance gap between local and frontier models.",
+     "origin": "daily"
+    }
+   ]
   }
  ],
  "reports": [
@@ -3921,7 +3997,9 @@
     "weightspacetools.dev",
     "plicara.ai",
     "kylekukshtel.com",
-    "pages.dev"
+    "pages.dev",
+    "latent-space-programming.github.io",
+    "sebastianraschka.com"
    ]
   },
   {
@@ -21295,7 +21373,8 @@
     "techstatecraft.org",
     "ianbarber.blog",
     "promontorylabs.com",
-    "substack.com"
+    "substack.com",
+    "redwoodresearch.org"
    ],
    "origin": "daily",
    "added": "2026-11-13",
@@ -38371,7 +38450,8 @@
    "summary_en": "Unemployment Labs forensically identifies Chinese labs using export-controlled NVIDIA Blackwell GPUs.",
    "linkers": [
     "substack.com",
-    "lesswrong.com"
+    "lesswrong.com",
+    "redwoodresearch.org"
    ],
    "origin": "daily",
    "added": "2026-12-14",
@@ -43560,7 +43640,8 @@
    "summary_en": "Epoch AI data shows open-source small models match frontier AI capabilities in an average of 11.2 months.",
    "linkers": [
     "sloppy.news",
-    "posyfeed.com"
+    "posyfeed.com",
+    "sebastianraschka.com"
    ],
    "origin": "daily",
    "added": "2026-12-23",
@@ -44463,7 +44544,8 @@
    "summary_en": "OpenAI reports that AI research accelerated in 2026, with coding agents showing uneven performance.",
    "linkers": [
     "rameznaam.com",
-    "substack.com"
+    "substack.com",
+    "redwoodresearch.org"
    ],
    "origin": "daily",
    "added": "2026-12-25",
@@ -46094,8 +46176,8 @@
    "github_io": false,
    "cit": false,
    "hn_id": "51101657",
-   "points": 15,
-   "comments": 1,
+   "points": 19,
+   "comments": 8,
    "date": "2026-12-29",
    "submissions": 1,
    "source": "hn",
@@ -46799,14 +46881,16 @@
    "github_io": false,
    "cit": false,
    "hn_id": "51120884",
-   "points": 1038,
-   "comments": 223,
+   "points": 1096,
+   "comments": 233,
    "date": "2026-12-30",
    "submissions": 1,
    "source": "hn",
    "summary_zh": "文章通过二元语言模型示例直观图解大语言模型预测下一个词的工作原理。",
    "summary_en": "An intuitive guide explains how large language models predict the next token using probability tables and bigram examples.",
-   "linkers": [],
+   "linkers": [
+    "me.uk"
+   ],
    "origin": "daily",
    "added": "2026-12-30",
    "model": "qwen/qwen3.7-flash"
@@ -47170,6 +47254,62 @@
    "source": "hn",
    "summary_zh": "Project Zero报告了一种利用无线电近距离触发的iOS零点击内核漏洞利用技术。",
    "summary_en": "Project Zero details a wormable zero-click iOS exploit triggered via radio proximity.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-31",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "51131333",
+   "url": "https://latent-space-programming.github.io/",
+   "domain": "latent-space-programming.github.io",
+   "title": "Latent Space Programming",
+   "category": "research_report",
+   "topic": "ai-ml",
+   "confidence": "high",
+   "political": "none",
+   "interactive": true,
+   "repo": true,
+   "arxiv": true,
+   "hf": true,
+   "github_io": true,
+   "cit": false,
+   "hn_id": "51131333",
+   "points": 3,
+   "comments": 0,
+   "date": "2026-12-31",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "前沿LLM直接在潜在空间编程生成模型，跨模态实验无需额外训练即可实现精确编辑。",
+   "summary_en": "Frontier LLMs program frozen generative models in latent space, enabling cross-modal editing without extra training.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2026-12-31",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "51132513",
+   "url": "https://epoch.ai/data-insights/ai-computing-capacity-additions-doubling",
+   "domain": "epoch.ai",
+   "title": "New global AI computing capacity is doubling every 9 months",
+   "category": "research_report",
+   "topic": "systems-hardware",
+   "confidence": "high",
+   "political": "none",
+   "interactive": false,
+   "repo": true,
+   "arxiv": false,
+   "hf": false,
+   "github_io": false,
+   "cit": false,
+   "hn_id": "51132513",
+   "points": 1,
+   "comments": 0,
+   "date": "2026-12-31",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "Epoch AI数据显示全球AI芯片季度算力增速放缓至每年约2.5倍，但仍保持显著增长。",
+   "summary_en": "Epoch AI data shows global AI chip quarterly compute capacity growth slowing to ~2.5x annually but remaining strong.",
    "linkers": [],
    "origin": "daily",
    "added": "2026-12-31",
