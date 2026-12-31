@@ -7376,6 +7376,12 @@
    "repo": "kshitishghate/kshitishghate.github.io"
   },
   {
+   "feed": "https://kstoneriv3.github.io/feed.xml",
+   "site": "kstoneriv3.github.io",
+   "template": "alfolio",
+   "repo": "kstoneriv3/kstoneriv3.github.io"
+  },
+  {
    "feed": "https://ktripa.github.io/ktr.github111.io/feed.xml",
    "site": "ktripa.github.io",
    "template": "academicpages",
@@ -15204,6 +15210,12 @@
    "site": "yu-mingyu.github.io",
    "template": "alfolio",
    "repo": "yu-mingyu/yu-mingyu.github.io"
+  },
+  {
+   "feed": "https://yuanchen.io/feed.xml",
+   "site": "yuanchen.io",
+   "template": "academicpages",
+   "repo": "chenyuan99/chenyuan99.github.io"
   },
   {
    "feed": "https://yuanhanchun.github.io/feed.xml",
