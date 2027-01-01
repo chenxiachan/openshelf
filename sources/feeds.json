@@ -3098,6 +3098,12 @@
    "repo": "DerekZeyuZeng/DerekZeyuZeng.github.io"
   },
   {
+   "feed": "https://deshritbaral.com.np/feed.xml",
+   "site": "deshritbaral.com.np",
+   "template": "academicpages",
+   "repo": "deshrit/deshrit.github.io"
+  },
+  {
    "feed": "https://determined22.github.io/feed.xml",
    "site": "determined22.github.io",
    "template": "academicpages",
