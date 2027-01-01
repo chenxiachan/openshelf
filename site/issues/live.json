@@ -16,7 +16,7 @@
    "other": 26,
    "explainer": 41
   },
-  "research": 1084,
+  "research": 1085,
   "explainer": 279,
   "r_interactive": 56,
   "r_repo": 117,
@@ -54,8 +54,8 @@
    "discussion": 7,
    "rebuttal": 6
   },
-  "chains": 62,
-  "responses": 128,
+  "chains": 63,
+  "responses": 129,
   "median_orig_points": 202,
   "median_resp_points": 2,
   "resp_hi": [
@@ -78,7 +78,7 @@
    "hn": {
     "scope": 30882,
     "pool": 928,
-    "research": 1084,
+    "research": 1085,
     "explainer": 279,
     "on_hn": null
    },
@@ -109,7 +109,7 @@
   },
   "topic_matrix": {
    "hn": {
-    "ai-ml": 631,
+    "ai-ml": 632,
     "interpretability-alignment": 68,
     "systems-hardware": 191,
     "econ-social": 47,
@@ -152,11 +152,11 @@
    }
   },
   "topic_totals": {
-   "hn": 1363,
+   "hn": 1364,
    "fork": 170,
    "rs": 69
   },
-  "research_all": 1185,
+  "research_all": 1186,
   "explainer_all": 417,
   "backfill": {
    "pages": 20630,
@@ -3925,6 +3925,50 @@
      "source": "hn",
      "summary_zh": "本文引用了目标研究的数据来讨论本地与前沿模型的性能差距。",
      "summary_en": "This article cites the target study's data to discuss the performance gap between local and frontier models.",
+     "origin": "daily"
+    }
+   ]
+  },
+  {
+   "original": {
+    "id": "51061969",
+    "url": "https://trinkle23897.github.io/beating-neural-nets/",
+    "domain": "trinkle23897.github.io",
+    "title": "Beating Neural Nets with Code",
+    "category": "research_report",
+    "topic": "ai-ml",
+    "confidence": "high",
+    "political": "none",
+    "interactive": true,
+    "repo": true,
+    "arxiv": true,
+    "hf": false,
+    "github_io": true,
+    "cit": false,
+    "hn_id": "51061969",
+    "points": 4,
+    "comments": 0,
+    "date": "2026-12-26",
+    "submissions": 1,
+    "source": "hn",
+    "summary_zh": "作者报告使用纯代码和启发式学习在ImageNet上达到66%准确率，超越AlexNet。",
+    "summary_en": "The author reports a pure-code heuristic learning approach achieving 66% ImageNet accuracy, surpassing AlexNet without neural networks."
+   },
+   "responses": [
+    {
+     "id": "51144833",
+     "title": "Catch a ball after it bounces with heuristic learning·AI workflow",
+     "url": "https://noteai.com/s/8TrMMnbD9IhOlh",
+     "domain": "noteai.com",
+     "date": "2027-01-01",
+     "days_after": 5.8,
+     "points": 1,
+     "hn_id": "51144833",
+     "relation": "extension",
+     "confidence": "high",
+     "source": "hn",
+     "summary_zh": "本文借鉴目标文章思想，使用Python实现弹跳球接取的heuristic learning工作流。",
+     "summary_en": "The source builds on the target's idea by implementing a Python-based heuristic learning workflow for catching bouncing balls.",
      "origin": "daily"
     }
    ]
@@ -46243,7 +46287,7 @@
    "cit": false,
    "hn_id": "51102844",
    "points": 27,
-   "comments": 10,
+   "comments": 11,
    "date": "2026-12-29",
    "submissions": 1,
    "source": "hn",
@@ -47712,6 +47756,34 @@
    "source": "hn",
    "summary_zh": "研究测试六个AI智能体在两小时内从零构建游戏机器人的能力。",
    "summary_en": "Study evaluates six AI agents building game bots from scratch within two hours.",
+   "linkers": [],
+   "origin": "daily",
+   "added": "2027-01-01",
+   "model": "qwen/qwen3.7-flash"
+  },
+  {
+   "id": "51145344",
+   "url": "https://huggingface.co/dharun2049/QalamOCR-H6-5.92M",
+   "domain": "huggingface.co",
+   "title": "dharun2049/QalamOCR-H6-5.92M",
+   "category": "research_report",
+   "topic": "ai-ml",
+   "confidence": "high",
+   "political": "none",
+   "interactive": false,
+   "repo": true,
+   "arxiv": false,
+   "hf": true,
+   "github_io": false,
+   "cit": false,
+   "hn_id": "51145344",
+   "points": 1,
+   "comments": 0,
+   "date": "2027-01-01",
+   "submissions": 1,
+   "source": "hn",
+   "summary_zh": "开发592万参数的QalamOCR-H6阿拉伯语OCR模型，并在多个数据集上完成基准测试。",
+   "summary_en": "Trained the 5.92M parameter QalamOCR-H6 Arabic OCR model and benchmarked it across multiple datasets.",
    "linkers": [],
    "origin": "daily",
    "added": "2027-01-01",
