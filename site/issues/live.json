@@ -815,7 +815,7 @@
      "domain": "char.lt",
      "date": "2027-01-02",
      "days_after": 0,
-     "points": 29,
+     "points": 53,
      "hn_id": "51160450",
      "relation": "rebuttal",
      "confidence": "high",
@@ -12711,7 +12711,9 @@
    "summary_zh": "回顾主流密码算法30年内是否被实际攻破",
    "summary_en": "Reviews whether widely used ciphers and hashes survived 30 years without practical attacks.",
    "origin": "backfill",
-   "linkers": []
+   "linkers": [
+    "redwoodresearch.org"
+   ]
   },
   {
    "id": "50054201",
@@ -47888,7 +47890,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "51146224",
-   "points": 1,
+   "points": 2,
    "comments": 0,
    "date": "2027-01-01",
    "submissions": 1,
@@ -47916,7 +47918,7 @@
    "github_io": false,
    "cit": false,
    "hn_id": "51148150",
-   "points": 3,
+   "points": 4,
    "comments": 1,
    "date": "2027-01-01",
    "submissions": 1,
@@ -47944,7 +47946,7 @@
    "github_io": false,
    "cit": true,
    "hn_id": "51148557",
-   "points": 328,
+   "points": 331,
    "comments": 118,
    "date": "2027-01-01",
    "submissions": 1,
@@ -47972,8 +47974,8 @@
    "github_io": true,
    "cit": false,
    "hn_id": "51148915",
-   "points": 854,
-   "comments": 265,
+   "points": 857,
+   "comments": 269,
    "date": "2027-01-01",
    "submissions": 1,
    "source": "hn",
